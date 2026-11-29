@@ -1214,9 +1214,43 @@
     "total": 77,
     "note": "v4, 66.1 s, -14.5 LUFS, gates OK (score.py edicion auto 2/10); 9 sets; 1 ronda stills (techo fuera de cuadro, papa recortado en 2 tomas: corregido); muerte no mostrada (nube de polvo)"
    }
+  },
+  "VID-20261129-047": {
+   "num": "047",
+   "series": 47,
+   "slot": "2026-11-29T18:00:00-06:00",
+   "title": "Escapó de cadenas y tanques de agua… y lo mató un PUÑETAZO 👊",
+   "hookA": "Escapó de TODO… y lo mató el puñetazo de un fan 👊",
+   "hookB": "Escapó de cadenas y tanques de agua… y lo mató un PUÑETAZO 👊",
+   "story": "Harry Houdini: 22 oct 1926, camerino del Princess Theatre (Montreal), con tobillo roto; el estudiante de McGill J. Gordon Whitehead le pegó varias veces en el abdomen antes de que se preparara; con apendicitis y fiebre dio la función en el Garrick Theatre de Detroit (24 oct), se desplomó, operado; murió de peritonitis el 31 oct 1926 (Halloween). El nexo golpe-apendicitis sigue debatido.",
+   "source": "Smithsonian Magazine; History.com — What killed Harry Houdini; CBS Detroit",
+   "media": "VID-20261129-047.mp4",
+   "project": "work/047 (engine4/examples/houdini)",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 65.2,
+   "buffer_ids": {
+    "tt": "6b0c6bbcf3fb6202565670dd",
+    "ig": "6b0c6bbdccd88670281aceac",
+    "yt": "6b0c6bbd7409e3e8629e221a"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG Dom 29 18:00; YT Dom 29 21:20 (24 h móvil: 046 19:15Z)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 14,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 5,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 77,
+    "note": "v4, 65.2 s, -15.0 LUFS; gate hook 11 palabras (1 rehecho 12→11, se publica por regla 1 intento+1 redo); 8 sets; stills: Houdini recortado en camerino y golpes invisibles corregidos; muerte no mostrada (telón + esposas)"
+   }
   }
  },
- "next_num": 47,
+ "next_num": 48,
  "metricool_month_count": {
   "2026-11": 19
  },
