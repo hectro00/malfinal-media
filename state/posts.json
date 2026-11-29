@@ -1180,9 +1180,43 @@
         "total": 78,
         "note": "v4, 69.7 s, -14.8 LUFS, gates OK; 10 sets; 1 ronda (fuga de g.save en lab: doctor fuera de cuadro, corregido); estático máx 28.9 s según score.py; muerte no mostrada (tenis/gorra cayendo)"
       }
+    },
+    "VID-20261129-046": {
+      "num": "046",
+      "series": 46,
+      "slot": "2026-11-29T12:00:00-06:00",
+      "title": "Era médico y Papa… y lo mató su propio TECHO 🏛️",
+      "hookA": "Era médico y PAPA… y lo mató su propio techo 🏛️",
+      "hookB": "Era médico y Papa… y lo mató su propio TECHO 🏛️",
+      "story": "Papa Juan XXI (Pedro Hispano, médico, autor del Thesaurus pauperum), Viterbo: el techo de la habitación nueva que mandó construir en el palacio papal se desplomó el 14 may 1277; murió el 20 may 1277 tras ~8 meses de papado. No existió Juan XX (error de numeración).",
+      "source": "Wikipedia — Pope John XXI; Britannica — John XXI",
+      "media": "VID-20261129-046.mp4",
+      "project": "work/046 (engine4/examples/juan21)",
+      "engine": "v4",
+      "voice": "qwen-narrador",
+      "durationS": 66.1,
+      "buffer_ids": {
+        "tt": "6b0b94e864285fb337591912",
+        "ig": "6b0b94e9c2c05b6cf4c112f9",
+        "yt": "6b0b94ea6deb644351fc6667"
+      },
+      "fb_id": null,
+      "yt_pending": null,
+      "status": "programado TT+IG Dom 29 12:00; YT Dom 29 13:15 (24 h móvil: 044 19:00Z)",
+      "qa100": {
+        "hook": 15,
+        "retencion": 14,
+        "visual": 11,
+        "narracion": 13,
+        "edicion": 5,
+        "originalidad": 10,
+        "titulo": 9,
+        "total": 77,
+        "note": "v4, 66.1 s, -14.5 LUFS, gates OK (score.py edicion auto 2/10); 9 sets; 1 ronda stills (techo fuera de cuadro, papa recortado en 2 tomas: corregido); muerte no mostrada (nube de polvo)"
+      }
     }
   },
-  "next_num": 46,
+  "next_num": 47,
   "metricool_month_count": {
     "2026-11": 19
   },
