@@ -1146,9 +1146,43 @@
     "yt": "6b0a455a2a2e4f66caf4f88a"
    },
    "yt_pending": null
+  },
+  "VID-20261128-045": {
+   "num": "045",
+   "series": 45,
+   "slot": "2026-11-28T21:00:00-06:00",
+   "title": "Escribió EL libro para correr… y murió corriendo 🏃‍♂️",
+   "hookA": "Convenció a millones de CORRER… y murió corriendo 🏃‍♂️",
+   "hookB": "Escribió EL libro para correr… y murió corriendo 🏃‍♂️",
+   "story": "Jim Fixx, autor de The Complete Book of Running (1977, >1 millón de copias): a los 35 pesaba >100 kg y fumaba 2 cajetillas; padre murió de infarto a los 43; murió corriendo en Hardwick, Vermont, 20 jul 1984, 52 años; autopsia: arterias casi tapadas.",
+   "source": "Wikipedia — Jim Fixx; The New York Times (jul 1984)",
+   "media": "VID-20261128-045.mp4",
+   "project": "work/045 (engine4/examples/fixx)",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 69.7,
+   "buffer_ids": {
+    "tt": "6b0b6d7f5e276ead9fe544b5",
+    "ig": "6b0b6d805d4376bde3ec5223",
+    "yt": "6b0b6d8064285fb3374a3ff8"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG+YT Sáb 28 21:00 (YT 24 h móvil: 044 19:00Z + 045 03:00Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 5,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 69.7 s, -14.8 LUFS, gates OK; 10 sets; 1 ronda (fuga de g.save en lab: doctor fuera de cuadro, corregido); estático máx 28.9 s según score.py; muerte no mostrada (tenis/gorra cayendo)"
+   }
   }
  },
- "next_num": 45,
+ "next_num": 46,
  "metricool_month_count": {
   "2026-11": 19
  },
