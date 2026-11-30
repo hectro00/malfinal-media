@@ -1247,7 +1247,8 @@
         "titulo": 9,
         "total": 77,
         "note": "v4, 65.2 s, -15.0 LUFS; gate hook 11 palabras (1 rehecho 12→11, se publica por regla 1 intento+1 redo); 8 sets; stills: Houdini recortado en camerino y golpes invisibles corregidos; muerte no mostrada (telón + esposas)"
-      }
+      },
+      "notes": " IG error 29 nov → reprogramado 21:40."
     },
     "VID-20261129-048": {
       "num": "048",
@@ -1286,9 +1287,42 @@
         "total": 77,
         "note": "v4, 67.5 s, -15.1 LUFS, gates OK (score.py edicion auto 3/10); 7 sets; 1 ronda stills (carro fuera de cuadro en 2 tomas, caballo gigante: corregido); subtítulos con nombres reales (Pierre/Marie/Curie/Dauphine); muerte no mostrada (paraguas + multitud)"
       }
+    },
+    "VID-20261129-049": {
+      "num": "049",
+      "series": 49,
+      "slot": "2026-11-30T12:00:00-06:00",
+      "title": "Ganó su primera carrera… y ya estaba MUERTO 🏇",
+      "hookA": "Ganó su primera CARRERA… y ya estaba muerto 🏇",
+      "hookB": "Ganó su primera carrera… y ya estaba MUERTO 🏇",
+      "story": "Frank Hayes (1901–1923), mozo de cuadra en NY: dieta extrema para dar el peso; 4 jun 1923, Belmont Park, carrera de saltos en la yegua Sweet Kiss (20 a 1); infarto a mitad de carrera, cruzó la meta primero ya muerto; enterrado con sus colores; la yegua apodada 'Sweet Kiss of Death'.",
+      "source": "Wikipedia — Frank Hayes (jockey); Guinness World Records (first deceased jockey to win a race); Snopes",
+      "media": "VID-20261129-049.mp4",
+      "project": "work/049 (engine4/examples/hayes)",
+      "engine": "v4",
+      "voice": "qwen-narrador",
+      "durationS": 65.5,
+      "buffer_ids": {
+        "tt": "6b0ce885fdca5b48942a7350",
+        "ig": "6b0ce886fdca5b48942a74b5",
+        "yt": "6b0ce8873e3c7401220f7403"
+      },
+      "fb_id": null,
+      "status": "programado TT+IG Lun 30 12:00; YT Lun 30 13:30 (24 h móvil: 046 19:15Z)",
+      "qa100": {
+        "hook": 15,
+        "retencion": 14,
+        "visual": 12,
+        "narracion": 13,
+        "edicion": 7,
+        "originalidad": 11,
+        "titulo": 9,
+        "total": 81,
+        "note": "v4, 65.5 s, -14.9 LUFS, gates OK; 9 sets (pista, gradas, establo, cocina, báscula, ECG, cementerio, trofeo); caballo dibujado propio; muerte no mostrada (ECG plano + gorra cayendo); 1 ronda de stills (encuadres dueña, jinete orientado)"
+      }
     }
   },
-  "next_num": 49,
+  "next_num": 50,
   "metricool_month_count": {
     "2026-11": 19
   },
