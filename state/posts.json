@@ -1320,9 +1320,32 @@
     "total": 81,
     "note": "v4, 65.5 s, -14.9 LUFS, gates OK; 9 sets (pista, gradas, establo, cocina, báscula, ECG, cementerio, trofeo); caballo dibujado propio; muerte no mostrada (ECG plano + gorra cayendo); 1 ronda de stills (encuadres dueña, jinete orientado)"
    }
+  },
+  "VID-20261130-050": {
+   "title": "Sobrevivió a guerras… y lo mató su CENA 🐟",
+   "slot": "2026-11-30T18:00:00-06:00",
+   "status": "programado TT+IG Lun 30 18:00; YT Lun 30 21:40 (24 h móvil: 047 03:20Z, 049 19:30Z)",
+   "file": "VID-20261130-050.mp4",
+   "buffer_ids": {
+    "tt": "6b0dbc2da5d374c1a86d4a7b",
+    "ig": "6b0dbc2e1905b1dabbc9f230",
+    "yt": "6b0dbc2f607a93b662b0d845"
+   },
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 74.3 s, -14.8 LUFS, gates OK (score.py edicion auto 0/10); 12 sets (salón, trono, campo de batalla, bajo el agua, cámara, bosque, recámara noche, mar nocturno, scriptorium); 1 ronda de stills (rey invisible en la cama, lamprea fuera de cuadro: corregido); muerte no mostrada (vela que se apaga + corona en la almohada)"
+   },
+   "story": "Enrique I de Inglaterra (hijo de Guillermo el Conquistador, rey 1100–1135): tras cazar en Lyons-la-Forêt (Normandía) comió lampreas, que siempre le sentaban mal, contra el consejo de su médico; enfermó y murió el 1 dic 1135. Su heredero Guillermo Adelin se ahogó en el Barco Blanco (1120); Matilde vs. Esteban: la Anarquía (~1135–1153). Fuente: Henry of Huntingdon; Britannica."
   }
  },
- "next_num": 50,
+ "next_num": 51,
  "metricool_month_count": {
   "2026-11": 19
  },
