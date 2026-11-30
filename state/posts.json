@@ -1248,9 +1248,47 @@
     "total": 77,
     "note": "v4, 65.2 s, -15.0 LUFS; gate hook 11 palabras (1 rehecho 12→11, se publica por regla 1 intento+1 redo); 8 sets; stills: Houdini recortado en camerino y golpes invisibles corregidos; muerte no mostrada (telón + esposas)"
    }
+  },
+  "VID-20261129-048": {
+   "num": "048",
+   "series": 48,
+   "slot": "2026-11-29T21:00:00-06:00",
+   "title": "Descubrió el RADIO… y lo atropelló un carro 🌧️",
+   "hookA": "Descubrió el RADIO… y lo atropelló un carro 🌧️",
+   "hookB": "Descubrió el RADIO… y lo atropelló un carro 🌧️",
+   "burned": "A",
+   "story": "Pierre Curie (Nobel de Física 1903 con Marie Curie y Becquerel; polonio y radio): 19 abr 1906, París, lluvia; al salir de una comida de profesores cruzó la rue Dauphine, resbaló y lo arrolló un pesado carro de carga tirado por caballos; murió al instante, 46 años. Marie ganó el Nobel de Química 1911.",
+   "source": "Encyclopaedia Britannica — Pierre Curie; NobelPrize.org — Pierre Curie biographical",
+   "media": "VID-20261129-048.mp4",
+   "project": "work/048 (engine4/examples/curie)",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 67.5,
+   "buffer_ids": {
+    "tt": "6b0cc0bffdca5b4894181e48",
+    "ig": "6b0cc0c07409e3e862c61527",
+    "yt": null
+   },
+   "fb_id": null,
+   "yt_pending": {
+    "title": "Descubrió el RADIO… y lo atropelló un carro 🌧️",
+    "description": "París, 1906: Pierre Curie, premio Nobel, resbaló bajo la lluvia en la calle Dauphine y un carro de carga tirado por caballos no alcanzó a frenar.\nMuertes absurdas #48\nFuente: Britannica / NobelPrize.org — Pierre Curie (m. 19 abr 1906).\nAnimación hecha con apoyo de IA.\n#muertesabsurdas #historiareal #shorts"
+   },
+   "status": "programado TT+IG Dom 29 21:00; YT pendiente (24 h móvil llena: 046 19:15Z, 047 03:20Z)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 14,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 5,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 77,
+    "note": "v4, 67.5 s, -15.1 LUFS, gates OK (score.py edicion auto 3/10); 7 sets; 1 ronda stills (carro fuera de cuadro en 2 tomas, caballo gigante: corregido); subtítulos con nombres reales (Pierre/Marie/Curie/Dauphine); muerte no mostrada (paraguas + multitud)"
+   }
   }
  },
- "next_num": 48,
+ "next_num": 49,
  "metricool_month_count": {
   "2026-11": 19
  },
