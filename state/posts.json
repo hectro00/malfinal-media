@@ -1375,9 +1375,36 @@
         "total": 76,
         "note": "v4, 68.4 s, -15.4 LUFS, gates OK tras 1 ronda (hook 12→9 palabras, línea 1 re-sintetizada); 7 sets (cocina, baño/espejo, calle Croydon con bus, huerto, rayos X hígado, recámara noche, cocina noche); stills: Basil fuera de cuadro en el extractor corregido; estático máx 18.4 s; subtítulos rozan textos en P1/P11/P17; muerte no mostrada (lámpara se apaga)"
       }
+    },
+    "VID-20261201-052": {
+      "num": "052",
+      "slot": "2026-12-01T12:00:00-06:00",
+      "media": "VID-20261201-052.mp4",
+      "title": "Ya era REY de Francia a los 13… y lo mató un CERDO 🐖",
+      "project": "felipe",
+      "fb_id": null,
+      "buffer_ids": {
+        "tt": "6b0e38c110c83b182a8665f5",
+        "ig": "6b0e38c2ea667602cb7fb7b0",
+        "yt": "6b0e38c210c83b182a866689"
+      },
+      "yt_pending": null,
+      "source": "Suger, Vita Ludovici Grossi; Wikipedia — Philip of France (1116–1131); Slate.fr",
+      "qa100": {
+        "hook": 15,
+        "retencion": 14,
+        "visual": 11,
+        "narracion": 13,
+        "edicion": 5,
+        "originalidad": 11,
+        "titulo": 9,
+        "total": 78,
+        "note": "v4, 67.1 s, -15.0 LUFS; 9 sets (calle París, ribera Sena, salón trono, catedral Reims, campo+castillo, recámara noche, claustro, calle nocturna, basurero); cerdo/caballo/gallina/cabra dibujos propios; 1 ronda stills (papá recortado en recámara, corona invisible en caída, pergamino pregonero: corregido); muerte no mostrada (polvo + corona rodando + vela)"
+      },
+      "status": "programado TT+IG Mar 1 12:00; YT Mar 1 13:45 (24 h móvil: 049 19:30Z)"
     }
   },
-  "next_num": 52,
+  "next_num": 53,
   "metricool_month_count": {
     "2026-11": 19
   },
