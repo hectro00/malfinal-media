@@ -1402,9 +1402,38 @@
     "note": "v4, 67.1 s, -15.0 LUFS; 9 sets (calle París, ribera Sena, salón trono, catedral Reims, campo+castillo, recámara noche, claustro, calle nocturna, basurero); cerdo/caballo/gallina/cabra dibujos propios; 1 ronda stills (papá recortado en recámara, corona invisible en caída, pergamino pregonero: corregido); muerte no mostrada (polvo + corona rodando + vela)"
    },
    "status": "programado TT+IG Mar 1 12:00; YT Mar 1 13:45 (24 h móvil: 049 19:30Z)"
+  },
+  "VID-20261201-053": {
+   "num": "053",
+   "slot": "2026-12-01T18:00:00-06:00",
+   "media": "VID-20261201-053.mp4",
+   "file": "VID-20261201-053.mp4",
+   "title": "Gobernó casi 40 años… y lo mató un RÍO 🌊",
+   "project": "barbarroja",
+   "story": "Federico I Barbarroja (1122–1190), rey 1152, emperador 1155 (Roma); Tercera Cruzada a los 67; 10 jun 1190 se ahogó al cruzar el río Salef (Göksu, Cilicia, hoy Turquía): cayó del caballo al agua fría con armadura; según Ibn al-Athir el agua apenas llegaba a la cadera; gran parte del ejército se regresó.",
+   "source": "Wikipedia — Frederick Barbarossa; Medieval Sourcebook (Fordham) 1190barbarossa; BBC History Magazine 2018",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b0f0fbe32ecba1ae675b8ea",
+    "ig": "6b0f0fbf9c02625c8854cfae",
+    "yt": "6b0f0fbf32ecba1ae675b94b"
+   },
+   "yt_pending": null,
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 5,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 71.9 s, -14.7 LUFS; 10 sets (río Salef día/tormenta/calor, Alemania castillo, salón, catedral Roma, Alpes nevados, batalla, mapa pergamino, desierto, scriptorium); 1 ronda stills (planos de río/Alpes muy abiertos: zoom); muerte no mostrada (salpicadura + corona flotando)"
+   },
+   "status": "programado TT+IG Mar 1 18:00; YT Mar 1 22:00 (24 h móvil: 050 03:40Z, 052 19:45Z)"
   }
  },
- "next_num": 53,
+ "next_num": 54,
  "metricool_month_count": {
   "2026-11": 19
  },
