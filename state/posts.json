@@ -1344,9 +1344,40 @@
       },
       "story": "Enrique I de Inglaterra (hijo de Guillermo el Conquistador, rey 1100–1135): tras cazar en Lyons-la-Forêt (Normandía) comió lampreas, que siempre le sentaban mal, contra el consejo de su médico; enfermó y murió el 1 dic 1135. Su heredero Guillermo Adelin se ahogó en el Barco Blanco (1120); Matilde vs. Esteban: la Anarquía (~1135–1153). Fuente: Henry of Huntingdon; Britannica.",
       "fb_id": "1540245968154993"
+    },
+    "VID-20261130-051": {
+      "id": null,
+      "num": "051",
+      "file": "VID-20261130-051.mp4",
+      "slot": "2026-11-30T21:00:00-06:00",
+      "slotAt": null,
+      "status": "programado TT+IG Lun 30 21:00; YT pendiente (24 h móvil llena: 049 19:30Z, 050 03:40Z)",
+      "fb_id": null,
+      "buffer_ids": {
+        "tt": "6b0e109a72c127ea560257af",
+        "ig": "6b0e109b72c127ea5602580a",
+        "yt": null
+      },
+      "yt_pending": {
+        "title": "Comía más sano que nadie… y lo mató la ZANAHORIA 🥕",
+        "description": "Croydon, 1974: Basil Brown, obsesionado con la comida sana, bebió unos 45 litros de jugo de zanahoria en 10 días y tomó pastillas de vitamina A. Su piel se volvió naranja y su hígado no aguantó.\nMuertes absurdas #51\nFuente: forense de Croydon (prensa británica, feb. 1974); Grunge — How carrot juice killed an English scientist in 1974.\nAnimación hecha con apoyo de IA.\n#muertesabsurdas #historiareal #shorts"
+      },
+      "story": "Basil Brown, 48, entusiasta de la comida sana, Croydon (Inglaterra), feb 1974: ~10 galones (≈45 L) de jugo de zanahoria en 10 días + pastillas de vitamina A; piel amarillo-naranja; murió por daño hepático, veredicto del forense: hipervitaminosis A. Fuente: prensa británica 1974; grunge.com.",
+      "title": "Comía más sano que nadie… y lo mató la ZANAHORIA 🥕",
+      "qa100": {
+        "hook": 14,
+        "retencion": 14,
+        "visual": 11,
+        "narracion": 13,
+        "edicion": 5,
+        "originalidad": 10,
+        "titulo": 9,
+        "total": 76,
+        "note": "v4, 68.4 s, -15.4 LUFS, gates OK tras 1 ronda (hook 12→9 palabras, línea 1 re-sintetizada); 7 sets (cocina, baño/espejo, calle Croydon con bus, huerto, rayos X hígado, recámara noche, cocina noche); stills: Basil fuera de cuadro en el extractor corregido; estático máx 18.4 s; subtítulos rozan textos en P1/P11/P17; muerte no mostrada (lámpara se apaga)"
+      }
     }
   },
-  "next_num": 51,
+  "next_num": 52,
   "metricool_month_count": {
     "2026-11": 19
   },
