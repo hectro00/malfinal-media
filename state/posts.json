@@ -1463,9 +1463,38 @@
     "note": "v4, 68.1 s, -15.2 LUFS; 9 sets (bahía/Vesubio, muelle Miseno, biblioteca, terraza, villa, cubierta con ceniza, Estabia, recámara, playa oscura); 2 rondas stills (cono del volcán tapado por el mar, nube de pino fuera de cuadro, Plinio recortado en cena/agua, dormía de pie: corregido); freeze 1.1 s en baño/cena; subtítulo roza pergamino ¡AUXILIO!; muerte no mostrada (nube de azufre + tablilla en la ceniza)"
    },
    "status": "programado TT+IG Mar 1 21:00; YT pendiente (24 h móvil llena: 052 19:45Z, 053 04:00Z)"
+  },
+  "VID-20261202-055": {
+   "num": "055",
+   "slot": "2026-12-02T12:00:00-06:00",
+   "media": "VID-20261202-055.mp4",
+   "file": "VID-20261202-055.mp4",
+   "title": "Era el hombre más poderoso de Australia… y desapareció NADANDO 🌊",
+   "project": "holt",
+   "story": "Harold Holt, primer ministro de Australia (1966–67): 17 dic 1967 se metió a nadar en Cheviot Beach (Portsea, Victoria) con mar bravo, desapareció; búsqueda masiva, cuerpo nunca hallado; funeral con LBJ y el príncipe Carlos; rumor del submarino chino; forense de Victoria 2005: ahogamiento accidental; Harold Holt Memorial Swimming Centre (Glen Iris, Melbourne) lleva su nombre.",
+   "source": "National Archives of Australia — Harold Holt's disappearance; Wikipedia — Disappearance of Harold Holt; Wikipedia — Harold Holt Memorial Swimming Centre",
+   "buffer_ids": {
+    "tt": "6b0f8b8f5cc14d2c86bdaad1",
+    "ig": "6b0f8b8f5cc14d2c86bdab20",
+    "yt": "6b0f8b90c64318af5261c488"
+   },
+   "yt_pending": null,
+   "fb_id": null,
+   "status": "programado TT+IG Mié 2 12:00; YT Mié 2 14:05 (24 h móvil: 052 19:45Z, 053 04:00Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 9,
+    "titulo": 9,
+    "total": 77,
+    "note": "v4, 72.0 s, -14.9 LUFS; funeral VIPs algo bajos en cuadro, subtítulo encima del letrero en P4"
+   }
   }
  },
- "next_num": 55,
+ "next_num": 56,
  "metricool_month_count": {
   "2026-11": 19
  },
