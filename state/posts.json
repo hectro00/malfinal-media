@@ -1431,9 +1431,41 @@
         "note": "v4, 71.9 s, -14.7 LUFS; 10 sets (río Salef día/tormenta/calor, Alemania castillo, salón, catedral Roma, Alpes nevados, batalla, mapa pergamino, desierto, scriptorium); 1 ronda stills (planos de río/Alpes muy abiertos: zoom); muerte no mostrada (salpicadura + corona flotando)"
       },
       "status": "programado TT+IG Mar 1 18:00; YT Mar 1 22:00 (24 h móvil: 050 03:40Z, 052 19:45Z)"
+    },
+    "VID-20261201-054": {
+      "num": "054",
+      "slot": "2026-12-01T21:00:00-06:00",
+      "media": "VID-20261201-054.mp4",
+      "file": "VID-20261201-054.mp4",
+      "title": "Estudió TODA la naturaleza… y lo mató un VOLCÁN 🌋",
+      "project": "plinio",
+      "story": "Plinio el Viejo (23/24–79), almirante de la flota de Miseno y autor de la Historia Natural (37 libros): 24 ago 79 su hermana le señala la nube con forma de pino sobre el Vesubio; pide un barco para estudiarla, recibe petición de rescate de Rectina, saca las cuadrirremes; ceniza y pómez en cubierta; 'la fortuna ayuda a los valientes'; en Estabia (casa de Pomponiano) se baña, cena y duerme roncando; patio se llena de ceniza; salen a la playa con almohadas atadas a la cabeza; mar bravo; se acuesta en una sábana, pide agua fría; olor a azufre; se levanta apoyado en dos esclavos y se desploma.",
+      "source": "Plinio el Joven, Cartas 6.16 (a Tácito); Britannica — Pliny the Elder",
+      "fb_id": null,
+      "buffer_ids": {
+        "tt": "6b0f6118a547c92df8257602",
+        "ig": "6b0f61194d8d8b8a7349a066",
+        "yt": null
+      },
+      "yt_pending": {
+        "title": "Estudió TODA la naturaleza… y lo mató un VOLCÁN 🌋",
+        "description": "Año 79: Plinio el Viejo, almirante romano y autor de la Historia Natural, zarpó hacia la nube del Vesubio en vez de huir; murió en la playa de Estabia entre vapores de azufre.\nMuertes absurdas #54\nFuente: Plinio el Joven, Cartas 6.16; Britannica — Pliny the Elder.\nAnimación hecha con apoyo de IA.\n#muertesabsurdas #historiareal #shorts"
+      },
+      "qa100": {
+        "hook": 14,
+        "retencion": 14,
+        "visual": 11,
+        "narracion": 13,
+        "edicion": 5,
+        "originalidad": 11,
+        "titulo": 9,
+        "total": 77,
+        "note": "v4, 68.1 s, -15.2 LUFS; 9 sets (bahía/Vesubio, muelle Miseno, biblioteca, terraza, villa, cubierta con ceniza, Estabia, recámara, playa oscura); 2 rondas stills (cono del volcán tapado por el mar, nube de pino fuera de cuadro, Plinio recortado en cena/agua, dormía de pie: corregido); freeze 1.1 s en baño/cena; subtítulo roza pergamino ¡AUXILIO!; muerte no mostrada (nube de azufre + tablilla en la ceniza)"
+      },
+      "status": "programado TT+IG Mar 1 21:00; YT pendiente (24 h móvil llena: 052 19:45Z, 053 04:00Z)"
     }
   },
-  "next_num": 54,
+  "next_num": 55,
   "metricool_month_count": {
     "2026-11": 19
   },
