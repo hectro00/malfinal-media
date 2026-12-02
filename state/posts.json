@@ -1492,9 +1492,38 @@
     "total": 77,
     "note": "v4, 72.0 s, -14.9 LUFS; funeral VIPs algo bajos en cuadro, subtítulo encima del letrero en P4"
    }
+  },
+  "VID-20261202-056": {
+   "num": "056",
+   "slot": "2026-12-02T18:00:00-06:00",
+   "media": "VID-20261202-056.mp4",
+   "file": "VID-20261202-056.mp4",
+   "title": "El primer humano muerto por un ROBOT… fue en 1979 🤖",
+   "project": "work/056 (engine4/examples/robot)",
+   "story": "Robert Williams, 25, Ford Flat Rock Casting Plant (Michigan), 25 ene 1979: robot de almacén (Litton) lento/conteo erróneo; subió al estante por piezas; el brazo lo golpeó; ~30 min sin ser hallado; 1983 jurado: 10 M USD a la familia; Guinness: primer humano muerto por un robot.",
+   "source": "Wikipedia — Robert Williams (robot fatality); Guinness World Records — First human to be killed by a robot; Computer History Museum TDIH 25 Jan",
+   "buffer_ids": {
+    "tt": "6b105ed9bf816da50707e89d",
+    "ig": "6b105eda7a7c298e2e5cc23b",
+    "yt": "6b105edbd500e15f13646b77"
+   },
+   "yt_pending": null,
+   "fb_id": null,
+   "status": "programado TT+IG Mié 2 18:00; YT Mié 2 22:20 (24 h móvil: 053 04:00Z, 055 20:05Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 69.5 s, -15.1 LUFS; muchas tomas en el mismo set de estantes; golpe no mostrado (casco cae)"
+   }
   }
  },
- "next_num": 56,
+ "next_num": 57,
  "metricool_month_count": {
   "2026-11": 19
  },
