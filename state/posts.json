@@ -977,7 +977,7 @@
     "ig": "6b07a34db96dd8d351845c06",
     "yt": null
    },
-   "yt_pending": true,
+   "yt_pending": false,
    "status": "programado TT+IG Jue 26 12:00; YT pendiente (ventana 24 h móvil llena)",
    "qa100": {
     "hook": 15,
@@ -990,7 +990,18 @@
     "total": 79,
     "note": "v4, 63.2 s, -14.8 LUFS; 4 sets (comedor repetido en 6 planos), sin ronda de arreglo"
    },
-   "fb": "publicado 26 nov 11:45"
+   "fb": "publicado 26 nov 11:45",
+   "reuses": [
+    {
+     "slot": "2026-12-03T18:00:00-06:00",
+     "buffer_ids": {
+      "tt": "6b11fe78bc85def9b18b5fcf",
+      "ig": "6b11fe79a1170022f59f9e6b",
+      "yt": "6b11fe7a2171fcbd6bee9ab2"
+     },
+     "note": "reuso (<2 h al slot); YT 18:20 (nunca había ido a YT)"
+    }
+   ]
   },
   "VID-20261126-040": {
    "num": 40,
@@ -1508,7 +1519,7 @@
     "yt": "6b105edbd500e15f13646b77"
    },
    "yt_pending": null,
-   "fb_id": null,
+   "fb_id": "2592575021224311",
    "status": "programado TT+IG Mié 2 18:00; YT Mié 2 22:20 (24 h móvil: 053 04:00Z, 055 20:05Z)",
    "qa100": {
     "hook": 15,
