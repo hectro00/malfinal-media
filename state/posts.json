@@ -1598,9 +1598,34 @@
     "total": 79,
     "note": "v4, 73.7 s (atempo 1.05), -14.7 LUFS; 11 sets (parque Hampton Court, Holanda, mar/flota, playa, salón coronación, batalla, túnel topo, recámara, taberna); muerte no mostrada (vela/corona). Camas: rey poco visible."
    }
+  },
+  "VID-20261204-059": {
+   "title": "Perdió un imperio, lo recuperó 15 años después… y lo mató una ESCALERA 📚",
+   "file": "VID-20261204-059.mp4",
+   "slot": "2026-12-04T18:00:00-06:00",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b1302d4d8e0a5f40ba423cf",
+    "ig": "6b1302d59220c29b36e9625a",
+    "yt": "6b1302d5806128bcd4472c14"
+   },
+   "yt_pending": null,
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 73.7 s, -15.0 LUFS; 9 sets (escalera biblioteca día/noche, durbar, batalla, río Ganges, desierto, campamento exilio, Delhi, torre Sher Mandal, recámara); 1 ronda stills (figuras chicas en escalera, libros/turbante fuera de cuadro, Venus y minarete invisibles: corregido); freeze 0.4 s en 63.2 s; subtítulo roza popText en P0/P9; muerte no mostrada (libros, turbante y polvo ruedan; vela)"
+   },
+   "status": "programado TT+IG Vie 4 18:00; YT Vie 4 23:00 (24 h móvil: 058 00:40Z)",
+   "story": "Humayún (1508–1556), 2º emperador mogol: hereda 1530; derrotado por Sher Shah Suri (Chausa 1539, Kannauj 1540); casi se ahoga en el Ganges, lo salva el aguador Nizam con su odre inflado y (según crónicas) lo deja reinar medio día; exilio en Persia ~15 años; recupera Delhi jul 1555; ene 1556 baja de la azotea de su biblioteca Sher Mandal con libros, oye el azán, quiere arrodillarse, el pie se atora en la túnica, cae por la escalera; muere 3 días después (27 ene 1556). Fuente: Britannica — Humayun."
   }
  },
- "next_num": 59,
+ "next_num": 60,
  "metricool_month_count": {
   "2026-11": 19
  },
