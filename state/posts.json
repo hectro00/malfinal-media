@@ -1532,9 +1532,42 @@
     "total": 79,
     "note": "v4, 69.5 s, -15.1 LUFS; muchas tomas en el mismo set de estantes; golpe no mostrado (casco cae)"
    }
+  },
+  "VID-20261203-057": {
+   "num": "057",
+   "slot": "2026-12-03T21:00:00-06:00",
+   "media": "VID-20261203-057.mp4",
+   "file": "VID-20261203-057.mp4",
+   "title": "Domaba caballos, llegó a emperador… y lo mató un CIERVO 🦌",
+   "hookA": "De mozo de establo a EMPERADOR… y lo mató un ciervo 🦌",
+   "project": "work/057 (engine4/examples/basilio)",
+   "story": "Basilio I el Macedonio: campesino, mozo de establo, coemperador con Miguel III, solo desde 867; ago 886 en una cacería la cornamenta de un ciervo se le atoró en el cinturón y lo arrastró (~16 millas según crónicas); un guardia cortó el cinturón con un cuchillo, Basilio lo creyó atentado y lo hizo ejecutar; murió 29 ago 886 de fiebre.",
+   "source": "Britannica — Basil I; Wikipedia — Basil I",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 66.2,
+   "buffer_ids": {
+    "tt": "6b1203dda1170022f5a2397b",
+    "ig": "6b1203ddbc85def9b18de5c9",
+    "yt": "6b1203de2171fcbd6bf1575a"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG Jue 3 21:00; YT Jue 3 22:40 (24 h móvil: 056 04:20Z, 039 00:20Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 10,
+    "titulo": 9,
+    "total": 80,
+    "note": "v4, 66.2 s, -14.3 LUFS; 9 sets (bosque, aldea, murallas, establo, palacio, recámara, mapa); 1 ronda de encuadre en stills; freeze 0.47 s en vela"
+   }
   }
  },
- "next_num": 57,
+ "next_num": 58,
  "metricool_month_count": {
   "2026-11": 19
  },

@@ -10,6 +10,7 @@
   "yt_pending: 025, 027, 033, 035.",
   "30 nov 11:41: FB 049 subido. 050 Enrique I (Lun 18:00 TT+IG, YT 21:40). Lun 21:00 y Mar 12:00/18:00 SIN cubrir. Push a hectro00 lo niega el proxy: usar URL nuncaverso-sketch (redirige).",
   "30 nov 20:41: FB 051 subido. Producido 052 Felipe de Francia/cerdo (Mar 12:00 TT+IG, YT 13:45). Mar 18:00 y 21:00 SIN cubrir. YT 24h móvil: 050 03:40Z, 052 19:45Z.",
-  "1 dic 11:41: FB 052 subido. Producido 053 Barbarroja/río (Mar 18:00 TT+IG, YT 22:00 = 04:00Z). Mar 21:00 y Mié 12:00/18:00 SIN cubrir. YT 24h móvil: 052 19:45Z, 053 04:00Z(2 dic) → próximo YT libre ≥ 2 dic 19:45Z+15m (Mié 14:00). Push: hacerlo desde /home/claude/malfinal-media (remote nuncaverso-sketch), el clon pipeline con remote hectro00 lo niega el proxy."
+  "1 dic 11:41: FB 052 subido. Producido 053 Barbarroja/río (Mar 18:00 TT+IG, YT 22:00 = 04:00Z). Mar 21:00 y Mié 12:00/18:00 SIN cubrir. YT 24h móvil: 052 19:45Z, 053 04:00Z(2 dic) → próximo YT libre ≥ 2 dic 19:45Z+15m (Mié 14:00). Push: hacerlo desde /home/claude/malfinal-media (remote nuncaverso-sketch), el clon pipeline con remote hectro00 lo niega el proxy.",
+  "3 dic 17:41: el run de las 11:41 y los de 2 dic 17:41/20:41 no dejaron commit (push a hectro00 negado): 037 reusado Mié 21:00, 038 reusado Jue 12:00 (sin YT). Este run: 039 reusado Jue 18:00 (+YT 18:20), FB 056 subido, producido 057 Basilio/ciervo (Jue 21:00, YT 22:40=04:40Z). Vie 12:00/18:00/21:00 SIN cubrir. YT 24h móvil: 039 00:20Z, 057 04:40Z → próximo YT libre ≥ 4 dic 00:35Z+... (Vie 18:40). FB pendiente: 057 (y 039 ya tiene fb_id). PUSH: siempre a https://github.com/nuncaverso-sketch/malfinal-media (redirige a hectro00)."
  ]
 }
