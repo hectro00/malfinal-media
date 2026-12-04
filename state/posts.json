@@ -1565,9 +1565,42 @@
     "total": 80,
     "note": "v4, 66.2 s, -14.3 LUFS; 9 sets (bosque, aldea, murallas, establo, palacio, recámara, mapa); 1 ronda de encuadre en stills; freeze 0.47 s en vela"
    }
+  },
+  "VID-20261204-058": {
+   "num": "058",
+   "slot": "2026-12-04T12:00:00-06:00",
+   "media": "VID-20261204-058.mp4",
+   "file": "VID-20261204-058.mp4",
+   "title": "Invadió Inglaterra con casi 500 barcos… y lo derrotó un TOPO 🐾",
+   "hookA": "500 barcos no lo vencieron… un TOPO sí 🐾",
+   "project": "work/058 (engine4/examples/guillermo)",
+   "story": "Guillermo III de Orange: invadió Inglaterra en 1688 con ~463 barcos, rey de Inglaterra, Escocia e Irlanda; 21 feb 1702 (O.S.) su caballo Sorrel tropezó con una topera en Hampton Court, se rompió la clavícula, complicación pulmonar, murió 8 mar 1702. Jacobitas brindaban por 'the little gentleman in the black velvet waistcoat'.",
+   "source": "Britannica — William III; Wikipedia — William III of England",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 73.7,
+   "buffer_ids": {
+    "tt": "6b122de02171fcbd6b04be8c",
+    "ig": "6b122de1714919c4a86130ad",
+    "yt": "6b122de22171fcbd6b04c2eb"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG Vie 4 12:00; YT Vie 4 18:40 (24 h móvil: 039 00:20Z, 057 04:40Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 73.7 s (atempo 1.05), -14.7 LUFS; 11 sets (parque Hampton Court, Holanda, mar/flota, playa, salón coronación, batalla, túnel topo, recámara, taberna); muerte no mostrada (vela/corona). Camas: rey poco visible."
+   }
   }
  },
- "next_num": 58,
+ "next_num": 59,
  "metricool_month_count": {
   "2026-11": 19
  },
