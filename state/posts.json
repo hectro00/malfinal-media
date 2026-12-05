@@ -1649,5 +1649,15 @@
    "status": "programado",
    "engine": "v2"
   }
+ },
+ "reposts": {
+  "2026-12-05T12:00:00-06:00": {
+   "video": "VID-20261122-034",
+   "buffer_ids": {
+    "tt": "6b144d1d6f7991d6c5c89d82",
+    "ig": "6b144d1eb4760ec00efdeecb"
+   },
+   "why": "slot sin cubrir a <20 min; regla <2h permite reutilizar"
+  }
  }
 }
