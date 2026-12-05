@@ -1623,9 +1623,42 @@
    },
    "status": "programado TT+IG Vie 4 18:00; YT Vie 4 23:00 (24 h móvil: 058 00:40Z)",
    "story": "Humayún (1508–1556), 2º emperador mogol: hereda 1530; derrotado por Sher Shah Suri (Chausa 1539, Kannauj 1540); casi se ahoga en el Ganges, lo salva el aguador Nizam con su odre inflado y (según crónicas) lo deja reinar medio día; exilio en Persia ~15 años; recupera Delhi jul 1555; ene 1556 baja de la azotea de su biblioteca Sher Mandal con libros, oye el azán, quiere arrodillarse, el pie se atora en la túnica, cae por la escalera; muere 3 días después (27 ene 1556). Fuente: Britannica — Humayun."
+  },
+  "VID-20261205-060": {
+   "num": "060",
+   "slot": "2026-12-05T18:00:00-06:00",
+   "media": "VID-20261205-060.mp4",
+   "file": "VID-20261205-060.mp4",
+   "title": "Le encantaban los CAÑONES… y lo mató uno de los suyos 💥",
+   "hookA": "Le encantaban los CAÑONES… y lo mató uno de los suyos 💥",
+   "project": "work/060 (engine4/examples/jacobo)",
+   "story": "Jacobo II de Escocia (1430–1460), rey a los 6 (1437), 'Fiery Face' por marca de nacimiento roja, fanático de la artillería (Mons Meg, regalo de Felipe el Bueno de Borgoña, 1457). 3 ago 1460, asedio de Roxburgh (en manos inglesas): un cañón reventó al disparar una salva junto a él y murió. La reina María de Güeldres siguió el asedio y tomó el castillo; Jacobo III (8 años) coronado en Kelso días después.",
+   "source": "Britannica — James II, king of Scotland; Wikipedia — James II of Scotland / Mons Meg",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 72.1,
+   "buffer_ids": {
+    "tt": "6b1452d66f7991d6c5cc1bcc",
+    "ig": "6b1452d76f7991d6c5cc1c21",
+    "yt": "6b1452d8917a597feb44e420"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG Sáb 5 18:00; YT Sáb 5 19:00 (24 h móvil: 059 05:00Z)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 72.1 s, -14.5 LUFS, sin freeze/black; 11 sets (campo, salón trono, fondo fuego, taller, muelle, Roxburgh, campamento, explosión, abadía Kelso, atardecer); 1 ronda stills (rey/artillero recortados a la izquierda, niño en trono pequeño, marca de nacimiento parecía nariz roja: corregido); muerte no mostrada (destello, humo, corona vuela). Marca roja cubre ojo: puede leerse como moretón."
+   }
   }
  },
- "next_num": 60,
+ "next_num": 61,
  "metricool_month_count": {
   "2026-11": 19
  },
