@@ -1642,7 +1642,7 @@
     "ig": "6b1452d76f7991d6c5cc1c21",
     "yt": "6b1452d8917a597feb44e420"
    },
-   "fb_id": null,
+   "fb_id": "4442529952744242",
    "yt_pending": null,
    "status": "programado TT+IG Sáb 5 18:00; YT Sáb 5 19:00 (24 h móvil: 059 05:00Z)",
    "qa100": {
@@ -1691,6 +1691,14 @@
     "ig": "6b144d1eb4760ec00efdeecb"
    },
    "why": "slot sin cubrir a <20 min; regla <2h permite reutilizar"
+  },
+  "2026-12-06T12:00:00-06:00": {
+   "video": "VID-20261123-035",
+   "buffer_ids": {
+    "tt": "6b159e82b623788d98c2d8d2",
+    "ig": "6b159e7c53f3e69d92d5d67b"
+   },
+   "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (035 ya tiene fb_id)"
   }
  }
 }
