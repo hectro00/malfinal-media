@@ -1690,9 +1690,34 @@
     "total": 77,
     "note": "v4, 66.1 s, -14.5 LUFS; 14 sets (noche/tren, taller, mar, isla, calle, oficina, logo ojo, cuarto oscuro, Washington, persecución, banqueta, recámara); 1 ronda stills (personajes chicos → zoom 1.2, fogata/falsificadores/médico fuera de cuadro corregidos); muerte no mostrada (resbalón, destello, sombrero vuela; el ojo del logo se cierra). Subtítulos chocan con popText en P0/P13."
    }
+  },
+  "VID-20261206-062": {
+   "title": "Le dio nombre a la victoria más cara… y lo derrotó una TEJA 🏺",
+   "project": "pirro",
+   "slot": "2026-12-06T21:00:00-06:00",
+   "media": "VID-20261206-062.mp4",
+   "fb_id": null,
+   "yt_pending": null,
+   "buffer_ids": {
+    "tt": "6b15f977ae5ec0475a7cc54f",
+    "ig": "6b15f97868318216fabc76cc",
+    "yt": "6b15f979e73672f5f7d36cdf"
+   },
+   "source": "Plutarco, Vida de Pirro 21 y 34; Wikipedia — Pirro de Epiro",
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 12,
+    "titulo": 9,
+    "total": 80,
+    "note": "v4, 72.9 s (atempo 1.04), -15.5 LUFS; 11 sets (calle Argos, techo, palacio Epiro, mar/barco, llanura batalla, campamento, diccionario, murallas atardecer/noche, calle noche); TTS se comió el año en P7 → re-sintetizado aparte; 1 ronda stills (elefante y soldados recortados en P3/P4 corregidos); muerte no mostrada (TOC, casco vuela, sombras se acercan)."
+   }
   }
  },
- "next_num": 62,
+ "next_num": 63,
  "metricool_month_count": {
   "2026-11": 19
  },
