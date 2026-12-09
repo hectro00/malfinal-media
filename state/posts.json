@@ -1725,9 +1725,41 @@
     "total": 80,
     "note": "v4, 72.9 s (atempo 1.04), -15.5 LUFS; 11 sets (calle Argos, techo, palacio Epiro, mar/barco, llanura batalla, campamento, diccionario, murallas atardecer/noche, calle noche); TTS se comió el año en P7 → re-sintetizado aparte; 1 ronda stills (elefante y soldados recortados en P3/P4 corregidos); muerte no mostrada (TOC, casco vuela, sombras se acercan)."
    }
+  },
+  "VID-20261208-063": {
+   "num": "063",
+   "slot": "2026-12-09T12:00:00-06:00",
+   "media": "VID-20261208-063.mp4",
+   "file": "VID-20261208-063.mp4",
+   "title": "Emperador de Roma solo 8 meses… y lo mató un BRASERO 🔥",
+   "hookA": "Emperador de Roma solo 8 meses… y lo mató un BRASERO 🔥",
+   "hookB": "Emperador 8 meses… y lo mató un BRASERO 🔥",
+   "project": "work/063 (engine4/examples/joviano)",
+   "story": "Joviano, emperador romano (jun 363–17 feb 364): elegido tras la muerte de Juliano en Persia; paz con Sapor II cediendo 5 provincias y Nísibis; murió en Dadastana (Bitinia/Galacia) en un cuarto recién encalado con brasero de carbón (vapores), o indigestión según Amiano; 32 años.",
+   "source": "Amiano Marcelino, Res Gestae XXV.10.12-14; Encyclopaedia Britannica — Jovian",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 74.5,
+   "buffer_ids": {
+    "tt": "6b18c40c6c8b830c75f01a07",
+    "ig": "6b18c40ce1411cd0876c7981",
+    "yt": "6b18c40d94ff621856337447"
+   },
+   "yt_pending": null,
+   "qa100": {
+    "hook": 15,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 74.5 s, -14.9 LUFS; 12 sets; 1 freeze 0.43 s (mapa); stills OK tras arreglar recorte P0 y corona en P8/P12"
+   }
   }
  },
- "next_num": 63,
+ "next_num": 64,
  "metricool_month_count": {
   "2026-11": 19
  },
