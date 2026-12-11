@@ -1756,7 +1756,8 @@
     "titulo": 9,
     "total": 79,
     "note": "v4, 74.5 s, -14.9 LUFS; 12 sets; 1 freeze 0.43 s (mapa); stills OK tras arreglar recorte P0 y corona en P8/P12"
-   }
+   },
+   "fb_id": "29828417010132357"
   }
  },
  "next_num": 64,
@@ -1800,6 +1801,14 @@
     "ig": "6b159e7c53f3e69d92d5d67b"
    },
    "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (035 ya tiene fb_id)"
+  },
+  "2026-12-11T18:00:00-06:00": {
+   "video": "VID-20261205-060",
+   "buffer_ids": {
+    "tt": "6b1c8a506424bceeb2e7f3a1",
+    "ig": "6b1c8a55eb81417f37dc15dc"
+   },
+   "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (060 ya tiene fb_id)"
   }
  }
 }
