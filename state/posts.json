@@ -1758,9 +1758,34 @@
     "note": "v4, 74.5 s, -14.9 LUFS; 12 sets; 1 freeze 0.43 s (mapa); stills OK tras arreglar recorte P0 y corona en P8/P12"
    },
    "fb_id": "29828417010132357"
+  },
+  "VID-20261211-064": {
+   "slot": "2026-12-11T21:00:00-06:00",
+   "title": "Ganó todas sus batallas… y lo vencieron unas CEREZAS 🍒",
+   "story": "Zachary Taylor, 4-9 jul 1850, cerezas + leche helada",
+   "status": "programado TT+IG+YT Vie 11 21:00",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b1c8f5f6424bceeb2e93317",
+    "ig": "6b1c8f60f30f22d7069797ed",
+    "yt": "6b1c8f61669944ad5fa4979c"
+   },
+   "media": "VID-20261211-064.mp4",
+   "sources": "Britannica — Zachary Taylor; Miller Center (UVA)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 14,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 11,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 72.0 s, -15.2 LUFS; 10 sets (salón, Casa Blanca, campamento, urna, explanada/obelisco, podio, recámara, calendario, asta, cementerio, laboratorio, día de campo); 1 ronda stills (personajes chicos en interiores → zoom, Taylor de pie sobre la cama → sentado, texto hook recortado); subtítulos rozan popText en P15; muerte no mostrada (calendario, vela se apaga, sombrero en silla vacía, bandera a media asta)."
+   }
   }
  },
- "next_num": 64,
+ "next_num": 65,
  "metricool_month_count": {
   "2026-11": 19
  },
