@@ -1783,9 +1783,35 @@
         "total": 78,
         "note": "v4, 72.0 s, -15.2 LUFS; 10 sets (salón, Casa Blanca, campamento, urna, explanada/obelisco, podio, recámara, calendario, asta, cementerio, laboratorio, día de campo); 1 ronda stills (personajes chicos en interiores → zoom, Taylor de pie sobre la cama → sentado, texto hook recortado); subtítulos rozan popText en P15; muerte no mostrada (calendario, vela se apaga, sombrero en silla vacía, bandera a media asta)."
       }
+    },
+    "VID-20261211-065": {
+      "slot": "2026-12-12T12:00:00-06:00",
+      "title": "Hizo temblar a ROMA… y lo venció su nariz 👑",
+      "story": "Átila, rey de los hunos, boda con Ildico 453: borracho, hemorragia nasal mientras dormía",
+      "status": "programado TT+IG+YT Sáb 12 12:00",
+      "fb_id": null,
+      "buffer_ids": {
+        "tt": "6b1cba86669944ad5faf032a",
+        "ig": "6b1cba8fe4127730e13a5c1f",
+        "yt": "6b1cba90eb81417f37e7fd2f"
+      },
+      "media": "VID-20261211-065.mp4",
+      "file": "VID-20261211-065.mp4",
+      "sources": "Jordanes, Getica cap. 49 (citando a Prisco); History.com — Attila",
+      "qa100": {
+        "hook": 15,
+        "retencion": 14,
+        "visual": 11,
+        "narracion": 13,
+        "edicion": 6,
+        "originalidad": 12,
+        "titulo": 9,
+        "total": 80,
+        "note": "v4, 73.6 s, -15.3 LUFS; 12 sets (murallas Roma, estepa, sala oro, mapa, ciudad Italia, río/papa, salón boda, banquete, recámara noche, puerta, río nocturno, ataúdes); 1 ronda stills (Átila/guardias recortados en bordes, banquete muy lejano: corregido); freezes 0.4–0.7 s en escenas nocturnas 59–66 s; muerte y sangre no mostradas (solo texto, corona en el piso, vela apagada)."
+      }
     }
   },
-  "next_num": 65,
+  "next_num": 66,
   "metricool_month_count": {
     "2026-11": 19
   },
