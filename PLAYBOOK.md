@@ -223,3 +223,7 @@ The user may paste YouTube Studio screenshots ("se quedaron para mirar", avg vie
 
 ## YOUTUBE LIMIT = ROLLING 24 h (23 Nov)
 - Evidence: 2 YT sent 23 Nov 01:00Z + 03:02Z → 18:00Z and 00:00Z (24 Nov) both failed "daily posting limit". So it's max 2 YT per ROLLING 24 h, not per UTC day. Leave ≥15 min margin past the 24 h mark. Backlog YT (030 Mié 12:15 → now 031 Mié 12:15, 030 Mié 18:15): new videos for Wed 12:00/18:00 go TT+IG(+FB) with YT as yt_pending.
+
+## PUSH ROUTE (12 Dic)
+- Scheduled runs are only authorized for `nuncaverso-sketch/malfinal-media` (old name; same repo, redirects to hectro00). Pushing to the hectro00 URL is denied by the git proxy → push with `git push https://github.com/nuncaverso-sketch/malfinal-media HEAD:pipeline` (and clone `media` from that URL). Raw URLs on hectro00 still work.
+- Buffer `upload_asset` needs a permission the connector lacks; `create_post` accepts `assets:[{video:{url:"<raw mp4>"}}]` directly.

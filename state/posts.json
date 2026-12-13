@@ -1809,9 +1809,44 @@
     "total": 80,
     "note": "v4, 73.6 s, -15.3 LUFS; 12 sets (murallas Roma, estepa, sala oro, mapa, ciudad Italia, río/papa, salón boda, banquete, recámara noche, puerta, río nocturno, ataúdes); 1 ronda stills (Átila/guardias recortados en bordes, banquete muy lejano: corregido); freezes 0.4–0.7 s en escenas nocturnas 59–66 s; muerte y sangre no mostradas (solo texto, corona en el piso, vela apagada)."
    }
+  },
+  "VID-20261212-066": {
+   "num": "066",
+   "series": 66,
+   "slot": "2026-12-13T12:00:00-06:00",
+   "title": "Era emperador de China… y lo venció un BOTE 🛶",
+   "hookA": "Era EMPERADOR de China… y lo venció un bote 🛶",
+   "hookB": "Era emperador de China… y lo venció un BOTE 🛶",
+   "story": "Emperador Zhengde (Zhu Houzhao, Ming), emperador 1505 a los 13; Leopard House con tigres; alter ego 'general Zhu Shou'; 1520 cayó al agua desde un bote pescando tras beber; enfermó y murió en 1521, 29 años, sin hijos",
+   "sources": "Wikipedia — Zhengde Emperor; EBSCO Research Starters — Zhengde",
+   "media": "VID-20261212-066.mp4",
+   "file": "VID-20261212-066.mp4",
+   "project": "work/066 (engine4/examples/zhengde)",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 71.2,
+   "buffer_ids": {
+    "tt": "6b1e0b084e5641fbcc9996e2",
+    "ig": "6b1e0b082efac0defcf196e0",
+    "yt": "6b1e0b0974fb1334092a913c"
+   },
+   "fb_id": null,
+   "yt_pending": null,
+   "status": "programado TT+IG+YT Dom 13 12:00",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 12,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 71.2 s, -14.9 LUFS; 9 sets (puerta palacio, salón trono, zoológico, mercado, llanura/ejército, río atardecer, recámara, palacio primavera, salón oscuro); 1 ronda stills (sirvientes recortados, médico al borde, jinetes chicos: corregido); planos generales algo lejanos; caída al agua con splash, muerte no mostrada (trono vacío con sombrero)."
+   }
   }
  },
- "next_num": 66,
+ "next_num": 67,
  "metricool_month_count": {
   "2026-11": 19
  },
