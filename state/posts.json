@@ -1844,9 +1844,42 @@
     "total": 78,
     "note": "v4, 71.2 s, -14.9 LUFS; 9 sets (puerta palacio, salón trono, zoológico, mercado, llanura/ejército, río atardecer, recámara, palacio primavera, salón oscuro); 1 ronda stills (sirvientes recortados, médico al borde, jinetes chicos: corregido); planos generales algo lejanos; caída al agua con splash, muerte no mostrada (trono vacío con sombrero)."
    }
+  },
+  "VID-20261213-067": {
+   "num": 67,
+   "title": "Escribió una obra famosísima… y lo mató un PAN 🍞",
+   "hookA": "Escribió una obra famosísima… y lo mató un PAN 🍞",
+   "hookB": "Sobrevivió días sin comer… y lo venció el PRIMER BOCADO 🍞",
+   "media": "VID-20261213-067.mp4",
+   "slot": "2026-12-13T18:00:00-06:00",
+   "status": "programado TT+IG+YT Dom 13 18:00",
+   "engine": "v4",
+   "durationS": 67.6,
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b1edd1fbee0e9daaef642df",
+    "ig": "6b1edd20bee0e9daaef642e0",
+    "yt": "6b1edd2174fb133409680908"
+   },
+   "story": "Thomas Otway (1652–1685), dramaturgo inglés: miedo escénico como actor, amor no correspondido por Elizabeth Barry, soldado en Holanda (1678), Venice Preserv'd (1682); escondido de acreedores en taberna (the Bull) de Tower Hill; según el relato más famoso, pidió un chelín, le dieron una guinea y se atragantó con el primer bocado de pan, 14 abr 1685, 33 años",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thomas_Otway",
+    "https://www.rsc.org.uk/venice-preserved/about-the-play/who-was-thomas-otway"
+   ],
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 12,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 67.6 s, -15.0 LUFS; 9 sets (teatro, calle Londres, estudio, barco, campo holandés, calle noche, Torre de Londres, taberna, panadería); 1 ronda stills (audiencia recortaba a Otway, Torre tapada por edificios: corregido); freezes 0.4–0.5 s ~58 s (estudio vela apagada); muerte no mostrada (pan cae, polvo, escritorio vacío)."
+   }
   }
  },
- "next_num": 67,
+ "next_num": 68,
  "metricool_month_count": {
   "2026-11": 19
  },
