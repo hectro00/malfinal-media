@@ -1877,9 +1877,38 @@
     "total": 78,
     "note": "v4, 67.6 s, -15.0 LUFS; 9 sets (teatro, calle Londres, estudio, barco, campo holandés, calle noche, Torre de Londres, taberna, panadería); 1 ronda stills (audiencia recortaba a Otway, Torre tapada por edificios: corregido); freezes 0.4–0.5 s ~58 s (estudio vela apagada); muerte no mostrada (pan cae, polvo, escritorio vacío)."
    }
+  },
+  "VID-20261213-068": {
+   "num": 68,
+   "title": "Fue rey de Suecia 20 años… y lo mató el POSTRE 🍰",
+   "story": "Adolfo Federico de Suecia (1771), 14 semlas",
+   "file": "VID-20261213-068.mp4",
+   "slot": "2026-12-13T21:00:00-06:00",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b1f32414e5641fbccf2218f",
+    "ig": "6b1f3242bee0e9daae0f64fa"
+   },
+   "yt_pendiente": {
+    "title": "Fue rey de Suecia… y lo mató el POSTRE 🍰",
+    "reason": "límite YT 2/24h rodante (066 18:00Z, 067 00:00Z)"
+   },
+   "status": "programado TT+IG Dom 13 21:00 (YT pendiente)",
+   "source": "Wikipedia — Adolf Frederick, King of Sweden",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 12,
+    "titulo": 9,
+    "total": 78,
+    "note": "v4, 72.2 s, -15.6 LUFS; 8 sets (salón palacio/banquete, Estocolmo día/nieve, parlamento, despacho+sello, taller torno, salón noche); 1 ronda stills (banquete muy lejano, rey pequeño tras la mesa, menú diminuto: zoom corregido); freeze 0.9 s ~44 s (menú); subtítulo roza popText en arenque; muerte no mostrada (velas apagadas, silla vacía, corona en mesa)."
+   }
   }
  },
- "next_num": 68,
+ "next_num": 69,
  "metricool_month_count": {
   "2026-11": 19
  },
