@@ -1905,7 +1905,8 @@
     "titulo": 9,
     "total": 78,
     "note": "v4, 72.2 s, -15.6 LUFS; 8 sets (salón palacio/banquete, Estocolmo día/nieve, parlamento, despacho+sello, taller torno, salón noche); 1 ronda stills (banquete muy lejano, rey pequeño tras la mesa, menú diminuto: zoom corregido); freeze 0.9 s ~44 s (menú); subtítulo roza popText en arenque; muerte no mostrada (velas apagadas, silla vacía, corona en mesa)."
-   }
+   },
+   "ig_retry": "IG error media 14 dic; reprogramado 16 dic 15:00"
   }
  },
  "next_num": 69,
@@ -1973,6 +1974,14 @@
     "ig": "6b1ddbfa576400542845edd3"
    },
    "why": "registrado tarde (corrida 17:41 no hizo commit)"
+  },
+  "2026-12-16T12:00:00-06:00": {
+   "video": "VID-20261125-037",
+   "buffer_ids": {
+    "tt": "6b22cd6f3181e40102b53347",
+    "ig": "6b22cd701ef302c1842f4596"
+   },
+   "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (037 ya tiene fb_id)"
   }
  }
 }
