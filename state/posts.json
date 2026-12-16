@@ -1907,9 +1907,40 @@
     "note": "v4, 72.2 s, -15.6 LUFS; 8 sets (salón palacio/banquete, Estocolmo día/nieve, parlamento, despacho+sello, taller torno, salón noche); 1 ronda stills (banquete muy lejano, rey pequeño tras la mesa, menú diminuto: zoom corregido); freeze 0.9 s ~44 s (menú); subtítulo roza popText en arenque; muerte no mostrada (velas apagadas, silla vacía, corona en mesa)."
    },
    "ig_retry": "IG error media 14 dic; reprogramado 16 dic 15:00"
+  },
+  "VID-20261216-069": {
+   "num": 69,
+   "title": "Sobrevivió a un barco en LLAMAS… y luego subió al TITANIC 🚢",
+   "hookA": "Sobrevivió a un INCENDIO en el mar… y subió al Titanic 🚢",
+   "hookB": "Sobrevivió a un barco en LLAMAS… y subió al TITANIC 🚢",
+   "story": "Ramón Artagaveytia (Montevideo 1840–1912): sobrevivió nadando al incendio del vapor América (Nochebuena 1871, 65 de 164 sobrevivieron); 41 años después, primera clase en el Titanic desde Cherburgo; cuerpo nº 22 recuperado (reloj, monedas de oro)",
+   "project": "artagaveytia",
+   "engine": "v4",
+   "file": "VID-20261216-069.mp4",
+   "durationS": 72.4,
+   "slot": "2026-12-16T18:00:00-06:00",
+   "source": "Wikipedia — Ramón Artagaveytia; Nova Scotia Archives — Titanic fatalities, body No. 22",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b22d36cfaccc639bbff49a8",
+    "ig": "6b22d36dfaccc639bbff49a9",
+    "yt": "6b22d36ed623bbf5ffa22e11"
+   },
+   "status": "programado TT+IG+YT Mié 16 18:00",
+   "qa100": {
+    "hook": 15,
+    "retencion": 13,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 82,
+    "note": "v4, 72.4 s, -15.1 LUFS; 12 sets (pantalla dividida fuego/hielo, cubierta noche, puerto Montevideo, muelle nocturno, carrera vapores+manómetro, incendio, salto+nado, contador 164→65, playa amanecer, +41 años, Berlín, mapa, Cherburgo, camarote+carta, iceberg, Atlántico helado, reloj nº22); 1 ronda stills (salto recortado, iceberg fuera de cuadro, botes diminutos, carta tapaba a Ramón: corregidos); freeze ~0.5 s ~63 s (reloj); subtítulo roza la cara en camarote; muerte no mostrada."
+   }
   }
  },
- "next_num": 69,
+ "next_num": 70,
  "metricool_month_count": {
   "2026-11": 19
  },
