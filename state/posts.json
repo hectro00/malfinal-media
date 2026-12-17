@@ -2005,9 +2005,37 @@
     "total": 79,
     "note": "v4, 72.3 s, -15.0 LUFS; 9 sets (recámara noche, librería NY, estudio, fiesta, mar/barco, Niza riviera, hospital, diagrama coágulo, arco boda playa, cierre libro); 1 hoja stills (camas detrás de personajes sentados, libro espejado, Margaret diminuta en NY/Niza: corregido); patada poco legible (pierna bajo la bata); freezes 0.4 s en 18 s y 68 s; muerte no mostrada (cama vacía)."
    }
+  },
+  "VID-20261217-072": {
+   "title": "Cruzó el MAR a nado… y lo venció un río 🌊",
+   "story": "Matthew Webb (1848–1883), capitán de la marina mercante: primer cruce a nado del Canal de la Mancha sin ayuda (24–25 ago 1875, Dover→Calais, casi 22 h, grasa de marsopa, picadura de medusa, brandy); vivió de exhibiciones (60 h flotando en el Royal Aquarium); murió 24 jul 1883 en los rápidos del Whirlpool bajo las cataratas del Niágara, 35 años. Fuentes: Wikipedia 'Matthew Webb'; Royal Museums Greenwich.",
+   "file": "VID-20261217-072.mp4",
+   "slot": "2026-12-17T18:00:00-06:00",
+   "status": "programado TT+IG Jue 17 18:00 + YT 18:20 (límite YT rodante)",
+   "fb_id": null,
+   "fb_note": "Zapier requiere reconexión",
+   "buffer_ids": {
+    "tt": "6b242432b39652c37ae4a388",
+    "ig": "6b242432937afc8f808f7ff6",
+    "yt": "6b2424335a85e6ebc5a1f1bd"
+   },
+   "durationS": 71.7,
+   "engine": "engine4 v4 + qwen_voice",
+   "example": "engine4/examples/webb",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 12,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass"
+   }
   }
  },
- "next_num": 72,
+ "next_num": 73,
  "metricool_month_count": {
   "2026-11": 19
  },
