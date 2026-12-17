@@ -1972,9 +1972,42 @@
     "total": 82,
     "note": "v4, 72.1 s, -15.0 LUFS; 11 sets (lab museo, fachada museo Chicago+autos 50s, mesa con regla, primer plano pulgar, guía búmslang, libreta animada, tren suburbano, casa noche, desayuno, split teléfono, reloj 3:00/silla vacía, vitrina); 1 ronda stills (serpiente salía de cuadro, cámara mordida cortaba la cara, libreta tapaba el cuerpo, popTexts chocaban con subtítulos: corregidos); freeze ~0.9 s en 38 s (libreta) y 0.5 s en 58 s (reloj); Karl casi no se ve en la ventana del tren; muerte no mostrada."
    }
+  },
+  "VID-20261216-071": {
+   "num": 71,
+   "title": "Escribió el cuento para dormir… y la mató una PATADA 🌙",
+   "hookA": "Escribió el CUENTO para dormir… y la mató una patada 🌙",
+   "hookB": "Escribió el cuento para dormir… y la mató una PATADA 🌙",
+   "story": "Margaret Wise Brown (1910–1952), autora de Goodnight Moon (1947) y >100 libros; comprometida con James Stillman 'Pebble' Rockefeller Jr. (boda planeada en Panamá, luna de miel en su barco); gira de libros en Niza, cirugía (quiste ovárico o apéndice); levantó la pierna para mostrarle al médico lo bien que se sentía → embolia; 13 nov 1952, 42 años",
+   "project": "margaret",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "file": "VID-20261216-071.mp4",
+   "media": "VID-20261216-071.mp4",
+   "durationS": 72.3,
+   "slot": "2026-12-17T12:00:00-06:00",
+   "source": "Wikipedia — Margaret Wise Brown",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b2350f9df101201b0cb6f49",
+    "ig": "6b2350faf2e4ce8c6e571d6b",
+    "yt": "6b2350fa9e2b71323a0ec15a"
+   },
+   "status": "programado TT+IG+YT Jue 17 12:00",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 10,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 79,
+    "note": "v4, 72.3 s, -15.0 LUFS; 9 sets (recámara noche, librería NY, estudio, fiesta, mar/barco, Niza riviera, hospital, diagrama coágulo, arco boda playa, cierre libro); 1 hoja stills (camas detrás de personajes sentados, libro espejado, Margaret diminuta en NY/Niza: corregido); patada poco legible (pierna bajo la bata); freezes 0.4 s en 18 s y 68 s; muerte no mostrada (cama vacía)."
+   }
   }
  },
- "next_num": 71,
+ "next_num": 72,
  "metricool_month_count": {
   "2026-11": 19
  },
