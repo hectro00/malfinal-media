@@ -1938,9 +1938,43 @@
     "total": 82,
     "note": "v4, 72.4 s, -15.1 LUFS; 12 sets (pantalla dividida fuego/hielo, cubierta noche, puerto Montevideo, muelle nocturno, carrera vapores+manómetro, incendio, salto+nado, contador 164→65, playa amanecer, +41 años, Berlín, mapa, Cherburgo, camarote+carta, iceberg, Atlántico helado, reloj nº22); 1 ronda stills (salto recortado, iceberg fuera de cuadro, botes diminutos, carta tapaba a Ramón: corregidos); freeze ~0.5 s ~63 s (reloj); subtítulo roza la cara en camarote; muerte no mostrada."
    }
+  },
+  "VID-20261216-070": {
+   "num": 70,
+   "title": "Lo mordió una serpiente… y tomó APUNTES 🐍",
+   "hookA": "Lo mordió una SERPIENTE… y tomó apuntes 🐍",
+   "hookB": "Lo mordió una serpiente… y tomó APUNTES 🐍",
+   "story": "Karl Patterson Schmidt (1890–1957), herpetólogo del Chicago Natural History Museum: 25 sep 1957 lo mordió en el pulgar una cría de búmslang (~76 cm) enviada por el Lincoln Park Zoo para identificarla; creyó que no inyectaría veneno suficiente, anotó síntomas en su diario, volvió en tren a Homewood, cena pan con leche; mañana del 26 mejor (desayuno cereal, huevos, café); rechazó atención médica ('alteraría los síntomas'); tras comer llamó a su esposa; murió ~15:00 del 26 sep (parálisis respiratoria/hemorragias)",
+   "project": "schmidt",
+   "engine": "v4",
+   "file": "VID-20261216-070.mp4",
+   "durationS": 72.1,
+   "slot": "2026-12-16T21:00:00-06:00",
+   "source": "Wikipedia — Karl Patterson Schmidt; The World (PRI) 10 nov 2015 'He documented his own death by snakebite'",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b2327bfb6be098f5941d76a",
+    "ig": "6b2327bf55ab2eb5f02c85c5"
+   },
+   "yt_pending": {
+    "title": "Lo mordió una SERPIENTE… y tomó apuntes 🐍",
+    "why": "Buffer: límite YouTube 1/día alcanzado (16 dic)"
+   },
+   "status": "programado TT+IG Mié 16 21:00 (YT pendiente)",
+   "qa100": {
+    "hook": 15,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 82,
+    "note": "v4, 72.1 s, -15.0 LUFS; 11 sets (lab museo, fachada museo Chicago+autos 50s, mesa con regla, primer plano pulgar, guía búmslang, libreta animada, tren suburbano, casa noche, desayuno, split teléfono, reloj 3:00/silla vacía, vitrina); 1 ronda stills (serpiente salía de cuadro, cámara mordida cortaba la cara, libreta tapaba el cuerpo, popTexts chocaban con subtítulos: corregidos); freeze ~0.9 s en 38 s (libreta) y 0.5 s en 58 s (reloj); Karl casi no se ve en la ventana del tren; muerte no mostrada."
+   }
   }
  },
- "next_num": 70,
+ "next_num": 71,
  "metricool_month_count": {
   "2026-11": 19
  },

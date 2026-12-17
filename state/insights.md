@@ -107,3 +107,4 @@ Updated: 2026-11-22 ~14:55: usuario hizo público el repo → 029/030/031 reprog
 - Every key beat shown on screen; the twist is clear in the last line.
 - 62-75 s (user: do NOT shorten, monetization); average shot ≤2.5 s; loop ending.
 - Burned-in subtitles, numbers as digits.
+- 16 dic 17:41: Zapier desconectado (needs_reconnect) → FB de 069 NO subido. Buffer YouTube ahora rechaza con 'maximum ... in a day (1)'.
