@@ -2104,9 +2104,33 @@
     "gates": "all_gates_pass",
     "note": "v4, 66.7 s, -15.1 LUFS; 11 sets (Central Park otoño, campo de batalla, puerto 1803, salón Baltimore, iglesia, palacio París+ANULADO, cuarto cuna, mapa árbol familiar, West Point/Crimea, NY, split Waterloo/Central Park); 1 ronda stills (árbol fuera de cuadro, soldados recortados, split mal encuadrado: corregidos; nameCard largo recortado: corregido); subtítulos muestran respelling (Bétsi, Uest); tropiezo cómico, muerte no mostrada (polvo + sombrero + banca vacía)."
    }
+  },
+  "VID-20261218-075": {
+   "title": "Sobrevivió al NIÁGARA en un barril… y lo venció una cáscara 🍊",
+   "slot": "2026-12-18T18:00:00-06:00",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b25753781f4f96425dd5ae3",
+    "ig": "6b2575382b182f5020ba040c"
+   },
+   "status": "programado TT+IG Vie 18 18:00 (YT pendiente por límite rodante; FB pendiente: Zapier requiere reconexión)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 79,
+    "gates": "all_gates_pass",
+    "note": "v4, 67.3 s, -15.0 LUFS; 12 sets (cataratas lateral/frontal, calle cáscara, circo clavado, taller herrero, orilla barril, hospital camilla, cama+calendario, gira escenario, puerto NZ, calle NZ, rayos X, retrato); 1 ronda stills (clavadista diminuto, paciente fuera de la camilla/cama, piernas bajo el barril, calendario y ayudante recortados: corregidos); sin freezes; subtítulo roza etiquetas en rayos X; muerte no mostrada (cama vacía + sombrero)."
+   },
+   "file": "VID-20261218-075.mp4",
+   "story": "Bobby Leach (1858–1926), ex-artista del circo Barnum & Bailey: segundo ser humano y primer hombre en caer por las Horseshoe Falls del Niágara en barril (acero), 25 jul 1911; rodillas rotas y mandíbula fracturada, ~6 meses en hospital; giras contando la hazaña; en 1926, de gira en Nueva Zelanda, resbaló con una cáscara de naranja, se rompió la pierna, gangrena, amputación; murió ~2 meses después (28 abr 1926). Fuentes: Wikipedia 'Bobby Leach'; Snopes 'Did Bobby Leach survive Niagara Falls…'."
   }
  },
- "next_num": 75,
+ "next_num": 76,
  "metricool_month_count": {
   "2026-11": 19
  },
