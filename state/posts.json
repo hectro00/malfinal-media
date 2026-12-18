@@ -2004,6 +2004,10 @@
     "titulo": 9,
     "total": 79,
     "note": "v4, 72.3 s, -15.0 LUFS; 9 sets (recámara noche, librería NY, estudio, fiesta, mar/barco, Niza riviera, hospital, diagrama coágulo, arco boda playa, cierre libro); 1 hoja stills (camas detrás de personajes sentados, libro espejado, Margaret diminuta en NY/Niza: corregido); patada poco legible (pierna bajo la bata); freezes 0.4 s en 18 s y 68 s; muerte no mostrada (cama vacía)."
+   },
+   "yt_pending": {
+    "title": "Escribió el cuento para dormir… y la mató una PATADA 🌙",
+    "why": "Buffer YT error 'daily posting limit' 17 dic 12:00 (post 6b2350fa9e2b71323a0ec15a en error)"
    }
   },
   "VID-20261217-072": {
@@ -2033,9 +2037,43 @@
     "total": 80,
     "gates": "all_gates_pass"
    }
+  },
+  "VID-20261217-073": {
+   "title": "Copió a sus MARCIANOS… y lo mató su experimento 🩸",
+   "hookA": "Escribió sobre MARCIANOS… y se cambió la sangre 🩸",
+   "hookB": "Copió a sus MARCIANOS… y lo mató su experimento 🩸",
+   "burned": "B",
+   "story": "Alexander Bogdanov (1873–1928), médico, filósofo y autor de 'Estrella Roja' (1908, marcianos que comparten sangre para rejuvenecer). En 1926 fundó en Moscú el instituto de transfusión de sangre; se hizo 11 transfusiones; en la 12.ª intercambió sangre con un estudiante con malaria y tuberculosis; el estudiante se recuperó y Bogdanov murió el 7 abr 1928 (54 años). Fuentes: Wikipedia 'Alexander Bogdanov'; PubMed 17900494 'Alexander Bogdanov: the forgotten pioneer of blood transfusion'.",
+   "file": "VID-20261217-073.mp4",
+   "slot": "2026-12-17T21:00:00-06:00",
+   "status": "programado TT+IG Jue 17 21:00 (YT pendiente, FB pendiente: Zapier requiere reconexión)",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b2478f251188606e6ff910c",
+    "ig": "6b2478f751188606e6ff966c"
+   },
+   "yt_pending": {
+    "title": "Escribió sobre MARCIANOS… y se cambió la sangre 🩸",
+    "why": "límite YouTube rodante (072 YT 18 dic 00:20Z)"
+   },
+   "durationS": 70.5,
+   "engine": "engine4 v4 + qwen_voice",
+   "example": "engine4/examples/bogdanov",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 70.5 s, -15.4 LUFS; 9 sets (Marte, calle Rusia nieve, estudio, espejo, fachada instituto 1926/hoy, laboratorio, estante frascos, empate transfusión, silla vacía); 1 hoja stills (Marte/Moscú/estudiante pequeños: zoom corregido; toma final faltaba: corregido); hook regrabado a 9 palabras; sin freezes; subtítulos rozan pecho en primer plano; muerte no mostrada (silla vacía con lentes)."
+   }
   }
  },
- "next_num": 73,
+ "next_num": 74,
  "metricool_month_count": {
   "2026-11": 19
  },
