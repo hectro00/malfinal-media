@@ -2007,7 +2007,8 @@
    },
    "yt_pending": {
     "title": "Escribió el cuento para dormir… y la mató una PATADA 🌙",
-    "why": "Buffer YT error 'daily posting limit' 17 dic 12:00 (post 6b2350fa9e2b71323a0ec15a en error)"
+    "why": "Buffer YT error 'daily posting limit' 17 dic 12:00 (post 6b2350fa9e2b71323a0ec15a en error)",
+    "retry": "Buffer post 6b2350fa9e2b71323a0ec15a reprogramado a 2026-12-18 18:40 CST (00:40Z 19 dic)"
    }
   },
   "VID-20261217-072": {
@@ -2071,9 +2072,41 @@
     "gates": "all_gates_pass",
     "note": "v4, 70.5 s, -15.4 LUFS; 9 sets (Marte, calle Rusia nieve, estudio, espejo, fachada instituto 1926/hoy, laboratorio, estante frascos, empate transfusión, silla vacía); 1 hoja stills (Marte/Moscú/estudiante pequeños: zoom corregido; toma final faltaba: corregido); hook regrabado a 9 palabras; sin freezes; subtítulos rozan pecho en primer plano; muerte no mostrada (silla vacía con lentes)."
    }
+  },
+  "VID-20261218-074": {
+   "slot": "2026-12-18T12:00:00-06:00",
+   "title": "Pariente de NAPOLEÓN… y lo tumbó una correa 🐕",
+   "project": "bonaparte",
+   "media": "VID-20261218-074.mp4",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b24a45f51188606e60de5f3",
+    "ig": "6b24a4601944729d88a5fc60"
+   },
+   "yt_pending": {
+    "title": "Su tío bisabuelo era NAPOLEÓN… y lo tumbó una CORREA 🐕",
+    "why": "YT 1/24h rodante: 072 18 dic 00:20Z; 071 reprogramado 19 dic 00:40Z"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jerome_Napoleon_Bonaparte_II",
+    "https://nysun.com/article/on-the-town-end-of-the-line"
+   ],
+   "status": "programado TT+IG Vie 18 12:00 (YT pendiente, FB pendiente: Zapier requiere reconexión)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 12,
+    "edicion": 6,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 79,
+    "gates": "all_gates_pass",
+    "note": "v4, 66.7 s, -15.1 LUFS; 11 sets (Central Park otoño, campo de batalla, puerto 1803, salón Baltimore, iglesia, palacio París+ANULADO, cuarto cuna, mapa árbol familiar, West Point/Crimea, NY, split Waterloo/Central Park); 1 ronda stills (árbol fuera de cuadro, soldados recortados, split mal encuadrado: corregidos; nameCard largo recortado: corregido); subtítulos muestran respelling (Bétsi, Uest); tropiezo cómico, muerte no mostrada (polvo + sombrero + banca vacía)."
+   }
   }
  },
- "next_num": 74,
+ "next_num": 75,
  "metricool_month_count": {
   "2026-11": 19
  },
