@@ -2191,10 +2191,51 @@
     "total": 80,
     "gates": "all_gates_pass",
     "note": "v4, 71.3 s, -15.0 LUFS; 9 sets (circo pista, carpa día/noche, herrería, close-up tablas, hospital Berlín, sala); hook recortado a 8 palabras cortando 'con las manos' del audio"
+   },
+   "notes": [
+    "YT falló daily limit 19 dic 18:00Z; reprogramado 2026-12-20T00:58Z (6b25f564b69b913abb9a6311)"
+   ]
+  },
+  "VID-20261219-078": {
+   "num": 78,
+   "title": "Iba a ser REINA de Italia… y la mató un cigarro escondido 🚬",
+   "hookA": "Iba a ser REINA de Italia… y la mató un cigarro 🚬",
+   "hookB": "Iba a ser REINA de Italia… y la mató un cigarro escondido 🚬",
+   "story": "Archiduquesa Matilde de Austria (25 ene 1849–6 jun 1867), hija del mariscal Archiduque Alberto (prohibía fumar) y Hildegarda de Baviera (m. 1864); prometida prevista de Humberto de Saboya. 22 may 1867, Palacio de Hetzendorf, vestido de gasa para ir al teatro; escondió el cigarro tras la espalda al oír a su padre; el vestido se incendió; murió 2 semanas después con la familia presente, 18 años. Humberto se casó con Margarita en 1868.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archduchess_Mathilda_of_Austria",
+    "https://www.historyofroyalwomen.com/austria/archduchess-mathilde-austria-teschen-secret-cigarette"
+   ],
+   "project": "matilde",
+   "file": "VID-20261219-078.mp4",
+   "media": "VID-20261219-078.mp4",
+   "slot": "2026-12-19T18:00:00-06:00",
+   "fb_id": null,
+   "fb_pending": "Zapier needs_reconnect 19 dic",
+   "buffer_ids": {
+    "tt": "6b26c8b1425e7504c44e7e1e",
+    "ig": "6b26c8b1544619e160b1f1b1"
+   },
+   "yt_pending": {
+    "title": "Iba a ser REINA de Italia… y la mató un cigarro 🚬",
+    "why": "YT 077 falló 'daily limit' 19 dic 18:00Z (solo 071 00:40Z en 24 h); 077 YT reprogramado 20 dic 00:58Z"
+   },
+   "status": "programado TT+IG Sáb 19 18:00 (YT pendiente; FB pendiente: Zapier requiere reconexión)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 81,
+    "gates": "all_gates_pass",
+    "note": "v4, 72.1 s, -15.0 LUFS; 9 sets; hook re-TTS a 10 palabras; longest_static 27 s (varias tomas en el salón)"
    }
   }
  },
- "next_num": 78,
+ "next_num": 79,
  "metricool_month_count": {
   "2026-11": 19
  },

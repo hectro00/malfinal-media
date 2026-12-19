@@ -70,3 +70,4 @@ Rule (user): each video gets 1 attempt + at most 1 maximized redo, then it gets 
 - Realistic people: `K.person('modular_men/King'|'modular_men/Adventurer'|'modular_women/Medieval', pos, rotY, h, {parent, recolor:{MatName:hex}})` + `K.posePerson(P, {walk, arms:'down|up|flail|cling|talk|forward|cross|point|sitlap', sit, sitDrop, fall, look, pos, yaw, t}, f)` (bone aiming, no Mixamo).
 - Captions v4: `python3 qa/captions_me.py PROJ` (2–4 words, white Poppins Medium 84, soft shadow, no box). Render at 540 wide (~1.55 s/f, 26 people).
 - Example: engine2/examples/erfurt_real.js (cutaway building with soil cross-section, hinged floor segments, splash drops, gas/dust sprites).
+- (19 dic) Copia engine.js + lib.js a work/NNN/web (no solo index.html+fonts). crowdRow expr es función: expr: () => 'sad'. YT dio "daily limit" con solo 1 envío en 24 h: dejar ≥ 24h15m tras el último YT enviado.
