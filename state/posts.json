@@ -2134,7 +2134,7 @@
    "title": "Sobrevivió a una BATALLA… y lo derrotó el baño 🚽",
    "media": "VID-20261218-076.mp4",
    "fb_id": null,
-   "fb_pending": "Zapier desconectado (needs_reconnect) 18 dic",
+   "fb_pending": "Zapier desconectado (needs_reconnect) 18-19 dic; slot 21:00 pasó sin FB",
    "buffer_ids": {
     "tt": "6b25c936f769fff11515a057",
     "ig": "6b25c9379707a6660055e226"
@@ -2156,9 +2156,45 @@
    },
    "source": "Wikipedia — George II of Great Britain (Dettingen 1743; muerte 25 oct 1760 en Kensington, aneurisma/ruptura aórtica tras ir al retrete)",
    "story": "Jorge II de Gran Bretaña (1683–1760): último monarca británico en dirigir tropas en batalla (Dettingen 1743, su caballo huyó y siguió a pie); murió en el retrete de Kensington Palace, ruptura de aorta."
+  },
+  "VID-20261219-077": {
+   "num": 77,
+   "title": "Doblaba HIERRO con las manos… y lo venció un clavo 🔩",
+   "hookA": "Doblaba HIERRO con las manos… y lo venció un clavo 🔩",
+   "hookB": "Doblaba HIERRO con las manos… y lo venció un clavo 🔩",
+   "story": "Zishe (Siegmund) Breitbart, 'Rey de Hierro', forzudo de circo polaco, hijo de herreros (Stryków). Doblaba barras, rompía cadenas con los dientes, sostenía carros con gente, levantaba un elefante bebé. 1925, Radom: al clavar con la mano un clavo/espiga en cinco tablas de roble se hirió la rodilla con un clavo oxidado; infección, 8 semanas, 10 operaciones, murió en Berlín 1925 (fecha disputada 29 sep / 12 oct; edad disputada, por eso no se dice).",
+   "project": "breitbart",
+   "file": "VID-20261219-077.mp4",
+   "media": "VID-20261219-077.mp4",
+   "slot": "2026-12-19T12:00:00-06:00",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zishe_Breitbart",
+    "https://blog.nli.org.il/en/zishe_breitbart/"
+   ],
+   "buffer_ids": {
+    "tt": "6b25f55a4d1fecd24a819552",
+    "ig": "6b25f56387352906bef7f7ee",
+    "yt": "6b25f564b69b913abb9a6311"
+   },
+   "fb_id": null,
+   "fb_pending": "Zapier desconectado (needs_reconnect) 18-19 dic",
+   "status": "programado TT+IG+YT Sáb 19 12:00",
+   "durationS": 71.3,
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 71.3 s, -15.0 LUFS; 9 sets (circo pista, carpa día/noche, herrería, close-up tablas, hospital Berlín, sala); hook recortado a 8 palabras cortando 'con las manos' del audio"
+   }
   }
  },
- "next_num": 77,
+ "next_num": 78,
  "metricool_month_count": {
   "2026-11": 19
  },
