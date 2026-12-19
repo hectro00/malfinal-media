@@ -2128,9 +2128,37 @@
    },
    "file": "VID-20261218-075.mp4",
    "story": "Bobby Leach (1858–1926), ex-artista del circo Barnum & Bailey: segundo ser humano y primer hombre en caer por las Horseshoe Falls del Niágara en barril (acero), 25 jul 1911; rodillas rotas y mandíbula fracturada, ~6 meses en hospital; giras contando la hazaña; en 1926, de gira en Nueva Zelanda, resbaló con una cáscara de naranja, se rompió la pierna, gangrena, amputación; murió ~2 meses después (28 abr 1926). Fuentes: Wikipedia 'Bobby Leach'; Snopes 'Did Bobby Leach survive Niagara Falls…'."
+  },
+  "VID-20261218-076": {
+   "slot": "2026-12-18T21:00:00-06:00",
+   "title": "Sobrevivió a una BATALLA… y lo derrotó el baño 🚽",
+   "media": "VID-20261218-076.mp4",
+   "fb_id": null,
+   "fb_pending": "Zapier desconectado (needs_reconnect) 18 dic",
+   "buffer_ids": {
+    "tt": "6b25c936f769fff11515a057",
+    "ig": "6b25c9379707a6660055e226"
+   },
+   "yt_pending": {
+    "title": "Último rey en una BATALLA… y lo derrotó el baño 🚽",
+    "why": "YT rodante: 071 programado 19 dic 00:40Z"
+   },
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 81,
+    "note": "v4, 72.1 s, -15.3 LUFS; 10 sets (batalla, caballo desbocado, salón trono, cortesanos, palacio exterior amanecer, alcoba reloj, pasillo/puerta, lámina aorta, retrato sepia); frase 4 regenerada (TTS omitió el año)"
+   },
+   "source": "Wikipedia — George II of Great Britain (Dettingen 1743; muerte 25 oct 1760 en Kensington, aneurisma/ruptura aórtica tras ir al retrete)",
+   "story": "Jorge II de Gran Bretaña (1683–1760): último monarca británico en dirigir tropas en batalla (Dettingen 1743, su caballo huyó y siguió a pie); murió en el retrete de Kensington Palace, ruptura de aorta."
   }
  },
- "next_num": 76,
+ "next_num": 77,
  "metricool_month_count": {
   "2026-11": 19
  },
