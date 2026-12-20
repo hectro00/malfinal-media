@@ -2233,9 +2233,47 @@
     "gates": "all_gates_pass",
     "note": "v4, 72.1 s, -15.0 LUFS; 9 sets; hook re-TTS a 10 palabras; longest_static 27 s (varias tomas en el salón)"
    }
+  },
+  "VID-20261219-079": {
+   "num": 79,
+   "title": "Atropellada por un CARRO a 6 km/h… en 1896 🚗",
+   "hookA": "La atropelló un CARRO… a paso de caminata 🚗",
+   "hookB": "Atropellada por un CARRO a 6 km/h… en 1896 🚗",
+   "story": "Bridget Driscoll (c.1851–1896), 44, Croydon: 17 ago 1896, terrenos del Crystal Palace (Dolphin Terrace), Londres, con su hija May y su amiga Elizabeth Murphy. Carro de demostración de la Anglo-French Motor Carriage Company, conductor Arthur James Edsall; él dijo 4 mph (~6 km/h); testigo: 'a reckless pace, like a fire engine'; pasajera Alice Standing dijo que modificó el motor; audiencia ~6 h, veredicto muerte accidental; forense Percy Morrison: esperaba que 'such a thing would never happen again'. Primera peatona muerta por un automóvil en Gran Bretaña.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_of_Bridget_Driscoll",
+    "https://gracesguide.co.uk/Bridget_Driscoll"
+   ],
+   "project": "driscoll",
+   "media": "VID-20261219-079.mp4",
+   "file": "VID-20261219-079.mp4",
+   "slot": "2026-12-19T21:00:00-06:00",
+   "fb_id": null,
+   "fb_pending": "Zapier desconectado (needs_reconnect)",
+   "buffer_ids": {
+    "tt": "6b271aadc7a6e541bdfa3f66",
+    "ig": "6b271aaecdca2b4c2a494a51"
+   },
+   "yt_pending": {
+    "title": "La atropelló un CARRO… a paso de caminata 🚗",
+    "why": "Buffer: límite diario YouTube (077 YT programado 20 dic 00:58Z)"
+   },
+   "status": "programado TT+IG Sáb 19 21:00 (YT pendiente; FB pendiente: Zapier requiere reconexión)",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 63.3 s, -15.0 LUFS; sets: terrenos Palacio de Cristal (vestíbulo de vidrio, terraza), carro 1896, sala de audiencia, periódico, autopista nocturna; impacto nunca mostrado (polvo + sombrero)."
+   }
   }
  },
- "next_num": 79,
+ "next_num": 80,
  "metricool_month_count": {
   "2026-11": 19
  },
