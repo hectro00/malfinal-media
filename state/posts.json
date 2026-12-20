@@ -2271,9 +2271,44 @@
     "gates": "all_gates_pass",
     "note": "v4, 63.3 s, -15.0 LUFS; sets: terrenos Palacio de Cristal (vestíbulo de vidrio, terraza), carro 1896, sala de audiencia, periódico, autopista nocturna; impacto nunca mostrado (polvo + sombrero)."
    }
+  },
+  "VID-20261220-080": {
+   "num": 80,
+   "project": "harrison",
+   "title": "Dio el discurso MÁS LARGO… y duró 31 días 🎤",
+   "hookA": "El discurso MÁS LARGO… y duró 31 días 🎤",
+   "hookB": "Dio el discurso MÁS LARGO… y duró 31 días 🎤",
+   "story": "William Henry Harrison (1773–1841): 4 mar 1841 juró en Washington bajo frío y viento, llegó a caballo sin abrigo ni sombrero, discurso de 8.445 palabras (~1 h 45 min). Enfermó ~26 mar; tratado con sangrías/ventosas, opio y otros remedios; murió 4 abr 1841 a los 31 días, primer presidente muerto en el cargo. 2014 (McHugh & Mackowiak, Clin Infect Dis): probable fiebre entérica por agua contaminada cerca de un campo de aguas negras río arriba del suministro de la Casa Blanca.",
+   "sources": [
+    "https://constitutioncenter.org/blog/what-really-killed-the-first-president-to-die-in-office",
+    "https://history.com/news/did-william-henry-harrisons-inauguration-speech-kill-him"
+   ],
+   "file": "VID-20261220-080.mp4",
+   "media": "VID-20261220-080.mp4",
+   "slot": "2026-12-20T12:00:00-06:00",
+   "fb_id": null,
+   "fb_pending": "Zapier needs_reconnect 19 dic",
+   "buffer_ids": {
+    "tt": "6b27446b8853afb10b01db38",
+    "ig": "6b27446bcdca2b4c2a55bb1f",
+    "yt": "6b27446cc7a6e541bd072439"
+   },
+   "status": "programado TT+IG+YT Dom 20 12:00 (FB pendiente: Zapier requiere reconexión)",
+   "qa100": {
+    "hook": 13,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 79,
+    "gates": "all_gates_pass",
+    "note": "v4, 68.4 s, -14.9 LUFS; 13 sets (Capitolio, caballo, discurso+pergamino, reloj, Casa Blanca, cuarto enfermo, vela, periódico, laboratorio 2014, campo aguas negras+gérmenes, vaso); muerte implícita (vela apagada + crespón)"
+   }
   }
  },
- "next_num": 80,
+ "next_num": 81,
  "metricool_month_count": {
   "2026-11": 19
  },
