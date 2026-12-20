@@ -2306,9 +2306,44 @@
     "gates": "all_gates_pass",
     "note": "v4, 68.4 s, -14.9 LUFS; 13 sets (Capitolio, caballo, discurso+pergamino, reloj, Casa Blanca, cuarto enfermo, vela, periódico, laboratorio 2014, campo aguas negras+gérmenes, vaso); muerte implícita (vela apagada + crespón)"
    }
+  },
+  "VID-20261220-081": {
+   "num": 81,
+   "project": "work/081 (engine4/examples/sedgwick)",
+   "slot": "2026-12-20T18:00:00-06:00",
+   "title": "\"Ni a un ELEFANTE\"… y fueron sus últimas palabras 🐘",
+   "hookA": "\"Ni a un ELEFANTE\"… sus últimas palabras 🐘",
+   "hookB": "\"Ni a un ELEFANTE\"… y fueron sus últimas palabras 🐘",
+   "story": "John Sedgwick (1813–1864), mayor general de la Unión, VI Cuerpo, 'Uncle John'. 9 may 1864, Spotsylvania Court House (Virginia): acomodando artillería, reprochó a sus hombres que se agacharan ante francotiradores confederados (~1.000 yardas): 'They couldn't hit an elephant at this distance'. Momentos después, bala bajo el ojo izquierdo; cayó sobre su oficial Martin T. McMahon. Grant: 'Is he really dead?'",
+   "sources": [
+    "https://battlefields.org/learn/articles/death-john-sedgwick",
+    "https://en.wikipedia.org/wiki/John_Sedgwick"
+   ],
+   "media": "VID-20261220-081.mp4",
+   "fb_id": null,
+   "fb_pending": "Zapier needs_reconnect 20 dic",
+   "buffer_ids": {
+    "tt": "6b281965544619e16029825a",
+    "ig": "6b28196678d95f3ab2076fe1",
+    "yt": "6b2819671ade8fa540b2e3f8"
+   },
+   "status": "programado TT+IG+YT Dom 20 18:00 (FB pendiente: Zapier requiere reconexión)",
+   "durationS": 68.3,
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 13,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 68.3 s, -14.6 LUFS; sets: trinchera/cañones, campo amplio, línea de árboles con francotirador, globo elefante, tienda de Grant, libro, bandera a media asta; muerte no mostrada (kepí cae)."
+   }
   }
  },
- "next_num": 81,
+ "next_num": 82,
  "metricool_month_count": {
   "2026-11": 19
  },
