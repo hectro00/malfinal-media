@@ -2378,9 +2378,49 @@
     "total": 81,
     "note": "v4, 70.4 s, -15.1 LUFS; 9 sets (bosque nevado, carbonera noche, cabaña, fiesta/acordeón, calle Estocolmo, recepción, cuarto 11 con chinches/gas, pasillo, tarjeta final); muerte no mostrada (puerta, silla vacía)."
    }
+  },
+  "VID-20261221-083": {
+   "num": 83,
+   "project": "work/083 (engine4/examples/moliere)",
+   "slot": "2026-12-21T18:00:00-06:00",
+   "title": "Fingía estar ENFERMO en el teatro… y murió de verdad 🎭",
+   "hookA": "Fingía estar ENFERMO… y murió de verdad 🎭",
+   "hookB": "Fingía estar ENFERMO en el teatro… y murió de verdad 🎭",
+   "story": "Molière (1622–1673): 17 feb 1673, cuarta función de Le Malade imaginaire (Palais-Royal), interpretaba a Argan, el hipocondríaco; enfermo de los pulmones (TB), ataque de tos en escena que el público tomó como actuación; terminó la obra, lo llevaron a casa en su silla, murió esa noche a los 51; el sacerdote no llegó a tiempo; enterrado de noche (restricciones a actores).",
+   "sources": [
+    "https://blog.oup.com/2013/02/tragic-death-of-an-actor-moliere/",
+    "Britannica — Molière"
+   ],
+   "media": "VID-20261221-083.mp4",
+   "file": "VID-20261221-083.mp4",
+   "engine": "v4",
+   "voice": "qwen-narrador",
+   "durationS": 69.3,
+   "buffer_ids": {
+    "tt": "6b296a517a792a6c599e9734",
+    "ig": "6b296a53a56bea5a803013aa"
+   },
+   "fb_id": null,
+   "fb_pending": "Zapier needs_reconnect 21 dic",
+   "yt_pending": {
+    "title": "Fingía estar ENFERMO… y murió de verdad 🎭",
+    "why": "Buffer: límite YouTube 1/día (081 reprogramado 21 dic 12:20)"
+   },
+   "status": "programado TT+IG Lun 21 18:00",
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 82,
+    "note": "v4, 69.3 s, -14.7 LUFS; 8 sets (escenario+público, calle París día/noche, estudio, palacio, alcoba, cementerio); muerte no mostrada (vela apagada, silla vacía); hats night/crown/doc añadidos en engine local"
+   }
   }
  },
- "next_num": 83,
+ "next_num": 84,
  "metricool_month_count": {
   "2026-11": 19
  },
