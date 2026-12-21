@@ -2305,7 +2305,8 @@
     "total": 79,
     "gates": "all_gates_pass",
     "note": "v4, 68.4 s, -14.9 LUFS; 13 sets (Capitolio, caballo, discurso+pergamino, reloj, Casa Blanca, cuarto enfermo, vela, periódico, laboratorio 2014, campo aguas negras+gérmenes, vaso); muerte implícita (vela apagada + crespón)"
-   }
+   },
+   "yt_error": "Buffer YT 6b27446cc7a6e541bd072439 error 'daily posting limit' 20 dic 18:00Z; queda yt_pendiente"
   },
   "VID-20261220-081": {
    "num": 81,
@@ -2341,9 +2342,44 @@
     "gates": "all_gates_pass",
     "note": "v4, 68.3 s, -14.6 LUFS; sets: trinchera/cañones, campo amplio, línea de árboles con francotirador, globo elefante, tienda de Grant, libro, bandera a media asta; muerte no mostrada (kepí cae)."
    }
+  },
+  "VID-20261220-082": {
+   "num": 82,
+   "project": "work/082 (Dan Andersson)",
+   "slot": "2026-12-20T21:00:00-06:00",
+   "title": "Fumigaron por CHINCHES… y mataron a un poeta 🛏️",
+   "hookA": "Lo mató la LIMPIEZA de un hotel… y era poeta 🛏️",
+   "hookB": "Fumigaron por CHINCHES… y mataron a un poeta 🛏️",
+   "story": "Dan Andersson (6 abr 1888 Grangärde, Dalarna – 16 sep 1920 Estocolmo), poeta/compositor sueco (Kolarhistorier, Kolvaktarens visor, Svarta ballader). Fue a Estocolmo a buscar trabajo en Social-Demokraten; habitación 11 del Hotel Hellman; el personal usó cianuro de hidrógeno contra chinches y no ventiló el cuarto como se indicaba; hallado muerto a las 15:00, 32 años.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dan_Andersson",
+    "https://www.svt.se/kultur/folkkar-poet-forgiftades-av-lusmedel-100-ar-sedan-dan-andersson-dog"
+   ],
+   "media": "VID-20261220-082.mp4",
+   "fb_id": null,
+   "fb_pending": "Zapier needs_reconnect 20 dic",
+   "buffer_ids": {
+    "tt": "6b286d730a2e7b2b42a847f8",
+    "ig": "6b286d73544619e160499db6"
+   },
+   "yt_pending": {
+    "title": "Lo mató la LIMPIEZA de un hotel… y era poeta 🛏️",
+    "why": "080 YT falló 'daily posting limit' con solo 1 YT en 24h; 081 YT 00:00Z 21 dic"
+   },
+   "qa100": {
+    "hook": 14,
+    "retencion": 13,
+    "visual": 12,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 8,
+    "total": 81,
+    "note": "v4, 70.4 s, -15.1 LUFS; 9 sets (bosque nevado, carbonera noche, cabaña, fiesta/acordeón, calle Estocolmo, recepción, cuarto 11 con chinches/gas, pasillo, tarjeta final); muerte no mostrada (puerta, silla vacía)."
+   }
   }
  },
- "next_num": 82,
+ "next_num": 83,
  "metricool_month_count": {
   "2026-11": 19
  },
