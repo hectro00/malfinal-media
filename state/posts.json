@@ -2341,7 +2341,8 @@
     "total": 80,
     "gates": "all_gates_pass",
     "note": "v4, 68.3 s, -14.6 LUFS; sets: trinchera/cañones, campo amplio, línea de árboles con francotirador, globo elefante, tienda de Grant, libro, bandera a media asta; muerte no mostrada (kepí cae)."
-   }
+   },
+   "yt_retry": "YT error límite diario 21 dic 00:00Z; reprogramado 21 dic 12:20 CDMX (18:20Z)"
   },
   "VID-20261220-082": {
    "num": 82,
@@ -2452,6 +2453,14 @@
     "ig": "6b22cd701ef302c1842f4596"
    },
    "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (037 ya tiene fb_id)"
+  },
+  "2026-12-21T12:00:00-06:00": {
+   "video": "VID-20261211-065",
+   "buffer_ids": {
+    "tt": "6b2964f47a792a6c599c685d",
+    "ig": "6b2964f5a56bea5a802d7503"
+   },
+   "why": "Buffer vacío, slot a <20 min; regla <2h permite reutilizar (065 ya tiene fb_id)"
   }
  }
 }
