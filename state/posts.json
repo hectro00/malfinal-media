@@ -2478,9 +2478,38 @@
     "gates": "all_gates_pass",
     "note": "v4, 70.6 s, -15.1 LUFS; sets: Honolulu puerto, cubierta, camarote, muelle Boston, mar abierto, tormenta Cabo de Hornos, costa noroeste+Fuerte Washington, costa Japón, mapa Pacífico, cañón rayos X, lista final; muerte no mostrada (destello en ojo de buey, silla vacía, sombrero en el piso)."
    }
+  },
+  "VID-20261222-086": {
+   "num": 86,
+   "file": "VID-20261222-086.mp4",
+   "project": "work/086 (engine4/examples/crisipo)",
+   "title": "Murió de RISA… por culpa de un burro 🫏😂",
+   "story": "Crisipo (filósofo estoico, Atenas, s. III a. C., alumno de Cleantes, +705 libros, antes corredor de fondo): según Diógenes Laercio VII 185, cuando un burro se comió sus higos le dijo a la anciana que le diera al burro vino puro para bajar los higos y se rió tanto que murió, a los 73 años (VII 184). Otra versión (Hermipo): vino dulce sin mezclar en un sacrificio, mareo, murió 5 días después.",
+   "source": "Diógenes Laercio, Vidas VII 184–185 (trad. Hicks, penelope.uchicago.edu)",
+   "slot": "2026-12-22T18:00:00-06:00",
+   "status": "programado TT+IG Mar 22 18:00 + YT Mar 22 22:05 (FB pendiente: Zapier requiere reconexión)",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b2ac519d6281654a1469700",
+    "ig": "6b2ac51a62a275bb1b0e4217",
+    "yt": "6b2ac51b62a275bb1b0e4218"
+   },
+   "qa100": {
+    "hook": 13,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 6,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 79,
+    "gates": "all_gates_pass",
+    "note": "v4, 69.8 s, -14.6 LUFS; 8 sets (patio con higos/burro, stoa, Atenas con templo, pista de carreras, estudio con rollos, clase, banquete, stoa atardecer); muerte no mostrada (banco vacío + higo, burro con orejas caídas, sepia). longest_static 32 s (varias tomas en el patio)."
+   },
+   "yt_pending": null
   }
  },
- "next_num": 86,
+ "next_num": 87,
  "metricool_month_count": {
   "2026-11": 19
  },
