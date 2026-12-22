@@ -2418,9 +2418,36 @@
     "total": 82,
     "note": "v4, 69.3 s, -14.7 LUFS; 8 sets (escenario+público, calle París día/noche, estudio, palacio, alcoba, cementerio); muerte no mostrada (vela apagada, silla vacía); hats night/crown/doc añadidos en engine local"
    }
+  },
+  "VID-20261221-084": {
+   "slot": "2026-12-21T21:00:00-06:00",
+   "title": "Saltó junto al NIÁGARA… y lo venció una cascada más chica 🌊",
+   "media": "VID-20261221-084.mp4",
+   "fb_id": null,
+   "buffer_ids": {
+    "tt": "6b29be8c57f52dcb11e4b747",
+    "ig": "6b29be8c63db521ce10acf7d"
+   },
+   "yt_pending": {
+    "title": "Saltó junto al NIÁGARA… y lo venció una cascada 🌊",
+    "why": "YT ~1/24h: 081 reprogramado 21 dic 21:45 tras error daily limit"
+   },
+   "qa100": {
+    "hook": 13,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 64.1 s, -15.5 LUFS; sets: Niágara lateral+escalera, fábrica de algodón, presa, Paterson frontal, camino a Rochester, cascada Genesee (osito), plataforma viernes 13, multitud con frío, tumba; muerte no mostrada (salpicadura, ondas). Subtítulos con grafía real (Patch, Rhode Island, Genesee)."
+   },
+   "source": "Wikipedia — Sam Patch (cita Rosenberg-Naparsteck, Rochester History 1991)"
   }
  },
- "next_num": 84,
+ "next_num": 85,
  "metricool_month_count": {
   "2026-11": 19
  },
