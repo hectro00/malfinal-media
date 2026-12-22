@@ -2445,9 +2445,42 @@
     "note": "v4, 64.1 s, -15.5 LUFS; sets: Niágara lateral+escalera, fábrica de algodón, presa, Paterson frontal, camino a Rochester, cascada Genesee (osito), plataforma viernes 13, multitud con frío, tumba; muerte no mostrada (salpicadura, ondas). Subtítulos con grafía real (Patch, Rhode Island, Genesee)."
    },
    "source": "Wikipedia — Sam Patch (cita Rosenberg-Naparsteck, Rochester History 1991)"
+  },
+  "VID-20261222-085": {
+   "num": 85,
+   "title": "Lo mató un SALUDO… de un barco amigo 💥",
+   "hookA": "Lo mató un SALUDO de cortesía… con un cañón 💥",
+   "hookB": "Lo mató un SALUDO… de un barco amigo 💥",
+   "burned": "B",
+   "story": "John Kendrick, Honolulu, dic 1794: cañón del saludo del Jackal seguía cargado",
+   "source": "https://www.biographi.ca/en/bio/kendrick_john_4E.html ; https://en.wikipedia.org/wiki/John_Kendrick_(American_sea_captain)",
+   "slot": "2026-12-22T12:00:00-06:00",
+   "fb_id": null,
+   "status": "programado TT+IG Mar 22 12:00 (YT pendiente; FB pendiente: Zapier requiere reconexión)",
+   "file": "VID-20261222-085.mp4",
+   "buffer_ids": {
+    "tt": "6b29e7deb3b57be55d139bea",
+    "ig": "6b29e7dfb3b57be55d139c0a"
+   },
+   "yt_pending": {
+    "title": "Lo mató un SALUDO de cortesía… con un cañón 💥",
+    "why": "YT ~1/24h: 081 YT programado 22 dic 03:45Z"
+   },
+   "qa100": {
+    "hook": 13,
+    "retencion": 13,
+    "visual": 11,
+    "narracion": 13,
+    "edicion": 7,
+    "originalidad": 14,
+    "titulo": 9,
+    "total": 80,
+    "gates": "all_gates_pass",
+    "note": "v4, 70.6 s, -15.1 LUFS; sets: Honolulu puerto, cubierta, camarote, muelle Boston, mar abierto, tormenta Cabo de Hornos, costa noroeste+Fuerte Washington, costa Japón, mapa Pacífico, cañón rayos X, lista final; muerte no mostrada (destello en ojo de buey, silla vacía, sombrero en el piso)."
+   }
   }
  },
- "next_num": 85,
+ "next_num": 86,
  "metricool_month_count": {
   "2026-11": 19
  },
