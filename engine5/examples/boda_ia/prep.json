@@ -1,0 +1,86 @@
+{
+"crt": {
+"cut": [
+0,
+0,
+0.8,
+0.806
+],
+"color": true,
+"H": 900,
+"rim": 8
+},
+"groom": {
+"cut": [
+0,
+0.145,
+1,
+1
+]
+},
+"bride": {
+"cut": [
+0,
+0.14,
+1,
+1
+]
+},
+"office1": {
+"cut": [
+0,
+0.155,
+1,
+1
+]
+},
+"office2": {
+"cut": [
+0,
+0.155,
+1,
+1
+]
+},
+"office3": {
+"cut": [
+0,
+0.155,
+1,
+1
+]
+},
+"emp": {
+"H": 1000
+},
+"chip": {
+"H": 900
+},
+"cake": {},
+"pram": {
+"solid": false
+},
+"guitar": {
+"cut": [
+0,
+0.155,
+1,
+1
+]
+},
+"typew": {},
+"plug": {
+"H": 800
+},
+"lever": {},
+"arch": {
+"solid": false
+},
+"servers": {
+"full": true
+},
+"router": {},
+"cupid": {
+"solid": false
+}
+}

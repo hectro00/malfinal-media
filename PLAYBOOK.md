@@ -4,6 +4,39 @@ Goal: the next 3 slots (~24 h) must ALWAYS have a short scheduled (Buffer for YT
 **Rhythm: 3 videos per day** (user decision, 11 Nov evening): **Mon–Fri 12:00, 18:00, 20:30 · Sat 11:00, 17:00, 20:00 · Sun 09:00, 13:00, 19:00**. Target: get each video as close to 10 as possible.
 Each video passes through a **pre-production filter** (self-review against the real metrics).
 
+## ★★ v5 NOTICIAS (user decision 22 Dec 2026) — overrides EVERYTHING below: niche, style, engine, length, schedule
+The "muertes absurdas" niche is RETIRED (30 days: TikTok 110–300 views, IG mostly 100–300, avg watch 8–15 s of 65 s). New channel content = **real news that is odd, funny or jaw-dropping** (world + Mexico), general audience (not childish), **2 videos/day: 12:00 and 19:00 Monterrey**.
+### 1. News research (every run, real research, not from memory)
+- WebSearch 4–6 queries (es + en, `extended`): insólito/curioso/viral de hoy, odd news (UPI Odd News, AP Oddities, BBC), ciencia/tecnología sorprendente, México (Infobae MX, El Universal, Milenio). Published in the last **48 h** (max 72 h).
+- List 6+ candidates in `work/NNN/research.md`, score 1–5 each: sorpresa en 1 frase · giro · imagen visual clara · lo entiende cualquiera · da ganas de comentar. Pick the best; alternate topics (never 2 of the same theme in a row) and alternate Mexico/world. Check `state/posts.json → news` to avoid repeats.
+- **Verify**: read ≥ 2 independent outlets (web-fetch agent). Every number/quote in the script must be in a source. If outlets conflict or only the company/government claims it, SAY SO in the video ("por ahora solo lo dice…"). Label unknowns; never invent quotes, names or details.
+- NOT allowed: victims' recent deaths/violent crime as humour, mocking private people, naming private individuals, gossip/accusations without a ruling, partisan takes, health claims without a source, anything where the only source is a viral post. No AI likeness of real people: use props, generic people or monitor-heads. No real logos.
+### 2. Script (45–55 s, 115–150 words, 14–18 lines)
+Line 1 = the absurd fact in ≤ 12 words, present as a story. Line 2 = tiny twist (2–4 words). Then "No es broma" + who/when. Short spoken Mexican Spanish, zero newsreader tone, one joke every ~10 s, one turn ("y aquí deja de dar risa" / "pero falta lo peor"; vary the wording), honest caveat, last line = question with two sides. Numbers in words; respell foreign names for the voice (Ópen ei ai, Chat yi pi tí) and map them back in `DISP` (captions).
+### 3. Style = engine5 "COLLAGE EDITORIAL"
+B/W halftone photo cut-outs with white scissor rim over flat red `#F03A22`, blue `#1F3FD6`, yellow `#FFE100`, pink, ink; Archivo ultra-condensed headlines, paper-strip captions, torn-paper transitions, stamps, highlighter, marker; cut-outs move on 12 fps steps, camera at 30 fps. Humans' heads can be replaced by objects that ARE the subject (monitor-heads for AI; e.g. a coin, a ball, a fish): it is the channel's signature. Reference: `engine5/examples/boda_ia/` (copy structure and helpers, NOT the sets/jokes). Every line = 1 shot with a visible action; ≥ 12 distinct sets; change background colour every shot; photo in frame at all times (no empty flat frames); one dark/quiet moment.
+### 4. Steps
+```
+setsid nohup bash engine5/setup.sh > setup.log 2>&1 &      # ~10 min, wait for SETUP_OK (creates swap; never run gen.py without it)
+D=$(bash engine5/new.sh NNN); cd $D                         # library cut-outs (crt, groom, bride, office1-3, emp, chip, cake, pram, guitar, typew, lever, arch, servers, router=globe) already in web/a
+# script.txt, then:
+HF_HUB_OFFLINE=1 qenv/bin/python tts/qwen_voice.py script.txt full.wav       # ~8 min, ALONE (memory)
+HF_HUB_OFFLINE=1 ONEDNN_PRIMITIVE_CACHE_CAPACITY=8 imgenv/bin/python gen.py prompts.json img   # ~90 s/image, 10-14 new images, background+setsid, ALONE
+python3 split.py script.txt full.wav frases && python3 assemble.py '{"5":0.12,...}' && python3 qa/words_gen.py . && cp words.json web/
+imgenv/bin/python prep.py && bash assets.sh                  # prep.json: cut=[x0,y0,x1,y1] to drop heads (~.15), solid:false for see-through objects
+# web/scene.js + audio.py (score with FluidSynth, sync hits to words), python3 audio.py
+bash still.sh 0.03 2 4 ...                                    # one still per shot -> s.jpg; look, fix crops/overflow (camera zoom pushes text out: keep text ≤ 860 px wide)
+node render.mjs frames 0-9999 1080 && bash finish.sh          # ~3 min
+```
+- Prompts: one object/person per image, "isolated on plain white background, studio photography, front view, full body". LOOK at each cut-out (`look.py out.jpg name…`): discard bad hands/anatomy, draw those props in vector paper-cut instead (see `plugOut`).
+- Audio check: transcribe the FINAL mix with whisper; every line must be understood (music hits must not land on a word).
+- QA before scheduling: contact sheet out/qa.jpg, 45–58 s, −14 ± 1 LUFS, no cropped text, facts re-checked against sources, sources line on screen.
+### 5. Publish
+- mp4 → `main` as `NEWS-YYYYMMDD-N.mp4` (clone/push via nuncaverso-sketch URL, see PUSH ROUTE). TikTok + Instagram at the slot; YouTube only 1 per rolling 24 h 15 min → give it to the 19:00 video at 19:05 if it fits. isAiGenerated true everywhere, notifySubscribers false.
+- Copy: hook line + question + "Fuente: medio 1, medio 2" + "Animación hecha con apoyo de IA." Hashtags TT: #noticias #noticiascuriosas #noticiasvirales #sabiasque + 1 of the topic. IG same + "Mándaselo a quien no te va a creer 👀". YT: title ≤ 55 chars, 1 emoji, #noticias #shorts. Never use "Muertes absurdas".
+- Facebook via Zapier only if the connector is present (needs reconnection since Dec).
+- Record in `state/posts.json → news[]`: {file,title,story,topic,sources,slot,buffer_ids,fb_id,qa}. Every Monday read Buffer metrics (`includeMetrics`) of the news videos and write 5 lines of what worked at the top of `state/insights.md`.
+
 ## ★ v4 SYSTEM (user decision 22 Nov) — overrides EVERYTHING below about style, engine and voice
 User approved (Reichelt, VID-034): "el video quedó perfecto" + voice "Qwen 1 Cálido Narrador". Every new video uses ONLY this:
 - **Style = engine4** (`engine4/`): everything (sets, props, people, fx) drawn in ONE flat-cartoon vector language in canvas 2D — no AI photos, no Blender, no three.js, no engine2/engine3. Animated backgrounds (clouds, birds, smoke, wind, crowd breathing), parallax layers, eased/follow camera, impact shake, sub-frame motion blur, jointed rig with blended poses. The death is NEVER shown: cut to crowd reaction / dust / hat.

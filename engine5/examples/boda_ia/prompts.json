@@ -1,0 +1,128 @@
+[
+ {
+  "name": "crt",
+  "prompt": "a vintage beige 1980s CRT computer monitor, front view, blank black screen, big bezel, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 896,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "groom",
+  "prompt": "a man wearing a black tuxedo with bow tie and a white boutonniere, standing upright, arms at his sides, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "bride",
+  "prompt": "a woman wearing a classic white lace wedding dress holding a bouquet of white roses, standing upright, full body, long skirt, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 768,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "office1",
+  "prompt": "an office worker man in white shirt, tie and gray trousers, arms crossed, standing, full body, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "office2",
+  "prompt": "a business woman in blazer and pencil skirt holding a clipboard, standing, full body, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "office3",
+  "prompt": "an office worker man in brown suit holding a coffee mug, standing, full body, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "emp",
+  "prompt": "a confused young man engineer in hoodie and lanyard badge, mouth open, shrugging with both hands raised, waist up, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "chip",
+  "prompt": "a large square computer processor chip CPU, gold contacts, top view slightly angled, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "cake",
+  "prompt": "a tall three tier white wedding cake with roses, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "pram",
+  "prompt": "a vintage black baby stroller pram, side view, large wheels, hood open, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 896,
+  "h": 896,
+  "seed": 11
+ },
+ {
+  "name": "guitar",
+  "prompt": "a man in mariachi charro suit playing acoustic guitar, full body, standing, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "typew",
+  "prompt": "a vintage black typewriter with blank sheet of paper, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 896,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "plug",
+  "prompt": "a human hand gripping an electrical power plug, pulling it, close up, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "lever",
+  "prompt": "a large industrial red knife switch lever on metal panel, front view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 960,
+  "seed": 11
+ },
+ {
+  "name": "arch",
+  "prompt": "a wedding floral arch with white and pink roses, empty, front view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 896,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "servers",
+  "prompt": "dark data center corridor, rows of server racks with tiny lights, one point perspective, dramatic, cinematic photo",
+  "w": 832,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "router",
+  "prompt": "a vintage globe on a brass stand, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 960,
+  "seed": 11
+ },
+ {
+  "name": "cupid",
+  "prompt": "a marble statue of cupid with bow and arrow, full body, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ }
+]

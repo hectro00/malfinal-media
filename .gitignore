@@ -1,8 +1,13 @@
-__pycache__/
+*.log
 *.pyc
-node_modules/
+__pycache__/
 assets/
-engine2/web/node_modules
-engine2/web/assets
 engine2/node_modules
+engine2/web/assets
+engine2/web/node_modules
 engine2/web/scene.js
+imgenv
+node_modules
+node_modules/
+qenv
+work
