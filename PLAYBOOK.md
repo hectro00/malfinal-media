@@ -6,6 +6,8 @@ Each video passes through a **pre-production filter** (self-review against the r
 
 ## ★★ v5 NOTICIAS (user decision 22 Dec 2026) — overrides EVERYTHING below: niche, style, engine, length, schedule
 The "muertes absurdas" niche is RETIRED (30 days: TikTok 110–300 views, IG mostly 100–300, avg watch 8–15 s of 65 s). New channel content = **real news that is odd, funny or jaw-dropping** (world + Mexico), general audience (not childish), **2 videos/day: 12:00 and 19:00 Monterrey**.
+> **STATUS 22 Dec 18:20: user said the collage pilot "casi no se entiende". Three simpler styles delivered with the same story (`engine5/alt/`: toy = 3D, chat = recreated group chat, cine = photoreal IA images + depth 2.5D). WAITING for the user's pick; the pilot was moved to draft in Buffer. Rule learned: ~120 words in ~47 s (atempo 1.03), one idea per sentence, no jargon or secondary figures, whole-phrase captions with the current word highlighted.**
+
 ### 1. News research (every run, real research, not from memory)
 - WebSearch 4–6 queries (es + en, `extended`): insólito/curioso/viral de hoy, odd news (UPI Odd News, AP Oddities, BBC), ciencia/tecnología sorprendente, México (Infobae MX, El Universal, Milenio). Published in the last **48 h** (max 72 h).
 - List 6+ candidates in `work/NNN/research.md`, score 1–5 each: sorpresa en 1 frase · giro · imagen visual clara · lo entiende cualquiera · da ganas de comentar. Pick the best; alternate topics (never 2 of the same theme in a row) and alternate Mexico/world. Check `state/posts.json → news` to avoid repeats.
