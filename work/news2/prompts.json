@@ -1,0 +1,86 @@
+[
+ {
+  "name": "capy",
+  "prompt": "a large capybara standing on four legs, side view facing right, full body, calm expression, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 7
+ },
+ {
+  "name": "capy2",
+  "prompt": "a capybara sitting calmly, front view, full body, cute calm face, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 960,
+  "seed": 11
+ },
+ {
+  "name": "rescuer",
+  "prompt": "a rescue volunteer man wearing an orange high-visibility rescue uniform with reflective stripes, dark trousers and boots, standing upright, arms at his sides, full body from head to boots, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 5
+ },
+ {
+  "name": "rescuer2",
+  "prompt": "a rescue volunteer woman wearing an orange rescue uniform jacket with reflective stripes, dark trousers, boots, holding a flashlight, standing, full body, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 9
+ },
+ {
+  "name": "drone",
+  "prompt": "a white quadcopter camera drone with four propellers, three-quarter view, product photography, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 3
+ },
+ {
+  "name": "house",
+  "prompt": "a small traditional wooden house on stilts with a tin roof and a front porch, rural Thailand style, front view, full building, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 4
+ },
+ {
+  "name": "door",
+  "prompt": "a closed old wooden front door with a small porch step and doormat, front view, full door, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 6
+ },
+ {
+  "name": "boat",
+  "prompt": "a small wooden rowboat, side view, empty, product photography, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 640,
+  "seed": 8
+ },
+ {
+  "name": "clock",
+  "prompt": "a vintage red twin-bell alarm clock, front view, product photography, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 896,
+  "seed": 2
+ },
+ {
+  "name": "map",
+  "prompt": "an unfolded paper map with folds, top view, product photography, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 12
+ },
+ {
+  "name": "bush",
+  "prompt": "a lush green tropical bush with big leaves, full plant, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 13
+ },
+ {
+  "name": "binoc",
+  "prompt": "a pair of black binoculars, three-quarter view, product photography, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 14
+ }
+]

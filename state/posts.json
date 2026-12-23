@@ -2612,6 +2612,31 @@
    "fb_id": null,
    "qa": "55.3 s, -14.1 LUFS, piloto engine5",
    "status": "borrador en Buffer (no publicado): el usuario pidió otro estilo"
+  },
+  {
+   "file": "NEWS-20261223-1.mp4",
+   "title": "Esta capibara se escapó… y regresó solita a casa 🏠🐾",
+   "story": "Pai (Mae Hong Son, Tailandia): 2 capibaras escaparon de una casa el 16 dic; voluntarios (Pai Samakkhi Rescue) llamados 01:30 atraparon una; la otra (Nong Kapi) no apareció pese a búsqueda por tierra, agua y 2 drones; volvió sola a la casa el 19 dic ~23:41 (casi 4 días). Causa y paradero no reportados.",
+   "topic": "animales",
+   "sources": [
+    "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
+    "https://mustsharenews.com/runaway-capybara-walk-home/"
+   ],
+   "slot": "2026-12-23T12:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2bc56ccdc497646c7ce375",
+    "ig": "6b2bc5712ab7af1bfcc8bfd2"
+   },
+   "yt_pending": "no cabía en 24h15m (último YT 23 dic 04:05Z)",
+   "fb_id": null,
+   "qa": {
+    "dur_s": 51.7,
+    "lufs": -14.1,
+    "peak_dbfs": -1.4,
+    "words": 130,
+    "whisper_ok": true,
+    "stills": "ok; capy2 descartada (artefactos), se usó capy de perfil"
+   }
   }
  ]
 }
