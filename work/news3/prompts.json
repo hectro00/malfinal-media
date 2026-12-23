@@ -1,0 +1,107 @@
+[
+ {
+  "name": "potty",
+  "prompt": "a blue plastic portable toilet cabin, porta-potty, front view, door closed, full object, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 3
+ },
+ {
+  "name": "potty2",
+  "prompt": "a blue plastic portable toilet cabin with its door open, empty clean interior, front view, full object, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 8
+ },
+ {
+  "name": "worker",
+  "prompt": "a construction worker wearing an orange high-visibility vest, jeans and work boots, standing upright, arms at his sides, full body from head to boots, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 5
+ },
+ {
+  "name": "worker2",
+  "prompt": "a construction worker in a yellow high-visibility vest and jeans carrying a shovel on his shoulder, walking, full body, side view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 12
+ },
+ {
+  "name": "roller",
+  "prompt": "a yellow road roller construction vehicle, side view, full vehicle, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 4
+ },
+ {
+  "name": "house",
+  "prompt": "a two-story suburban American house with a porch and a garage, front view, full building, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 6
+ },
+ {
+  "name": "neighbor",
+  "prompt": "a middle-aged man in a winter jacket and jeans standing, arms at his sides, full body from head to shoes, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 9
+ },
+ {
+  "name": "ladder",
+  "prompt": "an aluminum step ladder, side view, full object, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 2
+ },
+ {
+  "name": "tree",
+  "prompt": "a decorated christmas tree with red and gold ornaments, full tree, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 7
+ },
+ {
+  "name": "jar",
+  "prompt": "a glass jar of peanut butter with no label, red lid, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 768,
+  "seed": 3
+ },
+ {
+  "name": "jelly",
+  "prompt": "a glass jar of purple grape jelly with no label, golden lid, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 768,
+  "seed": 4
+ },
+ {
+  "name": "backpack",
+  "prompt": "a red children's school backpack, front view, full object, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 960,
+  "seed": 5
+ },
+ {
+  "name": "boxes",
+  "prompt": "a stack of cardboard boxes, full stack, three-quarter view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 10
+ },
+ {
+  "name": "wings",
+  "prompt": "a pair of large white feathered angel wings costume prop, front view, spread open, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "visitor",
+  "prompt": "a young woman in a winter coat and scarf standing, arms at her sides, full body from head to boots, front view, isolated on plain white background, studio photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 14
+ }
+]

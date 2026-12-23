@@ -2637,6 +2637,32 @@
     "whisper_ok": true,
     "stills": "ok; capy2 descartada (artefactos), se usó capy de perfil"
    }
+  },
+  {
+   "file": "NEWS-20261223-2.mp4",
+   "title": "Un baño portátil olvidado… ahora es atracción navideña 🚽🎄",
+   "story": "Magic Potty de Lee's Summit (Misuri): baño portátil dejado tras obra vial, iluminado por vecinos desde 2017; 10.º año; colecta crema de cacahuate y mermelada para mochilas de comida (Coldwater)",
+   "topic": "navidad/comunidad",
+   "sources": [
+    "https://www.kctv5.com/2026/12/21/forgotten-porta-potty-became-holiday-attraction-way-feed-lees-summit-families/",
+    "https://www.aol.com/pretty-potty-family-hits-humor-110000163.html (The Kansas City Star)",
+    "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/ (no se pudo leer)"
+   ],
+   "slot": "2026-12-23T19:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2c4704a67e7d5caa538100",
+    "ig": "6b2c4705f4651c6202b9efda"
+   },
+   "yt_pending": "sin YT: último YT 23 dic 04:05Z, 19:05 queda <24h15m",
+   "fb_id": null,
+   "qa": {
+    "dur_s": 46.2,
+    "lufs": -14.1,
+    "peak_dbfs": -1.3,
+    "words": 130,
+    "whisper_ok": true,
+    "stills": "ok; potty2 descartada (inodoro sin cabina), cajas dibujadas en vector (boxes salió en blanco)"
+   }
   }
  ]
 }
