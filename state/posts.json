@@ -2686,6 +2686,35 @@
     "whisper": "todas las frases entendibles",
     "stills": "ok tras corregir estalactitas (vector), encuadre S6/S13/S14; becerro regenerado por pata extra; granero en vector",
     "facts": "cotejados con WSMV+UPI; 'desconocida' atribuida a una agencia"
+   },
+   "notes": [
+    "TikTok falló (error desconocido) a las 12:00; reintentado y publicado 16:00 del 24 dic"
+   ]
+  },
+  {
+   "file": "NEWS-20261224-2.mp4",
+   "title": "La policía atrapó ladrones… y jugó a Santa Claus",
+   "story": "Glendale, California (lun 21 dic 2026): un vecino reporta una camioneta sospechosa; el centro RTIC de la policía manda un dron, detienen la camioneta con montones de paquetes robados (muchos regalos de Navidad); 2 arrestados por sospecha; los policías devolvieron los regalos en persona.",
+   "topic": "policía/buena noticia",
+   "sources": [
+    "https://turnto10.com/news/nation-world/police-play-santa-after-busting-alleged-porch-pirates-glendale-california-real-time-intelligence-drone-center-suspect-arrest-christmas-gifts",
+    "https://hyperlocalloop.com/glendale-police-use-drone-to-catch-alleged-porch-thieves-and-return-holiday-gifts/",
+    "https://attackofthefanboy.com/true-crime/california-man-spotted-a-suspected-porch-pirate-while-walking-his-dogs-then-police-sent-up-a-drone-and-went-door-to-door-returning-christmas-gifts/"
+   ],
+   "slot": "2026-12-24T19:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2d9bfa855b530631140c31",
+    "ig": "6b2d9bfa17c09749fe24d474",
+    "yt": "6b2d9bfb7d6a8c0c229aca7c"
+   },
+   "fb_id": null,
+   "qa": {
+    "dur_s": 49.1,
+    "lufs": -14.1,
+    "peak_db": -1.3,
+    "whisper": "17/17 frases entendidas",
+    "stills": "ok tras fix de textos anchos",
+    "facts": "recotejados"
    }
   }
  ]
