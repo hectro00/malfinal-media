@@ -1,0 +1,79 @@
+[
+ {
+  "name": "calf",
+  "prompt": "a young brown and white calf standing on four legs, side view, full body from nose to tail, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "calf2",
+  "prompt": "a young brown and white calf lying down resting on straw, eyes closed, side view, full body, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "cow",
+  "prompt": "an adult brown and white cow standing, side view, full body, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "farmer",
+  "prompt": "a farmer man wearing blue denim overalls, plaid shirt and rubber boots, standing upright, arms at his sides, full body from head to boots, front view, isolated on plain white background, studio photography, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "fireman",
+  "prompt": "a firefighter in tan turnout gear with reflective stripes and boots, standing upright, arms at his sides, full body from head to boots, front view, isolated on plain white background, studio photography, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "fireman2",
+  "prompt": "a firefighter in tan turnout gear and gloves pulling a rope with both hands, full body from head to boots, three-quarter view, isolated on plain white background, studio photography, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "rope",
+  "prompt": "a coiled orange climbing rope, top view, full object, isolated on plain white background, studio photography, centered, sharp",
+  "w": 832,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "barn",
+  "prompt": "a classic red wooden farm barn with white trim, front view, full building, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "rock",
+  "prompt": "a large gray limestone boulder, full object, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "stalac",
+  "prompt": "a cluster of cave stalactites hanging down, limestone formation, full object, isolated on plain white background, studio photography, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "flashlight",
+  "prompt": "a yellow heavy-duty flashlight, side view, full object, isolated on plain white background, studio photography, centered, sharp",
+  "w": 1024,
+  "h": 640,
+  "seed": 11
+ }
+]

@@ -2663,6 +2663,30 @@
     "whisper_ok": true,
     "stills": "ok; potty2 descartada (inodoro sin cabina), cajas dibujadas en vector (boxes salió en blanco)"
    }
+  },
+  {
+   "file": "NEWS-20261224-1.mp4",
+   "title": "Un becerro se cayó en un hoyo… y descubrió una cueva",
+   "story": "Condado de Dickson, Tennessee (21 dic 2026): un becerro cayó en un socavón; el dueño no pudo sacarlo; bomberos bajaron con cuerdas, se creyó muerto pero reaccionó; estaba en un cuarto pequeño que daba a una caverna grande (UPI: cueva antes desconocida); lo sacaron y volvió con su madre.",
+   "topic": "rescate/descubrimiento",
+   "sources": [
+    "https://www.wsmv.com/2026/12/22/rescue-crews-uncover-underground-cavern-while-rescuing-calf-sinkhole-middle-tennessee/",
+    "https://www.upi.com/Odd_News/2026/12/23/calf-rescue-sinkhole-cave-system/3791798033938"
+   ],
+   "slot": "2026-12-24T12:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2d197dcf4001168b7ba4c4",
+    "ig": "6b2d197e2880381f195a7c02"
+   },
+   "yt": null,
+   "fb_id": null,
+   "qa": {
+    "dur_s": 48.1,
+    "lufs": -14.1,
+    "whisper": "todas las frases entendibles",
+    "stills": "ok tras corregir estalactitas (vector), encuadre S6/S13/S14; becerro regenerado por pata extra; granero en vector",
+    "facts": "cotejados con WSMV+UPI; 'desconocida' atribuida a una agencia"
+   }
   }
  ]
 }
