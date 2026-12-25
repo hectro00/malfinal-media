@@ -2716,6 +2716,32 @@
     "stills": "ok tras fix de textos anchos",
     "facts": "recotejados"
    }
+  },
+  {
+   "file": "NEWS-20261225-1.mp4",
+   "title": "Se llenó la barba de muérdago… y rompió un récord 🌿",
+   "story": "Hombre de Caldwell, Idaho, logra récord Guinness 'most mistletoe in a beard' con 3.16 kg en evento de caridad Light the World; una pareja se besó bajo su barba; su intento de 2025 falló porque el muérdago de práctica se pudrió",
+   "topic": "récords/navidad",
+   "sources": [
+    "https://www.upi.com/Odd_News/2026/12/24/guinness-world-records-mistletoe-beard/1331798113807/",
+    "https://www.beloud.com/news/154030368",
+    "https://newsable.asianetnews.com/world/idaho-man-joel-strasser-mistletoe-beard-guinness-world-record-watch-articleshow-73br7yb",
+    "https://en.clickpetroleoegas.com.br/most-mistletoe-in-a-beard-joel-strasser-davila"
+   ],
+   "slot": "2026-12-25T12:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2e6b599150bd720a3fcb04",
+    "ig": "6b2e6b5a6a8dfd2bf7c75b6b"
+   },
+   "yt_pending": true,
+   "fb_id": null,
+   "qa": {
+    "dur": 46.6,
+    "lufs": -14.1,
+    "whisper": "ok, todas las frases entendibles",
+    "stills": "ok; props jar/esferas/popotes redibujados en vector por recortes malos",
+    "facts": "recotejados"
+   }
   }
  ]
 }
