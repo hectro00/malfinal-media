@@ -1,0 +1,79 @@
+[
+ {
+  "name": "moon",
+  "prompt": "a realistic full moon, round gray sphere with detailed craters and maria, astronomy photograph, full disc visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "telescope",
+  "prompt": "a white amateur refracting telescope on a black tripod, side view, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "man1",
+  "prompt": "a man wearing a dark winter coat, knitted scarf and jeans, hands in pockets, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "woman1",
+  "prompt": "a woman wearing a red winter coat, beanie and boots, arms at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "prof",
+  "prompt": "an older man wearing a white lab coat over a sweater, arms crossed, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "tree",
+  "prompt": "a decorated christmas tree with ornaments and a star on top, full tree visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "gift",
+  "prompt": "a wrapped christmas gift box with a big ribbon bow, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "mug",
+  "prompt": "a ceramic clay mug of hot fruit punch with a cinnamon stick, side view, full object, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "phone",
+  "prompt": "a modern smartphone standing upright, front view, black blank screen, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 640,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "bulb",
+  "prompt": "a single clear incandescent light bulb, glowing filament, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 768,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "magazine",
+  "prompt": "a closed science magazine lying flat, blank cover with a space photo, top view, full object, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ }
+]

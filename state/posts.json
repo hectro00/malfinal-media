@@ -2742,6 +2742,36 @@
     "stills": "ok; props jar/esferas/popotes redibujados en vector por recortes malos",
     "facts": "recotejados"
    }
+  },
+  {
+   "file": "NEWS-20261225-2.mp4",
+   "title": "La luna se acercó justo antes de Navidad 🌕",
+   "story": "Superluna 'Luna Fría' del 23-24 dic 2026 (luna llena 23 dic 8:28 pm ET): la luna llena más cercana desde 2018; IFLScience calcula que es la más cercana en un 24 dic desde 1787 (atribuido); hasta 30% más brillante que la luna llena más pequeña; a simple vista casi no se nota; luna grande en el horizonte = ilusión; última superluna de 2026, la próxima en enero 2027.",
+   "topic": "astronomía/ciencia",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/december-2026-supermoon",
+    "https://time.com/article/2026/12/21/what-to-know-christmas-eve-supermoon/",
+    "https://www.iflscience.com/christmas-eve-supermoon-is-one-for-the-records-the-closest-the-moon-has-been-to-earth-on-december-24-since-1787-85483",
+    "https://skyatnightmagazine.com/news/news/biggest-brightest-supermoon-2026",
+    "https://watchers.news/epicenter/decembers-supermoon-will-be-the-closest-full-moon-since-2018-but-the-difference-from-a-regular-full-moon-is-subtle/",
+    "https://www.newsbreak.com/the-independent-517119/5089256057117-stunning-final-supermoon-of-2026-lights-up-christmas-eve-skies"
+   ],
+   "slot": "2026-12-25T19:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2ee9a620526577bb853108",
+    "ig": "6b2ee9a720526577bb853109",
+    "yt": "6b2ee9a86a8dfd2bf7f40ab4"
+   },
+   "yt_at": "2026-12-25T19:20:00-06:00",
+   "fb_id": null,
+   "qa": {
+    "dur_s": 47.3,
+    "lufs": -14.2,
+    "peak_db": -1.1,
+    "whisper": "15/15 frases entendidas (frase 7 regenerada: TTS omitía 'ochenta y siete')",
+    "stills": "ok tras fix: árbol y revista en vector, cabeza prof descartada, textos anchos",
+    "facts": "recotejados"
+   }
   }
  ]
 }

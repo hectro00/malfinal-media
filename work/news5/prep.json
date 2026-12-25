@@ -1,0 +1,1 @@
+{"moon": {"color": true, "H": 1000}, "telescope": {"color": true}, "man1": {"cut": [0, 0.15, 1, 1]}, "woman1": {"cut": [0, 0.15, 1, 1]}, "prof": {"cut": [0, 0.27, 1, 1]}, "tree": {"color": true}, "gift": {"color": true}, "mug": {"color": true}, "phone": {"color": true, "keep": 0.3}, "bulb": {"color": true, "solid": false}, "magazine": {}}
