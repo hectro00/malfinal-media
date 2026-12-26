@@ -2795,6 +2795,32 @@
     "whisper": "todo entendible",
     "stills": "ok tras fixes (texto cortado S2, gorro invisible S7, cartel S14)"
    }
+  },
+  {
+   "file": "NEWS-20261226-2.mp4",
+   "title": "Su casa navideña dice \"poo poo pee pee\" 🎄",
+   "story": "Noreste de Mineápolis: una mamá (enfermera y artista; no se nombra) decora su casa con luces 'poo poo pee pee'; antes probó 'farts', 'I'm with stupid' y 'diarrhea'; regala calcomanías por sobre con estampilla en su buzón, dice que se le acabaron las primeras 200; se queda hasta fin de año",
+   "topic": "navidad/vecinos/humor",
+   "sources": [
+    "https://www.mprnews.org/story/2026/12/24/northeast-minneapolis-poo-poo-pee-pee-house-goes-viral-for-holiday-lights",
+    "https://www.upi.com/Odd_News/2026/12/24/minneapolis-christmas-poo-poo-pee-pee-house/3521798129845/",
+    "https://www.newsminimalist.com/articles/minneapolis-poo-poo-pee-pee-house-lights-up-christmas-with-potty-humor-4b160369 (resumen de NY Post 24 dic)"
+   ],
+   "slot": "2026-12-26T19:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b303abd3b7750b7ea2f2ca1",
+    "ig": "6b303abeb240e18b872217ab",
+    "yt": "6b303abfeecc05c0d3b1703c"
+   },
+   "yt_at": "2026-12-26T19:40:00-06:00 (límite 24h15 tras YT del 25 dic 19:20)",
+   "fb_id": null,
+   "qa": {
+    "dur": 47.6,
+    "lufs": -14.0,
+    "whisper": "ok, todas las frases entendibles",
+    "stills": "ok; textos recortados corregidos (S4,S7,S13,S14), foco visible, S15 sin cuadro vacío",
+    "facts": "recotejados con MPR; UPI no se pudo leer directo (solo titular/fecha); 200 calcomanías marcado 'según ella'"
+   }
   }
  ]
 }

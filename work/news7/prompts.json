@@ -1,0 +1,100 @@
+[
+ {
+  "name": "house",
+  "prompt": "a small two-story suburban wooden house with a front porch and pitched roof, whole building visible, winter, exterior, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "mom",
+  "prompt": "a woman wearing a puffy winter parka, jeans and snow boots, arms at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "nurse",
+  "prompt": "a woman wearing blue medical scrubs and white sneakers, arms at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "tproll",
+  "prompt": "a single white toilet paper roll standing upright, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "toilet",
+  "prompt": "a white porcelain toilet with the lid open, full object visible, side three-quarter view, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "ladder",
+  "prompt": "an aluminum step ladder, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "mailbox",
+  "prompt": "a black metal residential mailbox on a wooden post, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "envelope",
+  "prompt": "a white paper envelope with a postage stamp in the corner, full object visible, flat, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "visitor1",
+  "prompt": "a man wearing a winter coat, beanie and scarf, arms at his sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "visitor2",
+  "prompt": "a teenage girl wearing a long winter coat and boots, arms at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "phone",
+  "prompt": "a modern black smartphone standing upright, screen facing camera, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "palette",
+  "prompt": "an artist wooden paint palette with colorful paint blobs and a paintbrush, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "neighbor",
+  "prompt": "an old man wearing a bathrobe and slippers, arms crossed, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "lights",
+  "prompt": "a coiled string of colorful christmas light bulbs, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ }
+]
