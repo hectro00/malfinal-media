@@ -1,0 +1,86 @@
+[
+ {
+  "name": "hippo",
+  "prompt": "an adult pygmy hippopotamus standing, side view, full body visible, dark glossy gray-brown skin, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "baby",
+  "prompt": "a tiny newborn baby pygmy hippopotamus calf standing, side view, full body visible, cute, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "keeper",
+  "prompt": "a man wearing a khaki zookeeper uniform shirt, shorts and boots, arms at his sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "keeper2",
+  "prompt": "a woman wearing a khaki zookeeper uniform shirt, cargo pants and boots, arms at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "santahat",
+  "prompt": "a red santa claus hat with white fur trim and pompom, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "scale",
+  "prompt": "a white baby weighing scale with a curved tray, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "scroll",
+  "prompt": "an old unrolled paper scroll, blank parchment, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "tree",
+  "prompt": "a decorated christmas tree with ornaments and a star on top, full tree visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "gift",
+  "prompt": "a wrapped christmas gift box with a big ribbon bow, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "rosca",
+  "prompt": "a mexican rosca de reyes sweet bread ring with candied fruit strips, top view, full object, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "turron",
+  "prompt": "a bar of spanish almond nougat turron, a few pieces, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "gate",
+  "prompt": "a closed wooden zoo enclosure gate with metal hinges, full object visible, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 832,
+  "h": 1024,
+  "seed": 11
+ }
+]

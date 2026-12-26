@@ -2772,6 +2772,29 @@
     "stills": "ok tras fix: árbol y revista en vector, cabeza prof descartada, textos anchos",
     "facts": "recotejados"
    }
+  },
+  {
+   "file": "NEWS-20261226-1.mp4",
+   "title": "Estos hipopótamos tienen bebés… en Navidad",
+   "story": "Metro Richmond Zoo (Virginia): nace el 21 dic 2026 un hipopótamo pigmeo macho (~13 lb), hijo de Iris y Corwin, hermano de Poppy; 3er bebé de la pareja en temporada navideña; <2,500 en libertad según el zoo; sin nombre ni visitas aún.",
+   "topic": "animales/navidad",
+   "sources": [
+    "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200",
+    "https://www.wtvr.com/news/local-news/baby-pygmy-hippo-born-dec-24-2026"
+   ],
+   "slot": "2026-12-26T12:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b2fc747b240e18b87f5f06b",
+    "ig": "6b2fc74820526577bbce8169"
+   },
+   "yt_pending": "no cabe en 24h15m (último YT 25 dic 19:05)",
+   "fb_id": null,
+   "qa": {
+    "dur_s": 50.0,
+    "lufs": -14.0,
+    "whisper": "todo entendible",
+    "stills": "ok tras fixes (texto cortado S2, gorro invisible S7, cartel S14)"
+   }
   }
  ]
 }
