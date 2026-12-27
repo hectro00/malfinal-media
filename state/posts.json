@@ -2821,6 +2821,33 @@
     "stills": "ok; textos recortados corregidos (S4,S7,S13,S14), foco visible, S15 sin cuadro vacío",
     "facts": "recotejados con MPR; UPI no se pudo leer directo (solo titular/fecha); 200 calcomanías marcado 'según ella'"
    }
+  },
+  {
+   "file": "NEWS-20261227-1.mp4",
+   "title": "Se tatuó la firma de Messi… con dedicatoria",
+   "story": "Rolfi Montenegro (ex América, 2009-2012) consiguió en la despedida de Carlos Tévez (Argentina, 20 dic 2026) la firma de Messi con dedicatoria 'Para Rolfi con cariño' y se la tatuó atrás de la pierna; su hijo (inferiores de Lanús) quería que ambos se la tatuaran; 'Promesa cumplida'. Medios difieren: firma sobre la piel (Excélsior/Infobae) vs hoja firmada en vestidor (Radio Mitre) — dicho en el video. Hijo no nombrado.",
+   "topic": "deportes/futbol/México",
+   "sources": [
+    "https://www.infobae.com/mexico/deportes/2026/12/26/exjugador-del-america-consiguio-un-autografo-de-lionel-messi-y-tomo-una-inesperada-decision-para-inmortalizarlo/",
+    "https://www.excelsior.com.mx/deportes/exfigura-america-presume-tatuaje-con-firma-messi",
+    "https://julioastillero.com/rolfi-montenegro-exjugador-america-tatuaje-firma-lionel-messi/",
+    "https://www.beloud.com/news/153802439"
+   ],
+   "slot": "2026-12-27T12:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b311065cd21efd262904c28",
+    "ig": "6b3110657b4f623d926f0c4b"
+   },
+   "yt_pending": "no YT: 24h15 desde YT del 26 dic 19:05; el YT va al video de las 19:00",
+   "fb_id": null,
+   "qa": {
+    "duration_s": 50.5,
+    "lufs": -14.1,
+    "peak_dbfs": -1.2,
+    "whisper": "todas las frases entendibles",
+    "stills": "ok; logos de playeras borrados; sin personas reales (cabezas = balón)",
+    "facts": "cotejados con Infobae, Excélsior, Astillero, Radio Mitre/Beloud"
+   }
   }
  ]
 }

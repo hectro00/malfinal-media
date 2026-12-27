@@ -1,0 +1,79 @@
+[
+ {
+  "name": "player",
+  "prompt": "a male soccer player wearing a plain yellow jersey without logos, blue shorts, long yellow socks and black cleats, standing upright, arms at his sides, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "kid",
+  "prompt": "a teenage boy soccer player wearing a plain red jersey without logos, white shorts, red socks and cleats, standing upright, arms at his sides, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "ball",
+  "prompt": "a classic black and white leather soccer ball, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 832,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "tatmachine",
+  "prompt": "a professional coil tattoo machine with grip and needle, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "marker",
+  "prompt": "a single black permanent marker pen with cap removed, diagonal, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "stadium",
+  "prompt": "a huge packed football stadium at night with floodlights, crowd in stands, green pitch, wide angle, cinematic photo",
+  "w": 832,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "frame",
+  "prompt": "an empty ornate gold picture frame, front view, white inside, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 896,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "mirror",
+  "prompt": "a round vanity hand mirror with wooden handle, front view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "phone",
+  "prompt": "a modern smartphone with blank black screen, front view, no logos, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 704,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "trophy",
+  "prompt": "a shiny gold football trophy cup on black base, no text, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 768,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "chair",
+  "prompt": "a black leather tattoo studio chair, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp",
+  "w": 960,
+  "h": 896,
+  "seed": 11
+ }
+]
