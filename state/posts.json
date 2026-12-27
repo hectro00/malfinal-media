@@ -2848,6 +2848,32 @@
     "stills": "ok; logos de playeras borrados; sin personas reales (cabezas = balón)",
     "facts": "cotejados con Infobae, Excélsior, Astillero, Radio Mitre/Beloud"
    }
+  },
+  {
+   "file": "NEWS-20261227-2.mp4",
+   "title": "Un venado atropelló a dos policías en Navidad",
+   "story": "Ogden, Utah (Nochebuena/25 dic 2026 según medios): a un venado se le atoraron los cuernos en un patio (Gephardt: en lo que parecía un columpio infantil; WHIO: en un árbol — dicho en el video). Dos policías fueron a ayudar; el venado se liberó solo y al salir tumbó a los dos agentes; se levantaron rápido, estaban bien y parecían reírse. Un compañero lo grabó (body-cam); OCPD lo subió con música. Cita OCPD: la buena noticia, se liberó; la inesperada, se llevó a dos agentes. 'Reno' solo en titulares.",
+   "topic": "animales/policía/humor (EE.UU.)",
+   "sources": [
+    "https://gephardtdaily.com/local/video-two-ogden-police-officers-run-over-by-a-reindeer-during-yuletide-tangle",
+    "https://www.whio.com/news/local/officers-ran-over-by-reindeer-christmas-eve/MD47EAT2XRGKJCY426IQPTKXTU/"
+   ],
+   "slot": "2026-12-27T19:00:00-06:00",
+   "buffer_ids": {
+    "tt": "6b318b03463a1e367894bacf",
+    "ig": "6b318b04cd21efd262c2e801",
+    "yt": "6b318b04ff2c8162da9280a9",
+    "yt_due": "2026-12-27T20:00:00-06:00 (24h20m tras YT anterior)"
+   },
+   "fb_id": null,
+   "qa": {
+    "duration_s": 47.6,
+    "lufs": -14.1,
+    "peak_dbfs": -1.4,
+    "whisper": "todas las frases entendibles",
+    "stills": "ok; sin personas reales (cabezas = torreta), sin logos legibles; frames vacíos corregidos",
+    "facts": "cotejados con Gephardt Daily y WHIO-TV; conflicto árbol/columpio dicho en el video"
+   }
   }
  ]
 }

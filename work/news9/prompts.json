@@ -1,0 +1,13 @@
+[
+{"name":"deer","prompt":"a white-tailed deer buck with large antlers standing, side view, full body with legs and hooves, isolated on plain white background, wildlife studio photography, centered, sharp","w":1024,"h":832,"seed":11},
+{"name":"deerrun","prompt":"a white-tailed deer buck with antlers leaping and running, side view, full body, legs stretched, isolated on plain white background, wildlife photography, centered, sharp","w":1024,"h":768,"seed":12},
+{"name":"cop1","prompt":"a police officer man in plain dark navy uniform without badges, patches or logos, black boots, standing upright, arms at his sides, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":11},
+{"name":"cop2","prompt":"a police officer woman in plain dark navy uniform without badges, patches or logos, black boots, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":13},
+{"name":"beacon","prompt":"a single round red rotating emergency beacon light dome on a black base, front view, isolated on plain white background, studio product photography, centered, sharp","w":832,"h":832,"seed":11},
+{"name":"tree","prompt":"a bare deciduous tree in winter with no leaves, full tree with trunk and branches, isolated on plain white background, photography, centered","w":832,"h":1216,"seed":11},
+{"name":"swing","prompt":"a children's wooden swing seat hanging from two ropes on a wooden A-frame swing set, front view, isolated on plain white background, studio photography, centered, sharp","w":896,"h":1024,"seed":11},
+{"name":"sled","prompt":"a classic red wooden christmas sleigh sled with curved runners, side view, isolated on plain white background, studio product photography, centered, sharp","w":1024,"h":768,"seed":11},
+{"name":"bodycam","prompt":"a small black rectangular police body-worn camera with round lens, front view, no logos, isolated on plain white background, studio product photography, centered, sharp","w":768,"h":896,"seed":11},
+{"name":"house","prompt":"a suburban american house backyard at night in winter with snow on the ground and warm christmas lights on the house, wide photo","w":832,"h":1216,"seed":11},
+{"name":"phone","prompt":"a modern smartphone with blank black screen, front view, no logos, isolated on plain white background, studio product photography, centered, sharp","w":704,"h":1024,"seed":11}
+]
