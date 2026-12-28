@@ -1,0 +1,86 @@
+[
+ {
+  "name": "astro1",
+  "prompt": "an astronaut in a plain white spacesuit with a large helmet and opaque gold reflective visor, no flags, no patches, standing, arms slightly raised, full body from helmet to boots, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "astro2",
+  "prompt": "an astronaut in a plain white spacesuit with a large helmet and opaque gold reflective visor, no flags, no patches, holding a large wrench in one hand, standing, full body from helmet to boots, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "station",
+  "prompt": "a generic space station module, a white cylindrical pressurized module with two large dark blue solar panel wings, no flags, product model photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "pump",
+  "prompt": "a boxy gray metal industrial pump module with thick silver pipe connectors and electrical connectors on its sides, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 960,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "ac",
+  "prompt": "a white window air conditioner unit with front grille, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 960,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "clamp",
+  "prompt": "a heavy stainless steel quick disconnect clamp latch on a thick pipe fitting, close product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 896,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "hose",
+  "prompt": "a small neat coil of black rubber garden hose with silver metal connectors at both ends, entire coil fully visible with wide empty margin around it, top view, isolated on plain white background, studio product photography, centered, sharp, no logos, no text",
+  "w": 896,
+  "h": 896,
+  "seed": 7
+ },
+ {
+  "name": "wrench",
+  "prompt": "a large chrome adjustable wrench, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 1024,
+  "h": 640,
+  "seed": 11
+ },
+ {
+  "name": "tech",
+  "prompt": "a repairman in a plain blue work coverall holding a red toolbox, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "thermo",
+  "prompt": "a classic glass mercury thermometer with red liquid, vertical, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 512,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "santahat",
+  "prompt": "a red and white santa claus hat, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 896,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "bolt",
+  "prompt": "a large steel hex bolt with a nut, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
+  "w": 832,
+  "h": 832,
+  "seed": 11
+ }
+]

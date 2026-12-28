@@ -2874,6 +2874,33 @@
     "stills": "ok; sin personas reales (cabezas = torreta), sin logos legibles; frames vacíos corregidos",
     "facts": "cotejados con Gephardt Daily y WHIO-TV; conflicto árbol/columpio dicho en el video"
    }
+  },
+  {
+   "file": "NEWS-20261228-1.mp4",
+   "title": "Se descompuso el aire de la estación espacial en Navidad",
+   "story": "EEI: el 21 dic 2026 se apagó la bomba del circuito de enfriamiento B; se apagó equipo no esencial. Nochebuena: caminata de 6 h 20 min (NASA + CSA), un seguro atorado impidió sacar la bomba. Dom 27 dic: 6 h 9 min, quitaron la vieja y atornillaron la nueva, sin conectar mangueras de amoniaco; 3ª caminata no antes del martes 29. 'Estable' solo según NASA.",
+   "topic": "espacio/ciencia/Navidad",
+   "sources": [
+    "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+    "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+    "https://starlust.org/u-s-spacewalk-103-astronauts-tackle-a-tricky-second-spacewalk-to-replace-failed-iss-cooling-pump/",
+    "https://www.archyde.com/nasa-astronauts-complete-six-hour-spacewalk-replace-failed-pump-iss/",
+    "https://hayadan.com/iss-spacewalk-cooling-pump-replaced-menon-kutryk"
+   ],
+   "slot": "2026-12-28T12:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b325ebf08f19e7bb3fbd5cd",
+    "instagram": "6b325ec208f19e7bb3fbd760"
+   },
+   "yt_pending": "no YT: último YT 27 dic 19:05 (<24h15)",
+   "fb_id": null,
+   "qa": {
+    "duration_s": 49.0,
+    "lufs": -14.1,
+    "whisper": "todas las frases entendidas",
+    "stills": "ok tras corregir solapes; banderas/parches de los trajes borrados; manguera en vector",
+    "facts_rechecked": true
+   }
   }
  ]
 }
