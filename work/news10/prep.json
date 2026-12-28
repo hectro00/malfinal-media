@@ -1,1 +1,1 @@
-{"astro1":{"H":1100},"astro2":{"H":1100},"station":{"color":true,"H":800},"pump":{"H":800},"ac":{"H":700},"clamp":{"H":800},"hose":{"H":800},"wrench":{"H":600},"tech":{"cut":[0,0.17,1,1]},"thermo":{"color":true,"H":1000},"santahat":{"color":true,"H":600},"bolt":{"H":600}}
+{"envelope":{"color":true,"H":700},"mailman":{"cut":[0,0.15,1,1]},"store":{"full":true},"armchair":{"H":800},"cardboard":{"color":true,"H":600},"oldman":{"cut":[0,0.15,1,1]},"clock":{"color":true,"H":700},"machine":{"H":800},"traffic":{"full":true},"box":{"color":true,"H":700},"magnifier":{"H":800}}

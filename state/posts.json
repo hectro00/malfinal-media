@@ -2901,6 +2901,25 @@
     "stills": "ok tras corregir solapes; banderas/parches de los trajes borrados; manguera en vector",
     "facts_rechecked": true
    }
+  },
+  {
+   "file": "NEWS-20261228-2.mp4",
+   "title": "Una carta tardó 59 años en llegar 💌",
+   "story": "Toronto (entregada 15 dic 2026): Canada Post entrega a una tienda de blancos un sobre con estampilla de 1967 dirigido al dueño de una mueblería que cerró en los 80; la dueña localiza a la familia; adentro solo un cartón con una firma (la familia cree que de un sobrino, hoy 74). Canada Post no sabe la causa; posible correo atorado al reparar equipo viejo. Gancho: Día de los Inocentes.",
+   "topic": "correo/curioso (Canadá)",
+   "sources": [
+    "https://www.upi.com/Odd_News/2026/12/28/canada-toronto-letter-1967-late-delivery/6101798474691",
+    "https://www.yahoo.com/news/world/articles/letter-mailed-1967-finally-arrives-162233317.html",
+    "https://www.newser.com/story/402381/letter-arrives-at-toronto-store-nearly-60-years-late.html"
+   ],
+   "slot": "2026-12-28T19:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b32e065342c77b8815b5a65",
+    "instagram": "6b32e066342c77b8815b5a67"
+   },
+   "yt_pending": "Buffer rechazó YT (límite diario) al programar 20:20 del 28 dic",
+   "fb_id": null,
+   "qa": "48.2 s, -14.0 LUFS, whisper OK en todas las frases (línea 4 regenerada), stills revisados, datos recotejados con UPI y Newser/Toronto Star"
   }
  ]
 }

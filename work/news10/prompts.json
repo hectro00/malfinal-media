@@ -1,86 +1,13 @@
 [
- {
-  "name": "astro1",
-  "prompt": "an astronaut in a plain white spacesuit with a large helmet and opaque gold reflective visor, no flags, no patches, standing, arms slightly raised, full body from helmet to boots, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 704,
-  "h": 1216,
-  "seed": 11
- },
- {
-  "name": "astro2",
-  "prompt": "an astronaut in a plain white spacesuit with a large helmet and opaque gold reflective visor, no flags, no patches, holding a large wrench in one hand, standing, full body from helmet to boots, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 704,
-  "h": 1216,
-  "seed": 11
- },
- {
-  "name": "station",
-  "prompt": "a generic space station module, a white cylindrical pressurized module with two large dark blue solar panel wings, no flags, product model photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 1024,
-  "h": 768,
-  "seed": 11
- },
- {
-  "name": "pump",
-  "prompt": "a boxy gray metal industrial pump module with thick silver pipe connectors and electrical connectors on its sides, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 960,
-  "h": 832,
-  "seed": 11
- },
- {
-  "name": "ac",
-  "prompt": "a white window air conditioner unit with front grille, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 960,
-  "h": 768,
-  "seed": 11
- },
- {
-  "name": "clamp",
-  "prompt": "a heavy stainless steel quick disconnect clamp latch on a thick pipe fitting, close product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 896,
-  "h": 832,
-  "seed": 11
- },
- {
-  "name": "hose",
-  "prompt": "a small neat coil of black rubber garden hose with silver metal connectors at both ends, entire coil fully visible with wide empty margin around it, top view, isolated on plain white background, studio product photography, centered, sharp, no logos, no text",
-  "w": 896,
-  "h": 896,
-  "seed": 7
- },
- {
-  "name": "wrench",
-  "prompt": "a large chrome adjustable wrench, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 1024,
-  "h": 640,
-  "seed": 11
- },
- {
-  "name": "tech",
-  "prompt": "a repairman in a plain blue work coverall holding a red toolbox, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 704,
-  "h": 1216,
-  "seed": 11
- },
- {
-  "name": "thermo",
-  "prompt": "a classic glass mercury thermometer with red liquid, vertical, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 512,
-  "h": 1216,
-  "seed": 11
- },
- {
-  "name": "santahat",
-  "prompt": "a red and white santa claus hat, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 896,
-  "h": 768,
-  "seed": 11
- },
- {
-  "name": "bolt",
-  "prompt": "a large steel hex bolt with a nut, product photography, isolated on plain white background, studio photography, front view, centered, sharp, no logos, no text",
-  "w": 832,
-  "h": 832,
-  "seed": 11
- }
+{"name":"envelope","prompt":"an old yellowed vintage paper mail envelope from the 1960s, slightly worn and creased, front view, blank with no writing, isolated on plain white background, studio photography, centered, sharp","w":1024,"h":768,"seed":11},
+{"name":"mailman","prompt":"a mail carrier man in plain light blue shirt and dark shorts without logos or patches, with a brown leather mail bag over his shoulder, standing, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":11},
+{"name":"store","prompt":"interior of a small elegant linen and bedding shop with neatly folded white sheets and pillows on wooden shelves, warm light, no text, no logos, wide photo","w":832,"h":1216,"seed":11},
+{"name":"armchair","prompt":"a 1960s vintage upholstered armchair with wooden legs, three quarter view, isolated on plain white background, studio product photography, centered, sharp","w":896,"h":1024,"seed":11},
+{"name":"cardboard","prompt":"a small plain rectangular piece of brown cardboard, flat, front view, isolated on plain white background, studio product photography, centered, sharp","w":1024,"h":768,"seed":11},
+{"name":"oldman","prompt":"an elderly man in his seventies wearing a beige cardigan and grey trousers, standing, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":12},
+{"name":"clock","prompt":"a vintage round brass alarm clock with two bells on top, front view, isolated on plain white background, studio product photography, centered, sharp","w":832,"h":896,"seed":11},
+{"name":"machine","prompt":"an old industrial mail sorting machine with metal rollers, gears and a conveyor belt, vintage factory equipment, isolated on plain white background, studio photography, centered, sharp","w":1024,"h":832,"seed":11},
+{"name":"traffic","prompt":"a huge traffic jam on a wide city highway at dusk, many cars bumper to bumper with red tail lights, no text, no logos, wide photo","w":832,"h":1216,"seed":11},
+{"name":"box","prompt":"a plain brown cardboard shipping package box sealed with tape, no labels, no logos, three quarter view, isolated on plain white background, studio product photography, centered, sharp","w":896,"h":896,"seed":11},
+{"name":"magnifier","prompt":"a classic magnifying glass with a round lens and black handle, front view, isolated on plain white background, studio product photography, centered, sharp","w":832,"h":1024,"seed":11}
 ]

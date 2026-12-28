@@ -3,10 +3,10 @@ import json,subprocess,numpy as np,soundfile as sf,mido,scipy.signal as ss
 SR=48000; T=json.load(open('web/timing.json')); P=T['phrases']; W=json.load(open('words.json'))
 st=lambda i:P[i]['start']; en=lambda i:P[i]['end']
 wt=lambda p,k:next(w['s'] for w in W if w['p']==p and k in w['w'].lower())
-END=en(14)+1.5; N=int(END*SR); rng=np.random.default_rng(5)
+END=en(15)+1.5; N=int(END*SR); rng=np.random.default_rng(5)
 EV=[]; n=lambda t,c,k,v,d:EV.append((t,c,k,v,d))
 PROG={0:45,1:32,2:71,3:61,4:48,5:10,6:44,7:47,8:56,10:24,11:14,12:9,13:89}
-B=60/120; VOTE=st(14)-.1
+B=60/120; TURN=st(11)-.15; VOTE=st(15)-.1
 CH={'Am':(45,[57,60,64]),'Dm':(50,[57,62,65]),'E':(40,[56,59,64]),'F':(41,[57,60,65]),'C':(48,[55,60,64]),'G':(43,[55,59,62])}
 def groove(t0,t1,prog,full=1.,kit=True):
     t=t0;b=0
@@ -36,27 +36,23 @@ def bridal(t0,b,ch=3,v=96,octv=0,parts=2):
         for c in ([53,57,60] if j==0 else [52,55,60]): n(t0+b*(1+4*j),ch,c,v-34,b*2.6)
     return t
 
-# hook: spacey playful
-groove(0,st(1)-.1,['Am','F','C','G'],.9); riff(0,[(76,.5),(79,.5),(81,.5),(79,.5),(84,1),(81,1)],2,84)
-ai=wt(0,'aire')
-for k in (45,52,57,64): n(ai+.1,3,k,100,1.0)
-n(ai+.1,9,49,108,1); n(ai+.1,9,36,122,.2)
-for i in range(8): n(wt(0,'navidad')+i*.12,12,84+(i%2)*3,78,.2)
-te=wt(1,'técnico')
-for k in (40,47): n(te,8,k,110,.4)
-groove(st(2)-.1,st(5)-.1,['Am','F','C','G'],.8); riff(st(3),[(69,.5),(72,.5),(74,.5),(72,.5),(76,1),(74,1)],5,76)
-groove(st(5)-.1,st(7)-.1,['C','F','G','C'],.85); riff(st(5),[(72,.5),(74,.5),(76,1),(72,.5),(74,.5),(76,1)],12,70)
-ga=wt(6,'ganó')
-for k in (36,43,48): n(ga,8,k,118,.5)
-n(ga,9,49,116,1)
-TURN=st(7)-.15
-n(TURN+.02,7,33,96,2)
-for q in (45,52,57): n(TURN+.2,4,q,56,st(8)-TURN-.2)
-groove(st(8)-.05,st(11)-.1,['C','Am','F','G'],.92); riff(st(8)+.3,[(79,.5),(76,.5),(72,.5),(76,.5),(79,1),(84,1)],2,82)
-nu=wt(9,'nueva')
-for k in (60,64,67,72): n(nu,11,k+12,90,1.2)
-groove(st(11)-.1,st(13)-.1,['F','G','C','Am'],.8)
-groove(st(13)-.1,VOTE-.1,['F','G','C','Am'],.7)
+# hook: curious postal waltz-ish groove
+groove(0,st(1)-.1,['C','G','Am','F'],.95); riff(0,[(72,.5),(76,.5),(79,.5),(76,.5),(77,1),(74,1)],2,84)
+ll=wt(0,'llegar')
+for k in (48,55,60,67): n(ll+.1,3,k,104,1.0)
+n(ll+.1,9,49,110,1); n(ll+.1,9,36,124,.2)
+ino=wt(1,'inocentada')
+for i in range(6): n(ino+i*.1,12,84+(i%2)*3,80,.2)
+groove(st(2)-.1,st(7)-.1,['Am','F','C','G'],.8); riff(st(3),[(69,.5),(72,.5),(74,.5),(72,.5),(76,1),(74,1)],5,78)
+riff(st(5),[(67,.5),(69,.5),(72,1),(67,.5),(69,.5),(72,1)],8,84)
+# inside? suspense
+for q in (45,52,57): n(st(7)-.05,4,q,60,st(8)-st(7))
+groove(st(8)-.05,TURN-.2,['C','Am','F','G'],.85); riff(st(9),[(79,.5),(76,.5),(72,.5),(76,.5),(79,1),(84,1)],2,82)
+n(TURN+.02,7,33,100,2)
+for q in (45,52,57): n(TURN+.2,4,q,58,st(12)-TURN-.2)
+groove(st(12)-.05,VOTE-.1,['Am','E','F','G'],.85); riff(st(13),[(76,.25),(77,.25),(76,.25),(77,.25),(79,.5),(81,.5),(83,1)],2,86)
+pe=wt(14,'perif')-.2
+for k in (60,64,67,72): n(pe,11,k+12,90,1.2)
 groove(VOTE,END-.6,['C','G','Am','F'],.85); riff(VOTE+.2,[(76,.5),(74,.5),(72,.5),(71,.5),(72,1),(67,1)],2,80)
 n(END-.5,9,49,96,1); n(END-.5,9,36,110,.2)
 for k in (60,64,67): n(END-.5,3,k,96,1)
@@ -82,13 +78,13 @@ def off_(): t=tt(.35); return (np.sin(2*np.pi*np.cumsum(5200*np.exp(-t*11)+60)/S
 def zap(): t=tt(.4); return np.sign(np.sin(2*np.pi*100*t))*bp(noi(.4),1000,8000)*np.exp(-t*9)*1.4
 def hum(d): t=tt(d); return (np.sin(2*np.pi*60*t)+.5*np.sin(2*np.pi*120*t)+.2*np.sin(2*np.pi*180*t))*np.minimum(1,np.minimum(t/.4,(d-t)/.3))
 put(thud(),0.02,.9); put(paper(),0,.6)
-hits=[(ai+.1,1.1),(te,.9),(wt(2,'broma')+.08,1.2),(wt(3,'veintiuno')-.15,.6),(wt(3,'apagó')-.2,1.0),(wt(4,'apagar')-.2,.7),(wt(5,'nochebuena')-.2,.8),(wt(5,'astronautas')-.25,.6),(wt(6,'atorado')-.25,.8),(ga,1.3),(wt(8,'domingo')-.2,.7),(wt(8,'otras')-.2,.6),(wt(9,'vieja')-.25,.8),(nu-.25,1.0),(wt(10,'tiempo')-.2,.9),(wt(11,'falta')-.2,.7),(wt(12,'tercera')-.2,.8),(wt(13,'estable')-.25,.7),(wt(13,'solo')-.2,.9),(wt(14,'saldrías')-.3,.7),(wt(14,'técnico')-.35,.8)]
+hits=[(ll+.1,1.1),(ino-.25,.9),(wt(2,'toronto')-.05,.8),(wt(3,'viej')-.2,.8),(wt(4,'siete')-.2,.8),(wt(5,'cerró')-.2,1.1),(wt(6,'encontró')-.25,.9),(wt(8,'nada')-.15,.8),(wt(8,'firma')-.3,.7),(wt(9,'sobrino')-.2,.6),(wt(9,'setenta')-.2,.7),(wt(10,'recordar')-.2,.6),(wt(10,'sesenta')-.25,.7),(wt(12,'sabe')-.2,.8),(wt(13,'atorado')-.25,1.0),(pe,1.1),(wt(15,'carta')-.3,.7),(wt(15,'paquete')-.3,.8)]
 for t0,gg in hits: put(thud(),t0,gg); put(paper(),t0,.5)
-for i in range(2,15): put(swish(.34),st(i)-.16,.8,rng.uniform(-.5,.5)); put(paper(.35),st(i)-.05,.55,rng.uniform(-.5,.5))
-put(off_(),wt(3,'apagó')-.15,.9)
-for i in range(3): put(off_(),wt(4,'apagar')+i*.35,.6,(-.4+i*.4))
-put(zap(),ga-.1,.7)
-put(hum(st(8)-TURN),TURN+.1,.05)
+for i in range(2,16):
+    if i!=11: put(swish(.34),st(i)-.16,.8,rng.uniform(-.5,.5)); put(paper(.35),st(i)-.05,.55,rng.uniform(-.5,.5))
+for i in range(8): put(bp(noi(.03),900,3000)*np.exp(-tt(.03)*90)*2,st(3)+i*.18,.35,(-.6 if i%2 else .6))
+for i in range(10): put(pop_(1800+300*(i%3))*.5,wt(13,'máquinas')+i*.12,.4)
+put(hum(st(12)-TURN),TURN+.1,.06)
 # --- mix
 v,sr=sf.read('voice/voice.wav'); v=v.mean(1) if v.ndim>1 else v; v=np.pad(v,(0,max(0,N-len(v))))[:N]
 def g(x): x=x.mean(1) if x.ndim>1 else x; b=int(.4*SR); r=np.array([np.sqrt(np.mean(x[i:i+b]**2)) for i in range(0,len(x)-b,b)]); r=r[r>r.max()*.1]; return np.sqrt(np.mean(r**2))
