@@ -262,3 +262,7 @@ The user may paste YouTube Studio screenshots ("se quedaron para mirar", avg vie
 ## PUSH ROUTE (12 Dic)
 - Scheduled runs are only authorized for `nuncaverso-sketch/malfinal-media` (old name; same repo, redirects to hectro00). Pushing to the hectro00 URL is denied by the git proxy → push with `git push https://github.com/nuncaverso-sketch/malfinal-media HEAD:pipeline` (and clone `media` from that URL). Raw URLs on hectro00 still work.
 - Buffer `upload_asset` needs a permission the connector lacks; `create_post` accepts `assets:[{video:{url:"<raw mp4>"}}]` directly.
+
+## YOUTUBE VIA BUFFER BLOCKED (29 Dic)
+- Buffer now rejects automatic YouTube posts on the Free plan ("Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling"). Don't pay. TikTok + IG only; record `yt_pending`.
+- HF downloads hit 429 (anonymous quota). setup.sh may print SETUP_OK with the RealVis VAE fp16 missing: check `vae/diffusion_pytorch_model.fp16.safetensors` and fetch it alone with hf_hub_download.

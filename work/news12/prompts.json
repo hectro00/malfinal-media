@@ -1,0 +1,79 @@
+[
+{
+"name": "umbrella",
+"prompt": "a classic open black umbrella with curved wooden handle, side view, fully visible, no logos, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+},
+{
+"name": "boots",
+"prompt": "a pair of bright yellow rubber rain boots standing side by side, three quarter view, no logos, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+},
+{
+"name": "dune",
+"prompt": "a small pile of golden desert sand shaped like a dune, side view, isolated on plain white background, studio product photography, centered, sharp",
+"w": 1024,
+"h": 768,
+"seed": 11
+},
+{
+"name": "thermo",
+"prompt": "a classic glass mercury thermometer with red liquid, vertical, front view, no text, isolated on plain white background, studio product photography, centered, sharp",
+"w": 640,
+"h": 1216,
+"seed": 11
+},
+{
+"name": "kettle",
+"prompt": "a shiny stainless steel stovetop tea kettle, side view, no logos, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+},
+{
+"name": "bottle",
+"prompt": "a plastic baby feeding bottle with nipple, front view, no text, no logos, isolated on plain white background, studio product photography, centered, sharp",
+"w": 640,
+"h": 1088,
+"seed": 11
+},
+{
+"name": "duck",
+"prompt": "a yellow rubber duck toy, side view, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 832,
+"seed": 11
+},
+{
+"name": "car",
+"prompt": "a small compact hatchback car, side view, plain grey paint, no logos, no license plate, isolated on plain white background, studio product photography, centered, sharp",
+"w": 1216,
+"h": 704,
+"seed": 11
+},
+{
+"name": "bucket",
+"prompt": "an old galvanized metal bucket, three quarter view, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+},
+{
+"name": "buoy",
+"prompt": "a red and white lifebuoy ring, front view, no text, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+},
+{
+"name": "drop",
+"prompt": "a single big clear water droplet splash, crown shaped water splash, isolated on plain white background, studio product photography, centered, sharp",
+"w": 896,
+"h": 896,
+"seed": 11
+}
+]

@@ -2946,6 +2946,33 @@
     "stills": "ok tras mover textos/objetos fuera de subtítulos",
     "facts": "recotejados con Patch/WRNJ/NJ101.5"
    }
+  },
+  {
+   "file": "NEWS-20261229-2.mp4",
+   "title": "Llovió en Lima… y casi nunca llueve 🌧️",
+   "story": "Llovizna inusual en Lima (29 dic 2026): hasta 5 l/m² vs ~1 normal en diciembre, por mar cálido (~27 °C) del Niño extraordinario; aniegos, sin heridos; sigue hasta el miércoles 30.",
+   "topic": "clima/Perú",
+   "sources": [
+    "https://www.infobae.com/america/agencias/2026/12/29/lima-registra-inusual-lluvia-y-acumula-cinco-veces-mas-agua-que-lo-habitual-en-diciembre/",
+    "https://rpp.pe/lima/actualidad/llovizna-en-lima-senamhi-explico-a-que-se-debio-persistente-garua-noticia-1724851",
+    "https://larepublica.pe/sociedad/2026/12/29/llovizna-se-intensifica-en-lima-y-senamhi-advierte-que-continuara-este-miercoles-en-distritos-del-sur-519245",
+    "https://andina.pe/agencia/noticia-senamhi-lloviznas-continuaran-lima-hasta-30-diciembre-1105440.aspx"
+   ],
+   "slot": "2026-12-29T19:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b342e782a68e87cc68bf3e1",
+    "instagram": "6b342e79ee76f8b08e2b29b4"
+   },
+   "yt_pending": "Buffer free plan rejected automatic YouTube publishing (29 Dec)",
+   "fb_id": null,
+   "qa": {
+    "duration_s": 49.36,
+    "lufs": -14.1,
+    "peak_dbfs": -1.2,
+    "whisper": "all 16 lines understood",
+    "stills": "checked, no cropped text, no hands issues",
+    "facts": "re-checked vs 4 sources"
+   }
   }
  ]
 }
