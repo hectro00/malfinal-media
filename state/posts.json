@@ -2920,6 +2920,32 @@
    "yt_pending": "Buffer rechazó YT (límite diario) al programar 20:20 del 28 dic",
    "fb_id": null,
    "qa": "48.2 s, -14.0 LUFS, whisper OK en todas las frases (línea 4 regenerada), stills revisados, datos recotejados con UPI y Newser/Toronto Star"
+  },
+  {
+   "file": "NEWS-20261229-1.mp4",
+   "title": "Cayó a un pozo de 12 metros por un conejo 🐶",
+   "story": "Chester, Nueva Jersey (dom 27 dic 2026): beagle de cacería (Lita) persigue un conejo, cae a pozo abandonado de ~40 pies; ~20 h atrapada según NJ101.5; bomberos fallan varias veces con la cuerda, último intento funciona antes de usar equipo de espacios confinados; sale ilesa. Mismo día ~6 pm la policía saca a un gato naranja de una alcantarilla con comida.",
+   "topic": "animales/rescate (EE.UU.)",
+   "sources": [
+    "https://patch.com/new-jersey/mendham-chester/chester-officials-save-dog-well-then-cat-drain-back-back-rescue",
+    "https://wrnjradio.com/dog-rescued-from-40-foot-well-cat-retrieved-from-storm-drain-in-separate-incidents-in-chester/",
+    "https://wpgtalkradio.com/ixp/385/p/chester-fire-crew-animal-rescues/ (NJ101.5)",
+    "https://www.upi.com/Odd_News/2026/12/28/dog-well-Chester-New-Jersey-rescue/9561798467118"
+   ],
+   "slot": "2026-12-29T12:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b33af4ef825697b223b98ba",
+    "instagram": "6b33af4ff825697b223b9a7e"
+   },
+   "yt": "no (YT reservado para el de 19:00; último YT 27 dic 20:00)",
+   "fb_id": null,
+   "qa": {
+    "dur_s": 46.4,
+    "lufs": -14.1,
+    "whisper": "todas las frases entendidas",
+    "stills": "ok tras mover textos/objetos fuera de subtítulos",
+    "facts": "recotejados con Patch/WRNJ/NJ101.5"
+   }
   }
  ]
 }
