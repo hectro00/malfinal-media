@@ -2999,6 +2999,31 @@
     "stills": "ok, sin texto cortado",
     "facts": "cotejados; decomiso/denuncia/multa solo QuiNews (+titular Leggo) -> dicho 'según la prensa local'"
    }
+  },
+  {
+   "file": "NEWS-20261230-2.mp4",
+   "title": "Llamó a emergencias por un mapache 🦝",
+   "story": "E-Comm (central 911 de Columbia Británica, Canadá) publicó el 29 dic 2026 su top 10 de llamadas inusuales de 2026: mapache perseguido por cuervos, audífono caído en el autobús, aerolínea que no mejoró asiento, ride del aeropuerto, pedido de comida rápida equivocado, diferencia horaria. Mensaje: cada llamada se trata como emergencia; la mayoría usa bien el 911.",
+   "topic": "emergencias/absurdo (Canadá)",
+   "sources": [
+    "https://www.cp24.com/news/canada/2026/12/29/receiving-the-wrong-mcdonalds-order-and-more-outrageous-reasons-british-columbians-called-911-this-year/",
+    "https://oakbaynews.com/2026/12/29/raccoon-chased-by-crows-makes-b-c-top-10-unusual-calls-to-911/"
+   ],
+   "slot": "2026-12-30T19:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b3584c9bb0f54f22d8ae1e4",
+    "instagram": "6b3584ca066df54c82bebbf4",
+    "yt_pending": "Buffer Free bloquea YouTube automático (29 dic)"
+   },
+   "fb_id": null,
+   "qa": {
+    "duration_s": 47.2,
+    "lufs": -14.1,
+    "peak_db": -1.4,
+    "whisper": "14/14 frases entendibles",
+    "stills": "ok tras fijar solapes (fuentes, Columbia Británica, ¿qué hora?)",
+    "facts": "recotejado con CTV/CP24 y Oak Bay News"
+   }
   }
  ]
 }
