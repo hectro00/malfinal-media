@@ -1,0 +1,93 @@
+[
+ {
+  "name": "tower",
+  "prompt": "the Leaning Tower of Pisa, white marble cylindrical bell tower with arcades, tilted, full building visible from base to top, no people, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "jumper",
+  "prompt": "a man wearing a plain black skydiving jumpsuit and harness straps, standing upright, arms at his sides, full body from head to shoes, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "chute",
+  "prompt": "a small open rainbow-striped parachute canopy with suspension lines, seen from the side, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "tourist1",
+  "prompt": "a tourist man in shorts, t-shirt, backpack and sneakers, standing upright, full body from head to shoes, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "tourist2",
+  "prompt": "a tourist woman in summer dress, sun hat and sandals holding a shoulder bag, standing upright, full body from head to shoes, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "cop",
+  "prompt": "a police officer in plain dark blue uniform with cap, no badges no text no logos, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "van",
+  "prompt": "a plain white cargo van, side view, no logos, no text, no license plate, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1216,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "ticket",
+  "prompt": "a single paper admission ticket stub with perforated edge, blank, no text, slightly tilted, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "phone",
+  "prompt": "a modern black smartphone held vertically, front view, blank black screen, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "siren",
+  "prompt": "a red and blue police emergency light bar siren, front view, no text, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1216,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "coins",
+  "prompt": "a pile of shiny gold and silver coins, no text, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "sneaker",
+  "prompt": "a single running sneaker, side view, plain white and grey, no logos, isolated on plain white background, studio photography, front view, centered, sharp",
+  "w": 1024,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "helmet",
+  "prompt": "a black skydiving helmet with clear goggles, three quarter front view, no logos, no text, isolated on plain white background, studio product photography, centered, sharp",
+  "w": 896,
+  "h": 832,
+  "seed": 11
+ }
+]

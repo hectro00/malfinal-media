@@ -2973,6 +2973,32 @@
     "stills": "checked, no cropped text, no hands issues",
     "facts": "re-checked vs 4 sources"
    }
+  },
+  {
+   "file": "NEWS-20261230-1.mp4",
+   "title": "Se lanzó en paracaídas desde la Torre de Pisa 🪂",
+   "story": "Base jumper de 32 años sube a la Torre de Pisa con boleto normal, salta la red, abre un paracaídas pequeño, aterriza de pie frente a turistas, huye a su camioneta; la policía lo detiene al salir de Pisa, equipo decomisado, denuncia y posible multa de hasta 10 mil euros (29 dic 2026)",
+   "topic": "deportes extremos/monumento (Italia)",
+   "sources": [
+    "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/si-lancia-con-mini-paracadute-dalla-torre-di-pisa-e-atterra-incolume_7cfff16b-be35-40cd-ad5e-7e402532dfec.html",
+    "https://www.iltempo.it/news/attualita/pisa-sale-sulla-torre-e-si-butta-col-paracadute-fermato-dalla-polizia-cosa-rischia/",
+    "https://www.quinewspisa.it/si-lancia-con-il-paracadute-dalla-torre-di-pisa-denunciato.htm"
+   ],
+   "slot": "2026-12-30T12:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b350582bb0f54f22d4cdc58",
+    "instagram": "6b350583efeef029ca0e7e6e"
+   },
+   "yt_pending": true,
+   "fb_id": null,
+   "qa": {
+    "duration_s": 50.4,
+    "lufs": -14.2,
+    "words": 129,
+    "whisper": "todas las frases entendibles (frase 7 regrabada: 'video' salía cortado)",
+    "stills": "ok, sin texto cortado",
+    "facts": "cotejados; decomiso/denuncia/multa solo QuiNews (+titular Leggo) -> dicho 'según la prensa local'"
+   }
   }
  ]
 }

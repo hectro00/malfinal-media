@@ -1,0 +1,56 @@
+{
+ "tower": {
+  "H": 1600
+ },
+ "jumper": {
+  "cut": [
+   0,
+   0.16,
+   1,
+   1
+  ]
+ },
+ "tourist1": {
+  "cut": [
+   0,
+   0.165,
+   1,
+   1
+  ]
+ },
+ "tourist2": {
+  "cut": [
+   0,
+   0.2,
+   1,
+   1
+  ]
+ },
+ "cop": {
+  "cut": [
+   0,
+   0.175,
+   1,
+   1
+  ]
+ },
+ "chute": {
+  "color": true,
+  "solid": false
+ },
+ "van": {},
+ "ticket": {
+  "color": true
+ },
+ "phone": {
+  "H": 900
+ },
+ "siren": {
+  "color": true
+ },
+ "coins": {
+  "color": true
+ },
+ "sneaker": {},
+ "helmet": {}
+}
