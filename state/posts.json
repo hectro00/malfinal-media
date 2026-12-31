@@ -3024,6 +3024,26 @@
     "stills": "ok tras fijar solapes (fuentes, Columbia Británica, ¿qué hora?)",
     "facts": "recotejado con CTV/CP24 y Oak Bay News"
    }
+  },
+  {
+   "file": "NEWS-20261231-1.mp4",
+   "title": "Dentista cobra en cartas de Pokémon 🦷",
+   "story": "Puebla (medios 26-29 dic 2026): un dentista acepta cartas coleccionables Pokémon al 80% de su valor comercial (carta de $1000 → $800) para resinas, extracciones, etc.; las quiere casi perfectas; dice que la gente gasta más en coleccionables que en su salud; pacientes ya pagaron parte con cartas; algunos no le creen. Solo lo afirma el dentista (dicho en el video).",
+   "topic": "salud/dinero/curioso (México)",
+   "sources": [
+    "https://www.levelup.com/noticias/sin-dinero-para-el-dentista-este-odontologo-mexicano-acepta-tarjetas-de-pokemon-tcg-como-forma-de-pago/",
+    "https://www.yahoo.com/lifestyle/food-drink/articles/no-cash-no-problem-mexican-164922808.html",
+    "https://www.upi.com/Odd_News/ (vía radioNOTAS 30 dic)",
+    "https://gamersrd.com/dentista-mexico-cartas-pokemon-pago/"
+   ],
+   "slot": "2026-12-31T12:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b364fb92d966fc1e32f17e4",
+    "instagram": "6b364fba897ea29066100862",
+    "yt_pending": "Buffer Free bloquea YouTube automático (29 dic)"
+   },
+   "fb_id": null,
+   "qa": "46.9 s, -14.0 LUFS, pico -1.4 dBFS, whisper entiende todas las frases, hoja de stills sin texto cortado ni anatomía rara (personas con cabeza-objeto, manos en bolsillos), cartas inventadas sin personajes ni logos, datos recotejados con LevelUP + cleveland.com/Yahoo; FB omitido: conector Zapier necesita reconectarse"
   }
  ]
 }

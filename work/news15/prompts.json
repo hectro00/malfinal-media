@@ -1,0 +1,11 @@
+[
+ {"name":"tooth","prompt":"a single giant white human molar tooth model with roots, glossy, isolated on plain white background, studio product photography, front view, centered, sharp","w":832,"h":896,"seed":11},
+ {"name":"dentist","prompt":"a dentist wearing a white medical coat over light blue scrubs, arms relaxed at his sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":11},
+ {"name":"patient","prompt":"a young man wearing a red hoodie and jeans and sneakers, arms relaxed at his sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":12},
+ {"name":"dchair","prompt":"an empty modern dental chair with a lamp arm, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":832,"seed":11},
+ {"name":"piggy","prompt":"a ceramic piggy bank, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":896,"h":768,"seed":11},
+ {"name":"forceps","prompt":"a pair of stainless steel dental extraction forceps lying flat, isolated on plain white background, studio product photography, top view, full object visible, centered, sharp","w":1024,"h":768,"seed":11},
+ {"name":"magnifier","prompt":"a classic magnifying glass with black handle, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":768,"h":1024,"seed":11},
+ {"name":"wallet","prompt":"an open empty brown leather wallet, front view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":768,"seed":11},
+ {"name":"coins","prompt":"a small pile of plain gold coins without any design, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":768,"seed":11}
+]
