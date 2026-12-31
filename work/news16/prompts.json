@@ -1,0 +1,12 @@
+[
+ {"name":"phone","prompt":"a modern black smartphone standing upright, blank glossy black screen, no logo, no text, no buttons visible, front view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":640,"h":1152,"seed":11},
+ {"name":"jet","prompt":"a white commercial passenger jet airplane flying, plain white livery without any logo or text, side view, isolated on plain white background, studio photography, full object visible, centered, sharp","w":1216,"h":704,"seed":11},
+ {"name":"worker","prompt":"a man wearing an orange high-visibility safety jacket, dark cargo pants and work boots, arms relaxed at his sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":11},
+ {"name":"woman","prompt":"a young woman wearing a mustard yellow sweater and jeans and white sneakers, arms relaxed at her sides, standing upright, full body from head to shoes, isolated on plain white background, studio photography, front view, centered, sharp","w":704,"h":1216,"seed":12},
+ {"name":"cow","prompt":"a black and white dairy cow standing, side view, full body, isolated on plain white background, studio photography, full animal visible, centered, sharp","w":1152,"h":832,"seed":11},
+ {"name":"thermo","prompt":"a classic glass mercury thermometer standing vertical, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":512,"h":1216,"seed":11},
+ {"name":"binos","prompt":"a pair of black binoculars, front three-quarter view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":768,"seed":11},
+ {"name":"trophy","prompt":"a plain shiny golden trophy cup with two handles on a black base, no text, no engraving, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":768,"h":1024,"seed":11},
+ {"name":"megaphone","prompt":"a red plastic megaphone bullhorn, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":768,"seed":11},
+ {"name":"sneaker","prompt":"a single white sneaker shoe, side view, isolated on plain white background, studio product photography, full object visible, centered, sharp","w":1024,"h":640,"seed":11}
+]

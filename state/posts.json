@@ -3044,6 +3044,31 @@
    },
    "fb_id": null,
    "qa": "46.9 s, -14.0 LUFS, pico -1.4 dBFS, whisper entiende todas las frases, hoja de stills sin texto cortado ni anatomía rara (personas con cabeza-objeto, manos en bolsillos), cartas inventadas sin personajes ni logos, datos recotejados con LevelUP + cleveland.com/Yahoo; FB omitido: conector Zapier necesita reconectarse"
+  },
+  {
+   "file": "NEWS-20261231-2.mp4",
+   "title": "Tiraron un celular desde casi el espacio… sin funda",
+   "story": "Inglaterra (soltado 11 dic 2026, Guinness lo verificó 16 dic, publicado 29-30 dic): una marca china de celulares subió 4 teléfonos sin funda a 29,820 m (−55 a −40 °C) y los soltó; cayeron en las llanuras del este de Inglaterra, el equipo los encontró esa tarde, sin daños y funcionando (llamadas, fotos, video). Récord 'highest air-drop of a smartphone'. Caveat en video: fue publicidad, datos de la marca y Guinness; no garantiza resistencia diaria.",
+   "topic": "tecnología/récord (Inglaterra)",
+   "sources": [
+    "https://www.guinnessworldrecords.com/news/commercial/2026/12/no-phone-case-no-second-chance-oppo-phone-survives-a-drop-of-nearly-30000-m",
+    "https://www.etvbharat.com/en/technology/oppo-a7-ultra-guinness-world-records-smartphone-durability-high-altitude-drop-test-oppo-smartphone-enn26123003040"
+   ],
+   "slot": "2026-12-31T19:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b36d08fbb0f54f22d1b4546",
+    "instagram": "6b36d08f7dc5efb273e6b462",
+    "yt_pending": "Buffer Free bloquea YouTube automático (29 dic)"
+   },
+   "fb_id": null,
+   "qa": {
+    "duration_s": 50.3,
+    "lufs": -14.1,
+    "peak_db": -1.4,
+    "whisper": "todas las frases entendidas",
+    "stills": "sin texto cortado, sin anatomía rara (cabezas reemplazadas por teléfono/binoculares)",
+    "facts": "cotejados con GWR + ETV Bharat"
+   }
   }
  ]
 }
