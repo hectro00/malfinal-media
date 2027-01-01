@@ -3069,6 +3069,31 @@
     "stills": "sin texto cortado, sin anatomía rara (cabezas reemplazadas por teléfono/binoculares)",
     "facts": "cotejados con GWR + ETV Bharat"
    }
+  },
+  {
+   "file": "NEWS-20270101-1.mp4",
+   "title": "Recibieron el 2027 bajando… una bolonia",
+   "story": "Pensilvania, EE.UU. (noche del 31 dic 2026): pueblos bajan/suben objetos raros en Año Nuevo en vez de una bola: Lebanon bolonia pegada a bola disco (DV), Dillsburg pepinillo, Bethlehem pollito de malvavisco (400 lb, DV), Kennett Square hongo LED (700 lb, WITF), Mount Gretna zopilote, Lower Allen pantalones amarillos (5 ft, DV). Algunas tradiciones llevan décadas (WITF; New Bloomfield desde 1993, DV). Según Daily Voice la bolonia se dona a la Lebanon Rescue Mission (dicho en el video como 'según un medio local'). Cierre: ¿tamal o concha?",
+   "topic": "tradiciones/absurdo (EE.UU.)",
+   "sources": [
+    "https://www.witf.org/2026/12/31/york-county-communities-are-reviving-new-years-eve-drop-to-welcome-2027/",
+    "https://dailyvoice.com/article/pennsylvania-new-years-eve-drops-countdowns-for-2027/"
+   ],
+   "slot": "2027-01-01T12:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b37a9c47dc5efb2733bc065",
+    "instagram": "6b37a9cc85d68a419c35796f",
+    "yt_pending": "Buffer Free bloquea YouTube automático (29 dic)"
+   },
+   "fb_id": null,
+   "qa": {
+    "duration_s": 45.5,
+    "lufs": -14.1,
+    "peak_db": -1.3,
+    "whisper": "todas las frases entendidas",
+    "stills": "sin texto cortado; personas sin cabeza real (cabezas = objetos); concha dibujada en vector (imagen IA fallida)",
+    "facts": "cotejados WITF + Daily Voice; 'gigante' quitado de la bolonia (ninguna fuente da tamaño)"
+   }
   }
  ]
 }

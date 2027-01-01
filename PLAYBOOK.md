@@ -266,3 +266,6 @@ The user may paste YouTube Studio screenshots ("se quedaron para mirar", avg vie
 ## YOUTUBE VIA BUFFER BLOCKED (29 Dic)
 - Buffer now rejects automatic YouTube posts on the Free plan ("Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling"). Don't pay. TikTok + IG only; record `yt_pending`.
 - HF downloads hit 429 (anonymous quota). setup.sh may print SETUP_OK with the RealVis VAE fp16 missing: check `vae/diffusion_pytorch_model.fp16.safetensors` and fetch it alone with hf_hub_download.
+
+## BUFFER ASSETS (1 Ene 2027)
+- create_post schema now demands an asset id, but `assets:[{video:{url:"<raw mp4>"}}]` (no id key) still works and is scheduled fine. upload_asset still lacks permission.
