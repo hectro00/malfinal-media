@@ -3094,6 +3094,32 @@
     "stills": "sin texto cortado; personas sin cabeza real (cabezas = objetos); concha dibujada en vector (imagen IA fallida)",
     "facts": "cotejados WITF + Daily Voice; 'gigante' quitado de la bolonia (ninguna fuente da tamaño)"
    }
+  },
+  {
+   "file": "NEWS-20270101-2.mp4",
+   "title": "Salvó a un puma atrapado… haciendo pipí",
+   "story": "Idaho, EE.UU. (jueves antes del 28 dic 2026, publicado 28 dic–1 ene): un trampero sin herramientas libera a un puma joven de una trampa para linces/coyotes; un lado congelado se derrite con orina (idea del amigo). Cámaras muestran 2º puma junto al atrapado; según él los siguió 2 millas, 5 min detrás, de noche. Él admite que así no se suelta un puma.",
+   "topic": "animales/insólito (EE.UU.)",
+   "sources": [
+    "https://cowboystatedaily.com/2026/12/28/with-no-tools-idaho-trapper-pees-on-frozen-trap-to-free-snarling-mountain-lion/",
+    "https://localnews8.com/news/2026/12/30/idaho-man-releases-trapped-mountain-lion-using-urine-to-thaw-metal-jaw/",
+    "https://www.foxnews.com/outkick-sports/idaho-man-peed-trap-free-mountain-lion-makes-chilling-discovery-trail-cameras"
+   ],
+   "slot": "2027-01-01T19:00:00-06:00",
+   "buffer_ids": {
+    "tiktok": "6b3826444ded4d9c912f8dc5",
+    "instagram": "6b3826447dc5efb27378e5cc",
+    "yt_pending": "Buffer Free bloquea YouTube automático (29 dic)"
+   },
+   "fb_id": null,
+   "qa": {
+    "dur_s": 47.6,
+    "lufs": -14.1,
+    "peak_dbfs": -1.4,
+    "whisper": "todas las frases entendibles",
+    "stills": "ok tras corregir textos cortados; trampa dibujada en vector (foto generada mala)",
+    "facts": "recotejados; 'nos siguió 2 millas' marcado como 'según él'"
+   }
   }
  ]
 }

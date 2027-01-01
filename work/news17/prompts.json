@@ -1,0 +1,86 @@
+[
+ {
+  "name": "puma",
+  "prompt": "a young mountain lion cougar walking, side view, full body from nose to tail, four legs visible, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 1216,
+  "h": 832,
+  "seed": 11
+ },
+ {
+  "name": "pumasit",
+  "prompt": "a young mountain lion cougar sitting upright, front view, full body, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 832,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "hunter",
+  "prompt": "a man wearing a brown canvas winter work jacket, olive cargo pants and brown snow boots, arms relaxed at his sides, standing, full body from head to shoes, isolated on plain white background, studio photography, centered, sharp, full object visible, front view",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "buddy",
+  "prompt": "a man wearing a red and black plaid wool winter jacket, blue jeans and black snow boots, arms relaxed at his sides, standing, full body from head to shoes, isolated on plain white background, studio photography, centered, sharp, full object visible, front view",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "lantern",
+  "prompt": "a vintage green metal camping lantern with glass globe and top handle, front view, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 768,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "trap",
+  "prompt": "a rusty steel animal foothold trap lying flat, open round jaws, three quarter top view, no animal, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "trailcam",
+  "prompt": "a camouflage pattern wildlife trail camera box with round lens, front view, no text, no logo, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 768,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "name": "truck",
+  "prompt": "a dark green pickup truck, side view, no logo, no text, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 1216,
+  "h": 704,
+  "seed": 11
+ },
+ {
+  "name": "pine",
+  "prompt": "a single snowy pine tree, full tree with snow on branches, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 704,
+  "h": 1216,
+  "seed": 11
+ },
+ {
+  "name": "toolbox",
+  "prompt": "a red metal toolbox with handle, closed, three quarter view, no text, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "hat",
+  "prompt": "a brown felt park ranger campaign hat with flat brim, front three quarter view, no badge, no text, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 1024,
+  "h": 768,
+  "seed": 11
+ },
+ {
+  "name": "ice",
+  "prompt": "a large clear ice cube block, three quarter view, isolated on plain white background, studio photography, centered, sharp, full object visible",
+  "w": 896,
+  "h": 896,
+  "seed": 11
+ }
+]
